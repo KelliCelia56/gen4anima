@@ -1,0 +1,673 @@
+Select	Sélectionner
+History	Historique
+Select all	Tout sélectionner
+Done	Terminé
+Selected: %d	Sélectionnées : %d
+Restore	Restaurer
+Delete forever	Supprimer définitivement
+Delete %d forever?	Supprimer %d définitivement ?
+Saved to gallery: %d	Enregistrées dans la galerie : %d
+Move %d to trash?	Déplacer %d vers la corbeille ?
+Yes	Oui
+Cancel	Annuler
+All	Toutes
+★ Favourites	★ Favoris
+Trash	Corbeille
+Kept for 30 days	Conservées 30 jours
+Empty	Vider
+Empty the trash for good?	Vider définitivement la corbeille ?
+Nothing here yet.\nPictures appear here; they reach the phone gallery only after Download.	Rien ici pour le moment.\nLes images apparaissent ici et n’arrivent dans la galerie du téléphone qu’après « Télécharger ».
+No favourites.\nStar a picture to keep it here.	Aucun favori.\nMettez une étoile à une image pour la garder ici.
+Trash is empty.	La corbeille est vide.
+  ·  %.1f s	  ·  %.1f s
+Delete forever?	Supprimer définitivement ?
+Download	Télécharger
+Saved to gallery: Pictures/Anima	Enregistrée dans la galerie : Pictures/Anima
+Share	Partager
+Favourite	Favori
+Reuse settings	Réutiliser ces réglages
+Move to trash	Mettre à la corbeille
+Load	Charger
+Checking…	Vérification…
+Your picture will appear here	Votre image apparaîtra ici
+PROMPT	DESCRIPTION
+Clear	Effacer
+SIZE	TAILLE
+Custom	Personnalisée
+width	largeur
+height	hauteur
+SEED  ·  -1 = random	SEED  ·  -1 = aléatoire
+RAM  total %.1f  ·  used %.1f  ·  free %.1f GB	RAM  total %.1f  ·  utilisée %.1f  ·  libre %.1f Go
+Models	Modèles
+Info	Infos
+Language: %s	Langue : %s
+Wait for the generation to finish	Attendez la fin de la génération
+Language	Langue
+no model	aucun modèle
+Model catalog…	Catalogue de modèles…
+Model	Modèle
+Size: at least 256 on each side	Taille : au moins 256 par côté
+Width and height must be multiples of 16	La largeur et la hauteur doivent être des multiples de 16
+Patch count (%d) must be divisible by 32, e.g. 640×640, 1024×1024, 704×832	Le nombre de patchs (%d) doit être divisible par 32, p. ex. 640×640, 1024×1024, 704×832
+Too large: at most 6144 patches (e.g. 1536×960)	Trop grand : 6144 patchs au maximum (p. ex. 1536×960)
+Get a model	Obtenir un modèle
+Generate  ·  ~%d s	Générer  ·  ~%d s
+Model is loaded on the NPU, generation starts at once	Le modèle est chargé sur le NPU, la génération démarre aussitôt
+Model is unloaded: it loads itself when you generate (~5 s)	Le modèle est déchargé : il se charge tout seul à la génération (~5 s)
+Unload	Décharger
+Generating…	Génération…
+Shell does not start: %s	Impossible de démarrer le shell : %s
+Switching model…	Changement de modèle…
+Loading the model…	Chargement du modèle…
+Unloading the model…	Déchargement du modèle…
+Enter a prompt	Saisissez une description
+Starting…	Démarrage…
+Saving…	Enregistrement…
+Decoding…	Décodage…
+Step %d/%d	Étape %d/%d
+Encoding the text…	Encodage du texte…
+Generation failed (log: files/anima/animad.log)	Échec de la génération (journal : files/anima/animad.log)
+Done in %.1f s	Terminé en %.1f s
+%s  ·  %.0f s	%s  ·  %.0f s
+Source	Source
+Catalog URL (…/resolve/main/)	URL du catalogue (…/resolve/main/)
+Chip %s · supported (Hexagon V69)	Puce %s · compatible (Hexagon V69)
+Chip %s · tested only on Snapdragon 8 Gen 1 / 8+ Gen 1	Puce %s · testée uniquement sur Snapdragon 8 Gen 1 / 8+ Gen 1
+Free %.1f GB	Libre %.1f Go
+Loading catalog…	Chargement du catalogue…
+Catalog unavailable: %s	Catalogue indisponible : %s
+~%d s at 512×768	~%d s en 512×768
+%s GB	%s Go
+By %s	Par %s
+Delete	Supprimer
+Download  %s GB	Télécharger  %s Go
+The catalog is empty	Le catalogue est vide
+The first model also fetches the shared files (%s GB): text encoder and VAE, once.	Le premier modèle télécharge aussi les fichiers partagés (%s Go) : encodeur de texte et VAE, une seule fois.
+Not enough space: need %s GB	Espace insuffisant : %s Go nécessaires
+Connecting…	Connexion…
+%s / %s GB  ·  %s	%s / %s Go  ·  %s
+Cancelled: the files are kept, you can resume	Annulé : les fichiers sont conservés, vous pouvez reprendre
+Error: %s	Erreur : %s
+Model downloads	Téléchargements de modèles
+Downloading model files…	Téléchargement des fichiers du modèle…
+Why always 4 steps	Pourquoi toujours 4 étapes
+The models are distilled (turbo) for exactly 4 steps and the noise schedule is built into the engine. Fewer steps look blurry, more steps do not help and only cost time, so there is no steps setting.	Les modèles sont distillés (turbo) pour exactement 4 étapes et le calendrier de bruit est intégré au moteur. Moins d’étapes donnent une image floue, davantage n’améliorent rien et ralentissent seulement, d’où l’absence de réglage des étapes.
+Which sizes work	Quelles tailles fonctionnent
+Width and height are multiples of 16, the patch count (width/16 × height/16) is divisible by 32 and at most 6144. Examples: 512×768, 640×640, 1024×1024, 960×1536. The ⇄ button swaps portrait and landscape. Larger sizes take longer and are decoded in tiles.	La largeur et la hauteur sont des multiples de 16, le nombre de patchs (largeur/16 × hauteur/16) est divisible par 32 et au plus 6144. Exemples : 512×768, 640×640, 1024×1024, 960×1536. Le bouton ⇄ alterne portrait et paysage. Les grandes tailles sont plus longues et décodées par tuiles.
+Seed	Seed
+-1 is random every time. A number repeats the same picture with the same prompt, size and model. The seed used is shown under the picture and in the history.	-1 est aléatoire à chaque fois. Un nombre reproduit la même image avec la même description, la même taille et le même modèle. La seed utilisée s’affiche sous l’image et dans l’historique.
+Why the first steps are faster	Pourquoi les premières étapes sont plus rapides
+The first two steps run at reduced resolution (overall composition), the last two at full resolution, so details are kept. On some unusual sizes this switches off automatically.	Les deux premières étapes tournent en résolution réduite (composition générale), les deux dernières en pleine résolution : les détails sont donc conservés. Sur certaines tailles inhabituelles, cela se désactive automatiquement.
+Loading and unloading	Chargement et déchargement
+A loaded model holds several gigabytes of RAM. If the phone slows down or you are done, tap Unload. It loads itself when you generate (~5 s).	Un modèle chargé occupe plusieurs gigaoctets de RAM. Si le téléphone ralentit ou si vous avez terminé, touchez « Décharger ». Il se charge seul à la génération (~5 s).
+Where pictures are stored	Où sont stockées les images
+Only inside the app. A picture goes to the phone gallery (Pictures/Anima) after Download. Deleted pictures go to the trash and stay there for 30 days.	Uniquement dans l’application. Une image arrive dans la galerie du téléphone (Pictures/Anima) après « Télécharger ». Les images supprimées vont à la corbeille et y restent 30 jours.
+Supported phones	Téléphones compatibles
+Tested on Snapdragon 8 Gen 1 / 8+ Gen 1 (Hexagon V69). No root needed. Other chips are not supported.	Testé sur Snapdragon 8 Gen 1 / 8+ Gen 1 (Hexagon V69). Pas besoin de root. Les autres puces ne sont pas prises en charge.
+Licenses	Licences
+MiaoMiao models (by MIAOKA, Civitai) are built on Anima by CircleStone Labs and NVIDIA Cosmos. Non-commercial use only. A model author can ask for removal from the catalog.	Les modèles MiaoMiao (de MIAOKA, Civitai) reposent sur Anima de CircleStone Labs et NVIDIA Cosmos. Usage non commercial uniquement. L’auteur d’un modèle peut demander son retrait du catalogue.
+Fast, 3D-render style	Rapide, style rendu 3D
+Fast, realistic skin	Rapide, peau réaliste
+Higher quality and detail	Qualité et détails supérieurs
+Higher quality, realistic skin	Qualité supérieure, peau réaliste
+Portrait	Portrait
+Landscape	Paysage
+Square	Carré
+Chip %s: supported (Hexagon V69)	Puce %s : compatible (Hexagon V69)
+Chip %s: not supported, a Snapdragon 8 Gen 1 / 8+ Gen 1 is required	Puce %s : non compatible, un Snapdragon 8 Gen 1 / 8+ Gen 1 est requis
+RAM %.1f GB: enough	RAM %.1f Go : suffisante
+RAM %.1f GB: low, 8 GB or more is needed	RAM %.1f Go : faible, 8 Go ou plus nécessaires
+Free space %.1f GB: enough	Espace libre %.1f Go : suffisant
+Free space %.1f GB: low, a model needs up to 5.4 GB	Espace libre %.1f Go : faible, un modèle demande jusqu’à 5,4 Go
+Templates	Modèles
+Chip %s is not supported	La puce %s n’est pas prise en charge
+The phone is hot: speed is reduced	Le téléphone est chaud : vitesse réduite
+Battery saver slows the NPU	L’économiseur de batterie ralentit le NPU
+Low battery (%d%%)	Batterie faible (%d%%)
+This file has no generation settings	Ce fichier ne contient pas de réglages de génération
+Settings loaded from the file	Réglages chargés depuis le fichier
+Load settings from a PNG	Charger les réglages d’un PNG
+Settings	Réglages
+Save the current prompt	Enregistrer la description actuelle
+Saved	Enregistrées
+Recent	Récentes
+Generate ×%d  ·  ~%d s	Générer ×%d  ·  ~%d s
+Stopping…	Arrêt en cours…
+Stop	Arrêter
+The phone is very hot: generation will be slow	Le téléphone est très chaud : la génération sera lente
+Stopped	Arrêté
+Finished pictures	Images terminées
+Done: %d pictures	Terminé : %d images
+Picture is ready	L’image est prête
+Follow system	Suivre le système
+Light	Clair
+Dark	Sombre
+Theme	Thème
+Load the model at start	Charger le modèle au démarrage
+The first picture is faster, but the model holds RAM	La première image est plus rapide, mais le modèle occupe de la RAM
+Never	Jamais
+%d min	%d min
+Unload when idle	Décharger en cas d’inactivité
+Frees RAM when you have not generated anything for a while	Libère la RAM quand vous n’avez rien généré depuis un moment
+Keep the screen on while generating	Garder l’écran allumé pendant la génération
+Quality tags before the prompt	Tags de qualité avant la description
+Reset to default	Réinitialiser
+Welcome	Bienvenue
+Image generation right on your phone, offline and without root: the network runs on the Snapdragon NPU.	Générez des images directement sur votre téléphone, hors ligne et sans root : le réseau tourne sur le NPU du Snapdragon.
+Your phone	Votre téléphone
+Good to know	À savoir
+Later	Plus tard
+Downloading on an unsupported chip is at your own risk: the app will most likely not work.	Télécharger sur une puce non prise en charge se fait à vos risques : l’application ne fonctionnera très probablement pas.
+Chip %s is not supported: the models are built for Snapdragon 8 Gen 1 / 8+ Gen 1. Download anyway?	La puce %s n’est pas prise en charge : les modèles sont conçus pour Snapdragon 8 Gen 1 / 8+ Gen 1. Télécharger quand même ?
+Generation	Génération
+Generating a picture…	Génération d’une image…
+Why there is no negative prompt	Pourquoi il n’y a pas de prompt négatif
+Turbo models run without CFG (scale 1), so a negative prompt would change nothing and there is no field for it. Simply leave unwanted things out of the prompt.	Les modèles turbo fonctionnent sans CFG (scale 1) : un prompt négatif ne changerait rien, d’où l’absence de champ. N’écrivez simplement pas dans la description ce que vous ne voulez pas.
+Quality tags and suggestions	Tags de qualité et suggestions
+Quality tags are added before your prompt automatically (change them in Settings). While you type, Danbooru tag suggestions appear, and the Templates button keeps saved and recent prompts.	Les tags de qualité sont ajoutés automatiquement avant votre description (modifiables dans les Réglages). Pendant la saisie, des suggestions de tags Danbooru apparaissent, et le bouton Modèles garde les descriptions enregistrées et récentes.
+Speed: about 7 seconds per 512×768 picture (2B model) and 12 seconds (2.9B).	Vitesse : environ 7 secondes par image 512×768 (modèle 2B) et 12 secondes (2.9B).
+Always 4 steps and no negative prompt: that is how turbo models work.	Toujours 4 étapes et pas de prompt négatif : c’est ainsi que fonctionnent les modèles turbo.
+Pictures stay inside the app and reach the gallery only after Download.	Les images restent dans l’application et n’arrivent dans la galerie qu’après « Télécharger ».
+About	À propos
+Chip %s · Android %s	Puce %s · Android %s
+Send the log	Envoyer le journal
+Authors and links	Auteurs et liens
+Component licenses	Licences des composants
+, experimental	, expérimental
+Chip %s: supported (%s)	Puce %s : prise en charge (%s)
+Too large: at most 6144 patches (e.g. 1536×1024)	Trop grand : 6144 patchs au maximum (p. ex. 1536×1024)
+Compatible: rank %d, %d of 42 blocks	Compatible : rang %d, %d blocs sur 42
+High rank: some fine detail may be lost when it is merged with the turbo adapter	Rang élevé : certains détails fins peuvent être perdus lors de la fusion avec l'adaptateur turbo
+The text-encoder part is not applied	La partie encodeur de texte n'est pas appliquée
+Some extra tensors are skipped	Certains tenseurs supplémentaires sont ignorés
+This LoRA is for another model (FLUX, SDXL or similar). It does not fit MOSS-Image.	Ce LoRA est conçu pour un autre modèle (FLUX, SDXL ou similaire). Il ne convient pas à MOSS-Image.
+This file does not look like a MOSS-Image LoRA: the expected layers (layers.N.proj.*) are missing.	Ce fichier ne ressemble pas à un LoRA MOSS-Image : les couches attendues (layers.N.proj.*) sont absentes.
+The file only has text-encoder LoRA weights. Those are not supported yet.	Le fichier ne contient que des poids LoRA de l'encodeur de texte. Ils ne sont pas encore pris en charge.
+Layer sizes do not match MOSS-Image (%s). It is probably a LoRA for another version of the model.	Les tailles de couches ne correspondent pas à MOSS-Image (%s). C'est probablement un LoRA pour une autre version du modèle.
+The rank is too large (%s). Supported: 1 to 128.	Le rang est trop grand (%s). Pris en charge : de 1 à 128.
+The LoRA has blocks that MOSS-Image does not have (%s).	Le LoRA contient des blocs que MOSS-Image n'a pas (%s).
+Unsupported weight format: F32, F16 or BF16 are needed.	Format de poids non pris en charge : F32, F16 ou BF16 requis.
+Cannot read the file (%s). A .safetensors file is needed.	Impossible de lire le fichier (%s). Un fichier .safetensors est nécessaire.
+Check failed: %s %s	Échec de la vérification : %s %s
+Too large: at most 4608 patches (e.g. 1152×1024)	Trop grand : 4608 patchs au maximum (p. ex. 1152×1024)
+LORA  ·  optional	LORA  ·  facultatif
+none	aucun
+Choose	Choisir
+Strength	Intensité
+EDIT A PHOTO  ·  optional	MODIFIER UNE PHOTO  ·  facultatif
+Photo %d×%d. The prompt says what to change, e.g. "make the sky a sunset".	Photo %d×%d. Le prompt dit quoi changer, p. ex. « fais du ciel un coucher de soleil ».
+Pick a photo to change it by the prompt. Without one the model just draws a picture.	Choisissez une photo pour la modifier avec le prompt. Sans photo, le modèle dessine simplement une image.
+Cannot open the photo: %s	Impossible d'ouvrir la photo : %s
+A .safetensors file for MOSS-Image: it is checked as soon as you pick it	Un fichier .safetensors pour MOSS-Image : il est vérifié dès que vous le choisissez
+Checking the file…	Vérification du fichier…
+the file is larger than 1 GB	le fichier dépasse 1 Go
+Cannot read the file: %s	Impossible de lire le fichier : %s
+LoRA "%s" does not fit	Le LoRA « %s » ne convient pas
+Qwen-Image: text encoder, DiT and VAE run on the NPU; the weights are streamed from storage for every picture	Qwen-Image : l'encodeur de texte, le DiT et le VAE tournent sur le NPU ; les poids sont lus depuis le stockage pour chaque image
+MOSS-Image: text encoder, DiT and VAE run on the NPU; the weights are streamed from storage for every picture	MOSS-Image : l'encodeur de texte, le DiT et le VAE tournent sur le NPU ; les poids sont lus depuis le stockage pour chaque image
+Tokenising…	Tokenisation…
+Preparing the LoRA… %d/%d	Préparation du LoRA… %d/%d
+Could not prepare the LoRA: %s	Impossible de préparer le LoRA : %s
+Preparing the text…	Préparation du texte…
+Encoding the text on the NPU…	Encodage du texte sur le NPU…
+Generation failed: %s (log files/moss/moss.log)	Échec de la génération : %s (journal files/moss/moss.log)
+Preparing the photo…	Préparation de la photo…
+The photo and the result together are too large: pick a smaller size	La photo et le résultat réunis sont trop grands : choisissez une taille plus petite
+Step 1/4 (reading the photo)	Étape 1/4 (lecture de la photo)
+Analysing the photo on the NPU…	Analyse de la photo sur le NPU…
+Generation failed: %s (log files/qwen/qwen.log)	Échec de la génération : %s (journal files/qwen/qwen.log)
+Quality tags before the prompt (Anima models)	Tags de qualité avant le prompt (modèles Anima)
+Chip %s · supported (%s)	Puce %s · prise en charge (%s)
+This phone has %.1f GB of RAM: 12 GB is recommended for this model. Download anyway?	Ce téléphone a %.1f Go de RAM : 12 Go sont recommandés pour ce modèle. Télécharger quand même ?
+QNN notices (third-party components)	Mentions QNN (composants tiers)
+Qwen-Image notices (changes made)	Mentions Qwen-Image (modifications apportées)
+MOSS-Image notices (changes made)	Mentions MOSS-Image (modifications apportées)
+Close	Fermer
+Quality tags: Anima only	Tags de qualité : Anima uniquement
+The quality tags from Settings are added only to prompts for Anima models. MOSS-Image does not get them, and the setting is hidden while MOSS-Image is selected.	Les tags de qualité des Réglages ne sont ajoutés qu'aux prompts des modèles Anima. MOSS-Image n'en reçoit pas, et le réglage est masqué tant que MOSS-Image est sélectionné.
+MOSS-Image	MOSS-Image
+MOSS-Image 5B (Apache-2.0) is a second, larger model: describe pictures in plain sentences, not tags. The text encoder, the transformer and the decoder all run on the NPU. It needs about 14 GB of storage and was tested on a phone with 12 GB of RAM. Its weights are streamed from storage for every picture: about 30 s for 512×768, about 80 s for 1 Mpx. There is nothing to preload.	MOSS-Image 5B (Apache-2.0) est un second modèle, plus grand : décrivez les images en phrases normales, pas en tags. L'encodeur de texte, le transformer et le décodeur tournent tous sur le NPU. Il demande environ 14 Go de stockage et a été testé sur un téléphone avec 12 Go de RAM. Ses poids sont lus depuis le stockage pour chaque image : environ 30 s pour 512×768, environ 80 s pour 1 Mpx. Il n'y a rien à précharger.
+MOSS-Image sizes	Tailles MOSS-Image
+Any size works: both sides are multiples of 16, at least 256, at most 6144 patches (width/16 × height/16), for example 1536×1024. The 4-step adapter was trained at about 1 Mpx (1024×1024, 832×1216…), but smaller sizes also work. Sizes without a ready decoder are decoded in tiles, so the tone can shift slightly.	Toute taille convient : les deux côtés sont des multiples de 16, d'au moins 256, avec 6144 patchs au maximum (largeur/16 × hauteur/16), par exemple 1536×1024. L'adaptateur 4 étapes a été entraîné à environ 1 Mpx (1024×1024, 832×1216…), mais les tailles plus petites fonctionnent aussi. Les tailles sans décodeur prêt sont décodées par tuiles, la teinte peut donc varier légèrement.
+LoRA for MOSS-Image	LoRA pour MOSS-Image
+Pick your own .safetensors file made for MOSS-Image (LoRAs for FLUX, SDXL and other models do not fit). It is checked as soon as you pick it, and if it does not fit the app says why. Strength 1.00 is the author's setting: lower is weaker, higher is stronger. The first picture with a new LoRA or strength spends about 15 s preparing it (temporary files of about 300 MB). Using a LoRA is subject to its author's license.	Choisissez votre propre fichier .safetensors conçu pour MOSS-Image (les LoRA pour FLUX, SDXL et d'autres modèles ne conviennent pas). Il est vérifié dès que vous le choisissez, et s'il ne convient pas, l'appli dit pourquoi. Intensité 1,00 = réglage de l'auteur : moins est plus faible, plus est plus fort. La première image avec un nouveau LoRA ou une nouvelle intensité passe environ 15 s à le préparer (fichiers temporaires d'environ 300 Mo). L'usage d'un LoRA est soumis à la licence de son auteur.
+Qwen-Image 2.1	Qwen-Image 2.1
+Qwen-Image 2.1 Turbo (Qwen team) with the 4-step Lightning adapter (LightX2V): draws legible text in pictures and follows long prompts written as plain sentences. The text encoder, the ViT, the transformer and the VAE all run on the NPU; it needs about 14 GB of storage and a phone with 12 GB of RAM is recommended. Non-commercial use only (Qwen Research License).	Qwen-Image 2.1 Turbo (équipe Qwen) avec l'adaptateur Lightning 4 étapes (LightX2V) : dessine du texte lisible dans les images et suit de longs prompts écrits en phrases normales. L'encodeur de texte, le ViT, le transformer et le VAE tournent tous sur le NPU ; il demande environ 14 Go de stockage et un téléphone avec 12 Go de RAM est recommandé. Usage non commercial uniquement (Qwen Research License).
+Editing photos	Édition de photos
+Pick a photo in the Edit a photo block and write what to change: "make the sky a sunset", "remove the person on the right". The result is built from your photo and the prompt; the output size follows the photo's shape and the photo itself is reduced to about 0.4 Mpx. If the first try is not what you wanted, try another seed. Without a photo the model draws from scratch. Editing takes about 1.3 times as long as plain generation.	Choisissez une photo dans le bloc Modifier une photo et écrivez ce qu'il faut changer : « fais du ciel un coucher de soleil », « enlève la personne à droite ». Le résultat est construit à partir de votre photo et du prompt ; la taille de sortie suit la forme de la photo, et la photo elle-même est réduite à environ 0,4 Mpx. Si le premier essai ne convient pas, essayez une autre graine. Sans photo, le modèle dessine à partir de zéro. L'édition prend environ 1,3 fois plus de temps que la génération simple.
+Qwen-Image sizes	Tailles Qwen-Image
+Both sides are multiples of 16, the patch count (width/16 × height/16) is divisible by 32 and at most 4608, for example 1024×1024 or 768×1152. When editing, the photo and the result together must stay within about 6800 patches.	Les deux côtés sont des multiples de 16, le nombre de patchs (largeur/16 × hauteur/16) est divisible par 32 et d'au plus 4608, par exemple 1024×1024 ou 768×1152. En édition, la photo et le résultat réunis doivent rester sous environ 6800 patchs.
+MOSS-Image licenses	Licences MOSS-Image
+MOSS-Image (OpenMOSS), Qwen3.5-9B (Qwen team), the rapid-moss adapter (darask0, lodestones), the FLUX.2 small decoder (Black Forest Labs) and the Unsloth quantisations are all under the Apache License 2.0. The files are converted copies made for the NPU; the changes are listed in the notices below. License texts are at the bottom, under Component licenses.	MOSS-Image (OpenMOSS), Qwen3.5-9B (équipe Qwen), l'adaptateur rapid-moss (darask0, lodestones), le petit décodeur FLUX.2 (Black Forest Labs) et les quantifications Unsloth sont tous sous Apache License 2.0. Les fichiers sont des copies converties pour le NPU ; les modifications sont listées dans les mentions ci-dessous. Les textes des licences sont tout en bas, sous Licences des composants.
+Low-memory mode (slower)	Mode économie de mémoire (plus lent)
+The model's weights are read from storage for every picture instead of staying in RAM. Needed on phones with 8 GB of RAM, not on 12 GB.	Les poids du modèle sont lus depuis le stockage pour chaque image au lieu de rester en RAM. Utile sur les téléphones à 8 Go de RAM, inutile avec 12 Go.
+  ·  app %.1f GB	  ·  appli %.1f Go
+Too large: at most 6144 patches (1536×1024)	Trop grand : 6144 patchs au maximum (1536×1024)
+The prompt is too long to enhance	Le prompt est trop long pour être amélioré
+Compatible: rank %d, %d of %d blocks	Compatible : rang %d, %d blocs sur %d
+This LoRA is for another model (FLUX, SDXL or similar). It does not fit Anima.	Cette LoRA est pour un autre modèle (FLUX, SDXL ou similaire). Elle ne convient pas à Anima.
+This file does not look like an Anima LoRA: the expected layers (blocks.N.*) are missing.	Ce fichier ne ressemble pas à une LoRA d’Anima : les couches attendues (blocks.N.*) manquent.
+Layer sizes do not match Anima (%s). It is probably a LoRA for another version of the model.	Les tailles des couches ne correspondent pas à Anima (%s). C’est probablement une LoRA pour une autre version du modèle.
+The LoRA has blocks that Anima does not have (%s).	La LoRA contient des blocs qu’Anima n’a pas (%s).
+All models	Tous les modèles
+✨ Enhance	✨ Améliorer
+Temperature  battery %.1f °C	Température  batterie %.1f °C
+  ·  margin before throttling %d%%	  ·  marge avant limitation %d%%
+Picture %d  ·  %d×%d	Image %d  ·  %d×%d
++ Another picture (%d of %d)	+ Une autre image (%d sur %d)
+Pictures: %d. Refer to them in the prompt: "picture 1", "picture 2", e.g. "the character from picture 1 stands in the scene of picture 2".	Images : %d. Référez-vous-y dans le prompt : « image 1 », « image 2 », p. ex. « le personnage de l’image 1 est dans la scène de l’image 2 ».
+A .safetensors file for Anima: it is checked as soon as you pick it	Un fichier .safetensors pour Anima : il est vérifié dès que vous le choisissez
+Mage-Flow-Edit: text encoder, DiT and VAE run on the NPU; the weights are streamed from storage for every picture	Mage-Flow-Edit : l’encodeur de texte, le DiT et le VAE tournent sur le NPU ; les poids sont lus depuis le stockage pour chaque image
+Out of memory	Mémoire insuffisante
+The phone ran out of memory, so the generation was stopped to keep the app from being closed. Close other apps, or pick a smaller size (and a smaller photo for editing), and try again.	Le téléphone a manqué de mémoire ; la génération a donc été arrêtée pour éviter que l’application ne soit fermée. Fermez d’autres applications ou choisissez une taille plus petite (et une photo plus petite pour la retouche), puis réessayez.
+⏹ Stop	⏹ Arrêter
+↶ Undo	↶ Annuler
+Prompt enhancement	Amélioration du prompt
+The Qwen3-4B model for enhancing prompts is not installed (folder files/llm: te/, tok_*.txt).	Le modèle Qwen3-4B pour améliorer les prompts n'est pas installé (dossier files/llm : te/, tok_*.txt).
+Enhancing the prompt…	Amélioration du prompt…
+Enhancing the prompt… (up to a minute)	Amélioration du prompt… (jusqu'à une minute)
+Enhancing: %s	Amélioration : %s
+Could not enhance the prompt (log files/llm/llm.log)	Impossible d'améliorer le prompt (journal files/llm/llm.log)
+Prompt enhanced	Prompt amélioré
+Little free memory (%d MB): close other apps, or the generation may stop	Peu de mémoire libre (%d Mo) : fermez d’autres applications, sinon la génération peut s’arrêter
+Stopped: out of memory	Arrêté : mémoire insuffisante
+Loading the LoRA…	Chargement de la LoRA…
+For editing the size is at most 1024×768	Pour la retouche, la taille est de 1024×768 au maximum
+The prompt is too long for this size: shorten it or pick a smaller size	Le prompt est trop long pour cette taille : raccourcissez-le ou choisissez une taille plus petite
+Generation failed: %s (log files/mage/mage.log)	Échec de la génération : %s (journal files/mage/mage.log)
+Enhance prompts on the NPU (slower)	Améliorer les prompts sur le NPU (plus lent)
+By default Qwen3-4B runs on the CPU: about 5 tokens per second. On the NPU it is about 1.3 tokens per second, but the CPU stays free.	Par défaut, Qwen3-4B tourne sur le CPU : environ 5 tokens par seconde. Sur le NPU, c'est environ 1,3 token par seconde, mais le CPU reste libre.
+Base model (no turbo)	Modèle de base (sans turbo)
+Two network passes per step (CFG): a picture takes 10-15 times longer than with the turbo models.	Deux passes du réseau par étape (CFG) : une image prend 10 à 15 fois plus de temps qu’avec les modèles turbo.
+Steps	Étapes
+Negative prompt	Prompt négatif
+Mage-Flow notices (changes made)	Mentions Mage-Flow (modifications apportées)
+LoRA for Anima	LoRA pour Anima
+Pick your own .safetensors file made for Anima (kohya, diffusers/PEFT, LoKr and LoHa formats; 28 or 40 blocks). It is checked as soon as you pick it. Strength 1.00 is the author's setting. The LoRA is folded into the model weights when the model loads, so the first picture with a new LoRA (or a new strength) takes 10-15 seconds longer; the folded weights are kept as 8-bit blocks (about 2 GB of storage for the last LoRA). The text-encoder part of a LoRA is not applied.	Choisissez votre propre fichier .safetensors conçu pour Anima (formats kohya, diffusers/PEFT, LoKr et LoHa ; 28 ou 40 blocs). Il est vérifié dès que vous le choisissez. La force 1.00 est le réglage de l'auteur. La LoRA est fusionnée dans les poids du modèle au chargement, donc la première image avec une nouvelle LoRA (ou une nouvelle force) prend 10 à 15 secondes de plus ; les poids fusionnés sont conservés en blocs 8 bits (environ 2 Go de stockage pour la dernière LoRA). La partie encodeur de texte d'une LoRA n'est pas appliquée.
+Mage-Flow-Edit	Mage-Flow-Edit
+Mage-Flow-Edit-Turbo (Microsoft, 4B, MIT license) draws pictures and edits photos by a prompt in 4 steps, about 12 seconds a picture. The text encoder, the ViT, the transformer and the VAE all run on the NPU; the download is about 8.7 GB. To edit a photo, pick it in the Edit a photo block and describe what to change.	Mage-Flow-Edit-Turbo (Microsoft, 4B, licence MIT) dessine des images et retouche des photos à partir d’un prompt en 4 étapes, environ 12 secondes par image. L’encodeur de texte, le ViT, le transformer et le VAE tournent tous sur le NPU ; le téléchargement fait environ 8,7 Go. Pour retoucher une photo, choisissez-la dans le bloc « Retoucher une photo » et décrivez ce qu’il faut changer.
+Mage-Flow sizes	Tailles de Mage-Flow
+Both sides are multiples of 16 and the patch count (width/16 × height/16) is divisible by 32. For a picture: at most 6144 patches, for example 1536×1024. For editing: at most 3200 patches, for example 1024×768, because the photo is part of the computation too.	Les deux côtés sont des multiples de 16 et le nombre de patchs (largeur/16 × hauteur/16) est divisible par 32. Pour une image : 6144 patchs au maximum, par exemple 1536×1024. Pour la retouche : 3200 patchs au maximum, par exemple 1024×768, car la photo participe aussi au calcul.
+Today	Aujourd’hui
+Yesterday	Hier
+Menu	Menu
+Prompt	Prompt
+Pictures to edit	Images à retoucher
+Size	Taille
+Swap	Inverser
+Random	Aléatoire
+Seed  (−1 = random)	Seed  (−1 = aléatoire)
+Pictures per run	Images par lancement
+Turbo LoRA strength	Force de la LoRA turbo
+Picture 1  ·  %d×%d	Image 1  ·  %d×%d
+Photo  ·  %d×%d	Photo  ·  %d×%d
+Picture 1	Image 1
+Photo	Photo
+Replace	Remplacer
+Picture %d	Image %d
+Refer to the pictures in the prompt: "picture 1", "picture 2", e.g. "the character from picture 1 stands in the scene of picture 2".	Référez-vous aux images dans le prompt : « image 1 », « image 2 », p. ex. « le personnage de l’image 1 est dans la scène de l’image 2 ».
+The prompt says what to change, e.g. "make the sky a sunset".	Le prompt dit quoi changer, p. ex. « fais un ciel de coucher de soleil ».
+the file is larger than 2 GB	le fichier dépasse 2 Go
+Which sampler is this LoRA made for?	Pour quel sampler cette LoRA est-elle faite ?
+4 steps (like rapid-moss)	4 étapes (comme rapid-moss)
+8 steps (like DMD, needs 8 step)	8 étapes (comme DMD, demande 8 step)
+8 steps need the MOSS 8 step add-on	8 étapes demandent le module MOSS 8 step
+4 steps (like Lightning)	4 étapes (comme Lightning)
+8 steps (like plain Turbo)	8 étapes (comme le Turbo simple)
+Steps (%d–%d, default %d)	Étapes (%d–%d, par défaut %d)
+Enter a number from %d to %d	Saisissez un nombre de %d à %d
+Custom value…	Valeur personnalisée…
+Enter a number from 1 to 20	Saisissez un nombre de 1 à 20
+Model catalog	Catalogue de modèles
+None	Aucune
+Pick a file…	Choisir un fichier…
+Turbo LoRA	LoRA turbo
+~%d s	~%d s
+4 steps · no CFG · a picture in seconds	4 étapes · sans CFG · une image en quelques secondes
+20–30 steps · CFG and negative prompt	20–30 étapes · CFG et prompt négatif
+plain-sentence prompts, text in pictures	descriptions en phrases ordinaires, texte dans les images
+photo editing, up to 3 pictures	retouche de photos, jusqu’à 3 images
+4 steps · photo editing	4 étapes · retouche de photos
+Too large: at most 65536 patches (e.g. 4096×4096)	Trop grand : 65536 patchs au maximum (p. ex. 4096×4096)
+Tokens: %d / %d	Tokens : %d / %d
+  ·  negative: %d	  ·  négatif : %d
+  ·  too long	  ·  trop long
+Loaded on the NPU, generation starts at once	Chargé sur le NPU, la génération démarre tout de suite
+Unloaded · loads itself when you generate (~5 s)	Déchargé · se charge tout seul à la génération (~5 s)
+Prompt too long: %d tokens, the limit is %d. Shorten it.	Prompt trop long : %d tokens, la limite est de %d. Raccourcissez-le.
+Preparing the LoRA… (once for this set)	Préparation de la LoRA… (une seule fois pour cet ensemble)
+Preparing the turbo LoRA…	Préparation de la LoRA turbo…
+Black (AMOLED)	Noir (AMOLED)
+Accent colour from the system	Couleur d’accent du système
+Taken from the wallpaper (Android 12 and newer)	Reprise du fond d’écran (Android 12 et ultérieur)
+Compatible: rank %d, %d of 32 blocks, %d host layers	Compatible : rang %d, %d blocs sur 32, %d couches hôtes
+This LoRA is for another model. It does not fit Qwen-Image.	Cette LoRA est pour un autre modèle. Elle ne convient pas à Qwen-Image.
+This file does not look like a Qwen-Image LoRA: the expected layers (transformer_blocks) are missing.	Ce fichier ne ressemble pas à une LoRA de Qwen-Image : les couches attendues (transformer_blocks) manquent.
+Layer sizes do not match Qwen-Image (%s).	Les tailles des couches ne correspondent pas à Qwen-Image (%s).
+The rank is too large (%s). Up to 128 is supported.	Le rang est trop grand (%s). Jusqu’à 128 est pris en charge.
+The gate/proj layers take rank up to 64 (%s).	Les couches gate/proj acceptent un rang jusqu’à 64 (%s).
+The LoRA has blocks that Qwen-Image does not have (%s).	La LoRA contient des blocs que Qwen-Image n’a pas (%s).
+Search by name or author…	Rechercher par nom ou auteur…
+Installed	Installés
+Fits this phone	Convient à ce téléphone
+Models on the phone: %s GB  ·  free %.1f GB	Modèles sur le téléphone : %s Go  ·  libre %.1f Go
+Old version	Ancienne version
+%d of %d installed	%d sur %d installés
+Nothing found	Rien trouvé
+The first Anima model also fetches the shared files (%s GB): text encoder and VAE, once.	Le premier modèle Anima télécharge aussi les fichiers communs (%s Go) : encodeur de texte et VAE, une seule fois.
+partly	en partie
+GB	Go
+Install MOSS-Image first	Installez d’abord MOSS-Image
+Steps and the Turbo LoRA	Étapes et la LoRA turbo
+Only base models are downloaded. Speed comes from a separate Turbo LoRA: pick its file (.safetensors) in the row under the model; any LoRA made for that model works, for example Lightning for Qwen, 8-step DMD for MOSS-Image, Turbo v1.1 for Anima. The number of steps is set by hand in the Steps block: use what the LoRA was made for (usually 4 or 8). Without a Turbo LoRA more steps are needed (Anima also uses CFG). Fewer steps than the LoRA expects look blurry, more only cost time. The Turbo LoRA strength has a slider.	Seuls les modèles de base sont téléchargés. La vitesse vient d’une LoRA turbo séparée : choisissez son fichier (.safetensors) dans la ligne sous le modèle ; toute LoRA faite pour ce modèle convient, par exemple Lightning pour Qwen, DMD 8 étapes pour MOSS-Image, Turbo v1.1 pour Anima. Le nombre d’étapes se règle à la main dans le bloc « Étapes » : prenez celui pour lequel la LoRA a été faite (souvent 4 ou 8). Sans LoRA turbo, il faut plus d’étapes (Anima utilise aussi le CFG). Moins d’étapes que la LoRA n’en attend donne une image floue, plus ne fait que coûter du temps. La force de la LoRA turbo a un curseur.
+The negative prompt field is shown for base Anima models without a Turbo LoRA, where CFG is used. With a Turbo LoRA CFG is off (scale 1), a negative prompt would change nothing and the field is hidden. Simply leave unwanted things out of the prompt.	Le champ du prompt négatif s’affiche pour les modèles de base d’Anima sans LoRA turbo, où le CFG est utilisé. Avec une LoRA turbo, le CFG est désactivé (échelle 1), un prompt négatif ne changerait rien et le champ est masqué. N’écrivez simplement pas dans le prompt ce que vous ne voulez pas.
+MOSS-Image 5B (Apache-2.0) is a second, larger model: describe pictures in plain sentences, not tags. The text encoder, the transformer and the decoder all run on the NPU. It needs about 14 GB of storage and was tested on a phone with 12 GB of RAM. Its weights are streamed from storage for every picture: about 30 s for 512×768, about 80 s for 1 Mpx. There is nothing to preload. For 4 or 8 steps pick a Turbo LoRA file (rapid-moss: 4 steps, the 8-step DMD by lodestones: 8 steps) and set the same number of steps.	MOSS-Image 5B (Apache-2.0) est un second modèle, plus grand : décrivez les images avec des phrases ordinaires, pas avec des tags. L’encodeur de texte, le transformer et le décodeur tournent tous sur le NPU. Il faut environ 14 Go de stockage ; testé sur un téléphone de 12 Go de RAM. Les poids sont lus depuis le stockage pour chaque image : environ 30 s pour 512×768, environ 80 s pour 1 Mpx. Rien à précharger. Pour 4 ou 8 étapes, choisissez un fichier de LoRA turbo (rapid-moss : 4 étapes, le DMD 8 étapes de lodestones : 8 étapes) et réglez le même nombre d’étapes.
+Any size works: both sides are multiples of 16, at least 256, at most 6144 patches (width/16 × height/16), for example 1536×1024. The turbo adapters were trained at about 1 Mpx (1024×1024, 832×1216…), but smaller sizes also work. Sizes without a ready decoder are decoded in tiles, so the tone can shift slightly.	Toute taille convient : les deux côtés sont des multiples de 16, au moins 256, au plus 6144 patchs (largeur/16 × hauteur/16), par exemple 1536×1024. Les adaptateurs turbo ont été entraînés sur environ 1 Mpx (1024×1024, 832×1216…), mais des tailles plus petites fonctionnent aussi. Les tailles sans décodeur prêt sont décodées par tuiles ; la teinte peut donc légèrement changer.
+Pick your own .safetensors file made for Anima (kohya, diffusers/PEFT, LoKr and LoHa formats; 28 or 40 blocks). It is checked as soon as you pick it. Strength 1.00 is the author's setting. A Turbo LoRA and a regular LoRA can be used together: they are folded into the weights in one pass. Folding happens on load: the first picture with a new set (or a new strength) waits about 12-13 s, with the status "Preparing the LoRA…". The folded weights are kept as 8-bit blocks (about 2 GB of storage) for the last set only: going back to an earlier set takes those seconds again. The text-encoder part of a LoRA is not applied.	Choisissez votre propre fichier .safetensors fait pour Anima (formats kohya, diffusers/PEFT, LoKr et LoHa ; 28 ou 40 blocs). Il est vérifié dès que vous le choisissez. La force 1,00 est le réglage de l’auteur. Une LoRA turbo et une LoRA ordinaire peuvent être utilisées ensemble : elles sont intégrées aux poids en une seule passe. Cela se fait au chargement : la première image avec un nouvel ensemble (ou une nouvelle force) attend environ 12 à 13 s, avec l’état « Préparation de la LoRA… ». Les poids intégrés sont conservés en blocs de 8 bits (environ 2 Go de stockage) pour le dernier ensemble seulement : revenir à un ensemble précédent coûte à nouveau ces secondes. La partie encodeur de texte d’une LoRA n’est pas appliquée.
+Pick your own .safetensors file made for MOSS-Image (LoRAs for FLUX, SDXL and other models do not fit). It is checked as soon as you pick it, and if it does not fit the app says why. Strength 1.00 is the author's setting: lower is weaker, higher is stronger. The first picture with a new LoRA or strength spends about 15 s preparing it (temporary files of about 300 MB). The slots take a LoRA of rank up to 128; one LoRA replaces the Turbo slot. Using a LoRA is subject to its author's license.	Choisissez votre propre fichier .safetensors fait pour MOSS-Image (les LoRA pour FLUX, SDXL et d’autres modèles ne conviennent pas). Il est vérifié dès que vous le choisissez et, s’il ne convient pas, l’application dit pourquoi. La force 1,00 est le réglage de l’auteur : moins est plus faible, plus est plus fort. La première image avec une nouvelle LoRA ou force passe environ 15 s à la préparer (fichiers temporaires d’environ 300 Mo). Les emplacements acceptent une LoRA de rang jusqu’à 128 ; une LoRA remplace l’emplacement turbo. L’utilisation d’une LoRA est soumise à la licence de son auteur.
+Qwen-Image-2.1-Turbo	Qwen-Image-2.1-Turbo
+Qwen-Image 2.1 Turbo (Qwen team) draws legible text in pictures and follows long prompts written as plain sentences. For 4 steps pick a Turbo LoRA file (for example Lightning by LightX2V) in the row under the model; preparing it takes seconds and is kept in a small cache (about 16 MB). The text encoder, the ViT, the transformer and the VAE all run on the NPU; it needs about 14 GB of storage and a phone with 12 GB of RAM is recommended. Non-commercial use only (Qwen Research License).	Qwen-Image 2.1 Turbo (équipe Qwen) dessine du texte lisible dans les images et suit de longs prompts écrits en phrases ordinaires. Pour 4 étapes, choisissez un fichier de LoRA turbo (par exemple Lightning de LightX2V) dans la ligne sous le modèle ; la préparation prend quelques secondes et est gardée dans un petit cache (environ 16 Mo). L’encodeur de texte, le ViT, le transformer et le VAE tournent tous sur le NPU ; il faut environ 14 Go de stockage et un téléphone de 12 Go de RAM est recommandé. Usage non commercial uniquement (Qwen Research License).
+Not enough space for a copy of the file	Pas assez d'espace pour une copie du fichier
+Copying the file…	Copie du fichier…
+The file does not fit: %s	Le fichier ne convient pas : %s
+Regular (20 steps, CFG and negative prompt; a Turbo LoRA can be added as a file)	Classique (20 étapes, CFG et prompt négatif ; une LoRA Turbo peut être ajoutée en fichier)
+Already distilled Turbo (4 steps, no CFG)	Turbo déjà distillé (4 étapes, sans CFG)
+A BF16 / FP16 / FP32 file, blocks: %d (%s). Needs %.1f GB of free space, about a minute.	Un fichier BF16 / FP16 / FP32, blocs : %d (%s). Nécessite %.1f Go d'espace libre, environ une minute.
+What to pick.\n• Regular (base): a checkpoint without acceleration, as the author published it (on Civitai: base, v1.x and so on). It runs at 20-30 steps with CFG 3-5 for the best quality; add a Turbo LoRA file in the picture settings to speed it up.\n• Turbo: the author's name or description says turbo, 4 step or distilled, so the acceleration is already merged into the weights. It runs at 4 steps without CFG and is the fastest.\nNot sure? Pick Regular: a Turbo checkpoint works there too, you will just see extra fields (CFG, negative prompt).	Que choisir ?\n• Classique (base) : un checkpoint sans accélération, tel que l'auteur l'a publié (sur Civitai : base, v1.x, etc.). Il tourne en 20 à 30 étapes avec un CFG de 3 à 5 pour la meilleure qualité ; pour l'accélérer, ajoutez un fichier LoRA Turbo dans les réglages de l'image.\n• Turbo : le nom ou la description de l'auteur mentionne turbo, 4 step ou distilled, donc l'accélération est déjà fusionnée dans les poids. Il tourne en 4 étapes sans CFG et c'est le plus rapide.\nVous hésitez ? Choisissez Classique : un checkpoint Turbo y fonctionne aussi, vous verrez simplement des champs en plus (CFG, prompt négatif).
+Own Anima checkpoint	Checkpoint Anima personnel
+Convert	Convertir
+Base files are needed	Fichiers de base requis
+Every Anima model needs the common files: the text encoder and the VAE (about %.1f GB). Download them now and go on?	Chaque modèle Anima a besoin des fichiers communs : l'encodeur de texte et le VAE (environ %.1f Go). Les télécharger maintenant et continuer ?
+Anima base files	Fichiers de base Anima
+A model with this name exists: delete it or use another name	Un modèle portant ce nom existe déjà : supprimez-le ou choisissez un autre nom
+Not enough free space	Pas assez d'espace libre
+Converting…	Conversion…
+Block %s of %s	Bloc %s sur %s
+Done: the model is added	Terminé : le modèle est ajouté
+Failed: %s	Échec : %s
+Sampler	Échantillonneur
+default	par défaut
+Scheduler	Planificateur
+＋ Own Anima checkpoint (BF16/FP16)	＋ Checkpoint Anima personnel (BF16/FP16)
+None · 6 steps	Aucune · 6 étapes
+33B · 6 steps · pictures from 1 MP, minutes per picture	33B · 6 étapes · images à partir de 1 MP, plusieurs minutes par image
+Generation failed: %s (log files/h3/h3.log)	Échec de la génération : %s (journal files/h3/h3.log)
+In the queue: %d	Dans la file : %d
+Enter a number	Saisissez un nombre
+＋ Own Anima checkpoint (.safetensors, BF16/FP16)	＋ Checkpoint Anima personnel (.safetensors, BF16/FP16)
+Own models: none yet. The “＋ Own Anima checkpoint” button above converts a .safetensors file on the phone.	Modèles personnels : aucun pour l'instant. Le bouton « ＋ Checkpoint Anima personnel » ci-dessus convertit un fichier .safetensors directement sur le téléphone.
+Own models (%d)  %s	Modèles personnels (%d)  %s
+%s · %d blocks · %s GB on the phone\nid: %s	%s · %d blocs · %s Go sur le téléphone\nid : %s
+regular	classique
+Delete "%s"? The model files are removed from the phone (the original checkpoint is not touched).	Supprimer « %s » ? Les fichiers du modèle sont effacés du téléphone (le checkpoint d'origine n'est pas touché).
+Width and height must be multiples of 32	La largeur et la hauteur doivent être des multiples de 32
+Token count (%d) must be divisible by 32, e.g. 512×512, 768×1024, 1024×1024	Le nombre de tokens (%d) doit être divisible par 32, par exemple 512×512, 768×1024, 1024×1024
+Too large: at most 4096 tokens (2048×2048)	Trop grand : 4096 tokens au maximum (2048×2048)
+＋ Add	＋ Ajouter
+Remove	Retirer
+Remove "%s" from the list?	Retirer « %s » de la liste ?
+Own .safetensors files for Anima (kohya, diffusers/PEFT, LoKr, LoHa): add as many as you need, each with its own switch and strength. They are folded into the model when it loads, so the first picture with a new set takes 10-15 seconds longer.	Vos propres fichiers .safetensors pour Anima (kohya, diffusers/PEFT, LoKr, LoHa) : ajoutez-en autant que nécessaire, chacun avec son interrupteur et sa force. Ils sont fusionnés dans le modèle au chargement, donc la première image avec un nouvel ensemble prend 10 à 15 secondes de plus.
+Active: %d of %d. A new set or strength makes the first picture 10-15 seconds slower.	Actives : %d sur %d. Un nouvel ensemble ou une nouvelle force ralentit la première image de 10 à 15 secondes.
+Rename	Renommer
+LoRA name	Nom de la LoRA
+Keep metadata in the picture	Conserver les métadonnées dans l'image
+The prompt, seed and model are written into the PNG so the settings can be restored from it. Off: the file stays clean (handy before sharing); the details are still kept in the app's gallery.	Le prompt, le seed et le modèle sont écrits dans le PNG pour pouvoir restaurer les réglages à partir de lui. Désactivé : le fichier reste propre (pratique avant de partager) ; les détails restent dans la galerie de l'application.
+  ·  negative: %d / %d	  ·  négatif : %d / %d
+Presets ▾	Préréglages ▾
+up to 0.5 MP	jusqu'à 0,5 MP
+≈ 1 MP	≈ 1 MP
+≈ 2 MP	≈ 2 MP
+3+ MP	3+ MP
+Any size	Toutes les tailles
+No sizes match these filters	Aucune taille ne correspond à ces filtres
+MP	MP
+＋ Own Anima checkpoint (BF16/FP16/FP32)	＋ Checkpoint Anima personnel (BF16/FP16/FP32)
+＋ Own Anima checkpoint (.safetensors, BF16/FP16/FP32)	＋ Checkpoint Anima personnel (.safetensors, BF16/FP16/FP32)
+Model name	Nom du modèle
+Reset	Réinitialiser
+Update for the shared files	Mise à jour des fichiers partagés
+The text encoder / VAE changed in the catalog (%s GB). The update fixes, for example, noise on the second picture with a long prompt. The models stay as they are.	L'encodeur de texte et le VAE du catalogue ont changé (%s Go). La mise à jour corrige par ex. le bruit sur la deuxième image avec un long prompt. Les modèles restent inchangés.
+Update  %s GB	Mettre à jour  %s Go
+Cancelled: you can resume	Annulé : vous pouvez reprendre
+Shared files updated	Fichiers partagés mis à jour
+How many denoising steps the model takes. More steps: finer detail but a slower picture, and only up to a point. Use the number recommended for the model: base Anima usually wants 20–30, Turbo and Lightning models 4–8. An orange number means you changed the recommended value.	Le nombre d'étapes de débruitage du modèle. Plus d'étapes : plus de détails mais une image plus lente, et seulement jusqu'à un certain point. Utilisez le nombre recommandé pour le modèle : les modèles de base Anima demandent en général 20–30, les modèles Turbo et Lightning 4–8. Un nombre orange signifie que vous avez modifié la valeur recommandée.
+How strictly the picture follows the prompt. Higher: closer to the description but harsher contrast and more artifacts; lower: freer and softer. Base models work well at about 3–5, Turbo models use 1. A value above 1 slows every step because the model runs twice (with and without the prompt), and only then is the negative prompt used.	À quel point l'image suit strictement le prompt. Plus haut : plus proche de la description mais contraste plus dur et plus d'artefacts ; plus bas : plus libre et plus doux. Les modèles de base fonctionnent bien vers 3–5, les modèles Turbo utilisent 1. Une valeur supérieure à 1 ralentit chaque étape car le modèle calcule deux fois (avec et sans prompt), et seulement alors le prompt négatif est utilisé.
+The algorithm the model uses to walk from noise to the picture. Different samplers give a slightly different look and speed. euler is the safe default, euler_a and the dpm++ variants add more variation, lcm is for models made for very few steps.	L'algorithme que le modèle utilise pour passer du bruit à l'image. Les samplers donnent un rendu et une vitesse légèrement différents. euler est le choix sûr par défaut, euler_a et les variantes dpm++ ajoutent de la variation, lcm est pour les modèles conçus pour très peu d'étapes.
+How the steps are spread over the noise levels. “default” uses what the sampler normally takes. karras and exponential spend more steps on fine detail, simple and sgm_uniform spread them evenly. If unsure, leave it at default.	La répartition des étapes sur les niveaux de bruit. « Par défaut » reprend ce que le sampler utilise normalement. karras et exponential consacrent plus d'étapes aux détails fins, simple et sgm_uniform les répartissent également. En cas de doute, laissez par défaut.
+The number that fixes the random noise the picture starts from. The same seed with the same prompt and settings gives the same picture. −1 picks a new random one every time; type a number to repeat or fine-tune a result.	Le nombre qui fixe le bruit aléatoire dont part l'image. Le même seed avec le même prompt et les mêmes réglages donne la même image. −1 en choisit un nouveau au hasard à chaque fois ; saisissez un nombre pour répéter ou affiner un résultat.
+How many denoising steps the model takes. More steps: finer detail but a slower picture, and only up to a point. Use the number recommended for the model: fast models (Turbo, Lightning) need about 4–8 steps, regular ones 20–30. An orange number means you changed the recommended value.	Le nombre d'étapes de débruitage du modèle. Plus d'étapes : plus de détails mais une image plus lente, et seulement jusqu'à un certain point. Utilisez le nombre recommandé pour le modèle : les modèles rapides (Turbo, Lightning) demandent environ 4–8 étapes, les modèles normaux 20–30. Un nombre orange signifie que vous avez modifié la valeur recommandée.
+How strictly the picture follows the prompt. Higher: closer to the description but harsher contrast and more artifacts; lower: freer and softer. Regular models work well at about 3–5, fast (Turbo) models use 1. A value above 1 slows every step because the model runs twice (with and without the prompt), and only then is the negative prompt used.	À quel point l'image suit strictement le prompt. Plus haut : plus proche de la description mais contraste plus dur et plus d'artefacts ; plus bas : plus libre et plus doux. Les modèles normaux fonctionnent bien vers 3–5, les modèles rapides (Turbo) utilisent 1. Une valeur supérieure à 1 ralentit chaque étape car le modèle calcule deux fois (avec et sans prompt), et seulement alors le prompt négatif est utilisé.
+A LoRA is a small .safetensors file that changes a model's style or teaches it a character, object or look. Only files trained for the same model fit (a LoRA made for another model will not work). Add as many as you need: each has its own switch and strength (1.00 is the author's setting, lower is weaker, higher is stronger). A LoRA is merged into the model while it loads, so the first picture with a new set or strength takes a little longer. Using a LoRA is subject to its author's license.	Un LoRA est un petit fichier .safetensors qui change le style d'un modèle ou lui apprend un personnage, un objet ou un rendu. Seuls conviennent les fichiers entraînés pour le même modèle (un LoRA fait pour un autre modèle ne fonctionnera pas). Ajoutez-en autant que nécessaire : chacun a son propre interrupteur et sa force (1.00 est le réglage de l'auteur, plus bas est plus faible, plus haut plus fort). Un LoRA est fusionné au modèle pendant le chargement, donc la première image avec un nouvel ensemble ou une nouvelle force prend un peu plus de temps. L'utilisation d'un LoRA est soumise à la licence de son auteur.
+Prompt templates	Modèles de prompt
+Negative prompt templates	Modèles de prompt négatif
+Save the current negative prompt	Enregistrer le prompt négatif actuel
+Clear all	Tout effacer
+Clear the prompt history? Pictures in the gallery stay.	Effacer l'historique des prompts ? Les images de la galerie sont conservées.
+Pack all	Tout archiver
+Nothing to pack	Rien à archiver
+Packing %d of %d…	Archivage de %d sur %d…
+The archive is saved in Downloads: %d pictures, %.1f MB	L'archive est enregistrée dans Téléchargements : %d images, %.1f Mo
+Archive name	Nom de l'archive
+Saved to: %s (.zip)	Enregistrée dans : %s (.zip)
+Pack	Archiver
+The archive is saved: %d pictures, %.1f MB	L'archive est enregistrée : %d images, %.1f Mo
+Downloads	Téléchargements
+Internal storage	Stockage interne
+Where to save archives	Où enregistrer les archives
+Choose a folder…	Choisir un dossier…
+Could not open the picture: %s	Impossible d'ouvrir l'image : %s
+Wallpaper	Fond d'écran
+Own	Personnalisé
+Choose a picture…	Choisir une image…
+Remove the wallpaper	Supprimer le fond d'écran
+Block transparency	Transparence des blocs
+Wallpaper dimming	Assombrissement du fond
+Pinch to zoom, drag to move	Pincez pour zoomer, glissez pour déplacer
+Position and scale	Position et échelle
+Loaded	Chargé
+Unloaded	Déchargé
+The model is distributed under the MiniMax-H3-Image Community License Agreement (the licence text downloads with the files). It must not be used in the United States, the European Union, the United Kingdom or South Korea, and its outputs must not be used to improve other AI models. Size: %s GB. Download?	Le modèle est distribué sous la MiniMax-H3-Image Community License Agreement (le texte de la licence est téléchargé avec les fichiers). Il ne doit pas être utilisé aux États-Unis, dans l'Union européenne, au Royaume-Uni ni en Corée du Sud, et ses résultats ne doivent pas servir à améliorer d'autres modèles d'IA. Taille : %s Go. Télécharger ?
+Accept and download	Accepter et télécharger
+Tokens per frame (%d) must be divisible by 32, e.g. 512×512, 1024×576, 768×768	Le nombre de tokens par image (%d) doit être divisible par 32, par ex. 512×512, 1024×576, 768×768
+Video too large: reduce the size or the frame count	Vidéo trop grande : réduisez la taille ou le nombre d'images
+Patch count (%d) must be divisible by 32, e.g. 512×512, 768×1024, 1024×1024	Le nombre de patchs (%d) doit être divisible par 32, par ex. 512×512, 768×1024, 1024×1024
+The picture is too large to upscale	L'image est trop grande pour être agrandie
+Too large for x4: choose x2	Trop grand pour ×4 : choisissez ×2
+Token count (%d) must be divisible by 32, e.g. 512×384, 384×512, 512×512	Le nombre de tokens (%d) doit être divisible par 32, par ex. 512×384, 384×512, 512×512
+Cannot play the video	Impossible de lire la vidéo
+An upscale is already running	Un agrandissement est déjà en cours
+×4 · photo	×4 · photo
+×4 · anime	×4 · anime
+×2 · photo	×2 · photo
+×2 · anime	×2 · anime
+Upscale (Real-ESRGAN, NPU)	Agrandir (Real-ESRGAN, NPU)
+Download needed	Téléchargement nécessaire
+The upscaling network (%s, %d MB) is downloaded once from Hugging Face. Real-ESRGAN licence: BSD-3.	Le réseau d'agrandissement (%s, %d Mo) est téléchargé une seule fois depuis Hugging Face. Licence de Real-ESRGAN : BSD-3.
+anime	anime
+photo	photo
+Downloading…	Téléchargement…
+Download failed: %s	Échec du téléchargement : %s
+Upscaling…	Agrandissement…
+Upscale failed: %s	Échec de l'agrandissement : %s
+Done: a new picture in the gallery	Terminé : une nouvelle image dans la galerie
+%d fps	%d ips
+%d frames (%.1f s at %d fps)	%d images (%.1f s à %d ips)
+Frame rate	Fréquence d'images
+Frames	Images
+How many denoising steps the model takes. More steps: finer detail but a slower picture, and only up to a point. Use the number recommended for the model: fast models (Turbo, Lightning) need about 4–8 steps, regular ones 20–30.	Combien d'étapes de débruitage le modèle effectue. Plus d'étapes : des détails plus fins, mais une image plus lente, et seulement jusqu'à un certain point. Utilisez le nombre recommandé pour le modèle : les modèles rapides (Turbo, Lightning) demandent environ 4–8 étapes, les modèles ordinaires 20–30.
+Clip length (the list depends on the model: LTX 17–97 frames, Ref2VA 22–90). Longer clips make every step slower (attention grows with the number of frames) and the decoding longer, and limit the picture size that fits in memory.	Durée du clip (la liste dépend du modèle : LTX 17–97 images, Ref2VA 22–90). Les clips plus longs ralentissent chaque étape (l'attention croît avec le nombre d'images), allongent le décodage et limitent la taille d'image qui tient en mémoire.
+Frames per second of the finished MP4. It only changes the playback speed: the model was trained at 24 fps, so 24–25 looks the most natural and lower values give slow motion.	Images par seconde du MP4 final. Cela ne change que la vitesse de lecture : le modèle a été entraîné à 24 ips, donc 24–25 paraît le plus naturel et les valeurs plus basses donnent un effet de ralenti.
+The photo is a reference: the person, animal or object in it appears in the video; say in the prompt what happens and how the camera moves. Take the setting from the prompt.	La photo sert de référence : la personne, l'animal ou l'objet qu'elle montre apparaît dans la vidéo ; dites dans la description ce qui se passe et comment la caméra bouge. Le décor vient de la description.
+Pick a reference photo (optional): the subject of the photo appears in the video. Without one the video is made from the prompt alone.	Choisissez une photo de référence (facultatif) : le sujet de la photo apparaît dans la vidéo. Sans photo, la vidéo est créée à partir de la description seule.
+The photo becomes the first frame of the video; say in the prompt what happens and how the camera moves.	La photo devient la première image de la vidéo ; dites dans la description ce qui se passe et comment la caméra bouge.
+Pick a photo to bring it to life (image to video). Without one the video is made from the prompt alone.	Choisissez une photo pour lui donner vie (image vers vidéo). Sans photo, la vidéo est créée à partir de la description seule.
+33B · 4 steps · video from a prompt and a reference photo, no sound	33B · 4 étapes · vidéo à partir d'une description et d'une photo de référence, sans son
+22B · 8 steps · 17-frame video, no sound	22B · 8 étapes · vidéo de 17 images, sans son
+5.6B · 16 steps · photorealism, text in pictures	5.6B · 16 étapes · photoréalisme, texte dans les images
+Create video  ·  ~%d s	Créer la vidéo  ·  ~%d s
+Generation failed: %s (log files/klein/klein.log)	Échec de la génération : %s (journal files/klein/klein.log)
+Decoding the video…	Décodage de la vidéo…
+The image encoder file (files/ltx/vae/etile.bin) is missing: image to video is unavailable	Le fichier de l'encodeur d'images (files/ltx/vae/etile.bin) est absent : image vers vidéo n'est pas disponible
+Saving the video…	Enregistrement de la vidéo…
+Generation failed: %s (log files/ltx/ltx.log)	Échec de la génération : %s (journal files/ltx/ltx.log)
+Decoding the video %d/%d…	Décodage de la vidéo %d/%d…
+The image encoder file (files/r2v/enc/henc.bin) is missing: the reference photo is unavailable	Le fichier de l'encodeur d'images (files/r2v/enc/henc.bin) est absent : la photo de référence n'est pas disponible
+Generation failed: %s (log files/r2v/r2v.log)	Échec de la génération : %s (journal files/r2v/r2v.log)
+Upscaler	Agrandisseur
+Enlarges a finished picture on the NPU. The button is in the picture viewer. BSD-3  ·  Xintao Wang et al.	Agrandit une image terminée sur le NPU. Le bouton se trouve dans la visionneuse d'images. BSD-3  ·  Xintao Wang et al.
+Anime	Anime
+%s / %s GB	%s / %s Go
+The model is distributed under the FLUX Kommunity License (Black Forest Labs; the licence text downloads with the files). Use is non-commercial (commercial use only on the licence's terms) and its outputs must not be used to train or improve other AI models. Size: %s GB. Download?	Le modèle est distribué sous la FLUX Kommunity License (Black Forest Labs ; le texte de la licence est téléchargé avec les fichiers). L'usage est non commercial (usage commercial uniquement selon les conditions de la licence) et ses résultats ne doivent pas servir à entraîner ni à améliorer d'autres modèles d'IA. Taille : %s Go. Télécharger ?
+The model is distributed under the LTX-2 Community License Agreement (Lightricks; the licence text downloads with the files): free for organisations with annual revenue under 10 million USD, and the use restrictions of the licence apply. The Gemma text encoder (Google) is used under the Gemma terms. Size: %s GB. Download?	Le modèle est distribué sous la LTX-2 Community License Agreement (Lightricks ; le texte de la licence est téléchargé avec les fichiers) : gratuit pour les organisations dont le chiffre d'affaires annuel est inférieur à 10 millions de dollars, et les restrictions d'usage de la licence s'appliquent. L'encodeur de texte Gemma (Google) est utilisé selon les conditions de Gemma. Taille : %s Go. Télécharger ?
+FLUX.3 Klein notices (changes made)	Mentions FLUX.3 Klein (modifications apportées)
+LTX-2.5 notices (changes made)	Mentions LTX-2.5 (modifications apportées)
+LTX-2.5 Video	LTX-2.5 Video
+LTX-2.5 (Lightricks, 22B, distilled) makes a short video from a prompt: 17–97 frames (17 by default), a frame rate of your choice for the MP4, no sound. The Gemma text encoder, the 48 DiT blocks (8 steps, no CFG) and the VAE run on the NPU; a whole clip takes about a minute and a half. The model files (about 27 GB) are put into files/ltx by hand; the model is not in the download catalog (LTX-2 Community License). The result is an MP4 next to a preview frame in the history (the ▶ button).	LTX-2.5 (Lightricks, 22B, distillé) crée une courte vidéo à partir d'un prompt : 17–97 images (17 par défaut), fréquence d'images du MP4 au choix, sans son. L'encodeur de texte Gemma, les 48 blocs DiT (8 étapes, sans CFG) et le VAE tournent sur le NPU ; un clip complet prend environ une minute et demie. Les fichiers du modèle (environ 27 Go) se placent à la main dans files/ltx ; le modèle n'est pas dans le catalogue de téléchargement (LTX-2 Community License). Le résultat est un MP4 à côté d'une image d'aperçu dans l'historique (bouton ▶).
+MiniMax H3 Ref2VA Video	MiniMax H3 Ref2VA Video
+MiniMax-H3 Ref2VA (33B) makes a video from a prompt and, optionally, a reference photo: the person, animal or object in the photo appears in the video while the setting and the motion come from the prompt. 22–90 frames, 4 steps (distilled turbo LoRA, no CFG), no sound. The files (files/r2v) are put in by hand, the text encoder is shared with MiniMax-H3-Image (files/h3/te). MiniMax H3 Community licence: not for the US, EU, UK and Korea.	MiniMax-H3 Ref2VA (33B) crée une vidéo à partir d'une description et, en option, d'une photo de référence : la personne, l'animal ou l'objet de la photo apparaît dans la vidéo, tandis que le décor et le mouvement viennent de la description. 22–90 images, 4 étapes (LoRA turbo distillée, sans CFG), sans son. Les fichiers (files/r2v) sont placés à la main, l'encodeur de texte est partagé avec MiniMax-H3-Image (files/h3/te). Licence MiniMax H3 Community : pas pour les États-Unis, l'UE, le Royaume-Uni et la Corée.
+Ref2VA sizes	Tailles Ref2VA
+Both sides are multiples of 32, at least 256; the tokens per frame (width/32 × height/32) must be divisible by 32, e.g. 512×512, 768×512, 1024×576, 768×768, 1024×1024. At most 16000 tokens in total (latent frames × tokens per frame): 1024×576 gives 56 frames in ~20 minutes, 512×512 gives 22 frames in ~5 minutes. Clip length and size change the time almost quadratically.	Les deux côtés sont des multiples de 32, au moins 256 ; les tokens par image (largeur/32 × hauteur/32) doivent être divisibles par 32, par ex. 512×512, 768×512, 1024×576, 768×768, 1024×1024. Au plus 16000 tokens au total (images latentes × tokens par image) : 1024×576 donne 56 images en ~20 minutes, 512×512 donne 22 images en ~5 minutes. La durée et la taille du clip font varier le temps presque de façon quadratique.
+LTX sizes	Tailles LTX
+Both sides are multiples of 32, at least 256; the token count 3 × (width/32) × (height/32) must be divisible by 32, for example 512×384, 384×512, 512×512, 768×512, 768×768. Write the prompt in detail, in English: who, what they do, the light, the camera.	Les deux côtés sont des multiples de 32, au moins 256 ; le nombre de tokens 3 × (largeur/32) × (hauteur/32) doit être divisible par 32, par exemple 512×384, 384×512, 512×512, 768×512, 768×768. Rédigez la description en détail et en anglais : qui, ce qu'il fait, la lumière, la caméra.
+FLUX.3 Image Klein	FLUX.3 Image Klein
+FLUX.3 Image Klein (Black Forest Labs, 5.6B) is a photorealistic model that follows long prompts written as plain sentences and draws text. 16 steps, no CFG: about a minute for 512×512, 3–4 minutes for 1024×1024. The text encoder, the transformer and the decoder run on the NPU. FLUX Kommunity licence (non-commercial use only), so the model is installed by hand for now and is not in the catalog.	FLUX.3 Image Klein (Black Forest Labs, 5,6B) est un modèle photoréaliste qui suit des prompts longs écrits en phrases ordinaires et dessine du texte. 16 étapes, sans CFG : environ une minute pour 512×512, 3–4 minutes pour 1024×1024. L'encodeur de texte, le transformer et le décodeur tournent sur le NPU. Licence FLUX Kommunity (usage non commercial uniquement), le modèle est donc installé à la main pour l'instant et n'est pas dans le catalogue.
+Klein sizes	Tailles Klein
+Both sides are multiples of 16, the patch count (width/16 × height/16) is divisible by 32 and at most 6144 (for example 1536×1024), at least 256 on each side. Write the prompt in detail, as one connected paragraph.	Les deux côtés sont des multiples de 16, le nombre de patchs (largeur/16 × hauteur/16) est divisible par 32 et au plus 6144 (par exemple 1536×1024), au moins 256 par côté. Rédigez la description en détail, en un paragraphe continu.
+LTX-2.5 (Lightricks, 22B, distilled) makes a short video from a prompt: 17–97 frames (17 by default), a frame rate of your choice for the MP4, no sound. The Gemma text encoder, the 48 DiT blocks (8 steps, no CFG) and the VAE run on the NPU; a whole clip takes about a minute and a half. The model is in the download catalog (about 31 GB; LTX-2 Community License). The result is an MP4 next to a preview frame in the history (the ▶ button).	LTX-2.5 (Lightricks, 22B, distillé) crée une courte vidéo à partir d'une description : 17–97 images (17 par défaut), la fréquence d'images du MP4 au choix, sans son. L'encodeur de texte Gemma, les 48 blocs DiT (8 étapes, sans CFG) et le VAE tournent sur le NPU ; un clip complet prend environ une minute et demie. Le modèle est dans le catalogue de téléchargement (environ 31 Go ; LTX-2 Community License). Le résultat est un MP4 à côté d'une image d'aperçu dans l'historique (le bouton ▶).
+FLUX.3 Image Klein (Black Forest Labs, 5.6B) is a photorealistic model that follows long prompts written as plain sentences and draws text. 16 steps, no CFG: about a minute for 512×512, 3–4 minutes for 1024×1024. The text encoder, the transformer and the decoder run on the NPU. The model is in the download catalog (about 9 GB). FLUX Kommunity licence: non-commercial use only.	FLUX.3 Image Klein (Black Forest Labs, 5.6B) est un modèle photoréaliste qui suit de longues descriptions écrites en phrases ordinaires et dessine du texte. 16 étapes, sans CFG : environ une minute pour 512×512, 3–4 minutes pour 1024×1024. L'encodeur de texte, le transformeur et le décodeur tournent sur le NPU. Le modèle est dans le catalogue de téléchargement (environ 9 Go). Licence FLUX Kommunity : usage non commercial uniquement.
+Too large: at most %d patches together with the pictures	Trop grand : au plus %d patchs avec les images
+Mage-Flow-Edit-Turbo (Microsoft, 4B, MIT license) draws pictures and edits photos by a prompt in 4 steps, about 12 seconds a picture. The text encoder, the ViT, the transformer and the VAE all run on the NPU; the download is about 8.7 GB. To edit a photo, pick it in the Edit a photo block and describe what to change; you can add up to two more reference pictures and refer to them in the prompt ("picture 1", "picture 2").	Mage-Flow-Edit-Turbo (Microsoft, 4B, licence MIT) dessine des images et retouche des photos à partir d’un prompt en 4 étapes, environ 12 secondes par image. L’encodeur de texte, le ViT, le transformer et le VAE tournent tous sur le NPU ; le téléchargement fait environ 8,7 Go. Pour retoucher une photo, choisissez-la dans le bloc « Retoucher une photo » et décrivez ce qu’il faut changer ; vous pouvez ajouter jusqu’à deux images de référence de plus et les citer dans la description (« image 1 », « image 2 »).
+Both sides are multiples of 16 and the patch count (width/16 × height/16) is divisible by 32. The model works in windows, so there is no hard limit on the size: a picture, or an edit together with its pictures (each picture takes as many patches as the result), may have up to 24576 patches in all, for example 2048×2048 (about 3.5 minutes) or 1024×768 with three pictures. The bigger the size, the longer: the time grows about with the square of the patch count.	Les deux côtés sont des multiples de 16 et le nombre de patchs (largeur/16 × hauteur/16) est divisible par 32. Le modèle travaille par fenêtres, il n’y a donc pas de limite stricte de taille : une image, ou une retouche avec ses images (chaque image occupe autant de patchs que le résultat), peut compter jusqu’à 24576 patchs au total, par exemple 2048×2048 (environ 3,5 minutes) ou 1024×768 avec trois images. Plus la taille est grande, plus c’est long : le temps croît à peu près comme le carré du nombre de patchs.
+The video is larger than 1920x1088: not supported	La vidéo dépasse 1920x1088 : non prise en charge
+Save to gallery	Enregistrer dans la galerie
+Remove from favourites	Retirer des favoris
+Add to favourites	Ajouter aux favoris
+Reuse (prompt and seed)	Réutiliser (prompt et seed)
+Upscale…	Agrandir…
+×2 · SeedVR2 (diffusion, best quality)	×2 · SeedVR2 (diffusion, meilleure qualité)
+Upscale (NPU)	Agrandir (NPU)
+The SeedVR2 model (about 3.6 GB) is not installed yet: the files must be in files/seedvr2 (pack/, vae/). Download from the catalog will come later.	Le modèle SeedVR2 (environ 3,6 Go) n'est pas encore installé : les fichiers doivent se trouver dans files/seedvr2 (pack/, vae/). Le téléchargement depuis le catalogue viendra plus tard.
+Preparing…	Préparation…
+Again (new seed)	Encore (nouveau seed)
+Tags from a picture	Tags depuis une image
+Upscale	Agrandir
+Format for this model	Format pour ce modèle
+Template	Modèle
+Example 	Exemple 
+The WD EVA02 Tagger v3 model (SmilingWolf, Apache-2.0, %d MB, converted for the NPU) is downloaded once. It finds the Danbooru tags of a picture: use them in the prompt for Anima. It takes about 3 seconds.	Le modèle WD EVA02 Tagger v3 (SmilingWolf, Apache-2.0, %d Mo, converti pour le NPU) est téléchargé une seule fois. Il trouve les tags Danbooru d'une image : utilisez-les dans le prompt pour Anima. Cela prend environ 3 secondes.
+Finding the tags…	Recherche des tags…
+About 5 seconds	Environ 5 secondes
+no tags found	aucun tag trouvé
+Tags of the picture	Tags de l'image
+Use it	Utiliser
+Add	Ajouter
+Negative prompt for Turbo (NAG, experiment)	Prompt négatif pour Turbo (NAG, expérience)
+Works on Turbo without CFG: the text attention is run once more for the negative prompt (its field appears under the prompt), with no second pass of the model. Strength: how hard to push away from the negative. Limit (tau): caps over-burning. Blend (alpha): share of the NAG result. For now about twice as slow as plain Turbo. For Anima 2B 3 / 1.75 / 0.2 works.	Fonctionne avec Turbo sans CFG : l'attention du texte est exécutée une fois de plus pour le prompt négatif (son champ apparaît sous le prompt), sans second passage du modèle. Force : à quel point on s'éloigne du négatif. Limite (tau) : évite la sur-saturation. Mélange (alpha) : part du résultat NAG. Pour l'instant environ deux fois plus lent que Turbo simple. Pour Anima 2B, 3 / 1,75 / 0,2 fonctionne.
+Limit tau	Limite tau
+Blend alpha	Mélange alpha
+Image	Image
+Video	Vidéo
+Picture	Image
+Not chosen	Non choisie
+Choose from the phone…	Choisir sur le téléphone…
+Choose from the app gallery	Choisir dans la galerie de l'app
+Method	Méthode
+photo (fast)	photo (rapide)
+anime (fast)	anime (rapide)
+diffusion, best quality	diffusion, meilleure qualité
+Scale	Échelle
+Result: %d×%d	Résultat : %d×%d
+Cannot open the picture	Impossible d'ouvrir l'image
+%d×%d	%d×%d
+own picture	image personnelle
+Cannot open: %s	Impossible d'ouvrir : %s
+Choose a picture first	Choisissez d'abord une image
+%d×%d → %d×%d	%d×%d → %d×%d
+The gallery is empty	La galerie est vide
+before	avant
+after	après
+Video · more frames per second (RIFE)	Vidéo · plus d'images par seconde (RIFE)
+The NPU draws new frames between every pair: smoother motion. The sound is kept.	Le NPU dessine de nouvelles images entre chaque paire : mouvement plus fluide. Le son est conservé.
+No video chosen	Aucune vidéo choisie
+Choose a video…	Choisir une vidéo…
+Choose a video from the app gallery	Choisir une vidéo dans la galerie de l'app
+Frame rate multiplier	Multiplicateur d'images
+Add frames	Ajouter des images
+Cannot open the video: %s	Impossible d'ouvrir la vidéo : %s
+%d×%d: larger than 1920x1088, not supported	%d×%d : dépasse 1920x1088, non pris en charge
+%d×%d, %d → %d fps, %d s of video · about %d min	%d×%d, %d → %d ips, %d s de vidéo · environ %d min
+Choose a video first	Choisissez d'abord une vidéo
+The video is too large	La vidéo est trop grande
+Something is already running	Une tâche est déjà en cours
+Cannot reach the file list (no network?)	Liste des fichiers inaccessible (pas de réseau ?)
+The RIFE v4.6 network for %d×%d (%d MB, MIT) is downloaded once from Hugging Face.	Le réseau RIFE v4.6 pour %d×%d (%d Mo, MIT) est téléchargé une seule fois depuis Hugging Face.
+Frame %d of ~%d · %d s	Image %d sur ~%d · %d s
+Frame %d · %d s	Image %d · %d s
+Done: a new video in the gallery	Terminé : une nouvelle vidéo dans la galerie
+Danbooru tags separated by commas, English, lowercase, with spaces (long hair). Order: subject count, hair, eyes, clothing, pose, setting, lighting. The app adds the quality tags itself.	Tags Danbooru séparés par des virgules, en anglais, en minuscules, avec des espaces (long hair). Ordre : nombre de sujets, cheveux, yeux, vêtements, pose, décor, éclairage. L'app ajoute elle-même les tags de qualité.
+One detailed paragraph of plain English sentences (60-90 words): who and how they look, clothing, pose and action, setting, light and colour, mood, style. Put text to render in quotes.	Un paragraphe détaillé de phrases ordinaires en anglais (60–90 mots) : qui et à quoi ils ressemblent, vêtements, pose et action, décor, lumière et couleur, ambiance, style. Mettez entre guillemets le texte à dessiner.
+Editing: a short English instruction saying what to change and what to keep. Refer to extra pictures as "picture 1", "picture 2".	Édition : une courte consigne en anglais disant quoi changer et quoi garder. Appelez les images supplémentaires « picture 1 », « picture 2 ».
+One paragraph in present tense, 4-8 English sentences: the shot, scene and light, the action (a verb in every sentence), the character, camera movement, audio. Put speech in quotes.	Un paragraphe au présent, 4–8 phrases en anglais : le plan, la scène et la lumière, l'action (un verbe dans chaque phrase), le personnage, le mouvement de caméra, l'audio. Mettez les dialogues entre guillemets.
+Three fields in order, in English: integrated_multimodal_description (shots [Shot 1], [Shot 2] At 00:03.500…, camera, speech as <d>[English] …</d> with a speaker (S1)), overall_soundscape (ambient sounds only), non_diegetic_music.	Trois champs dans l'ordre, en anglais : integrated_multimodal_description (plans [Shot 1], [Shot 2] At 00:03.500…, caméra, dialogue sous la forme <d>[English] …</d> avec un locuteur (S1)), overall_soundscape (sons d'ambiance uniquement), non_diegetic_music.
+With a reference photo: six sections in order (subject_definitions, summary, retention_analysis, detailed_description, overall_soundscape, non_diegetic_music); the photo is <Picture 1>. Without a photo: the three fields of H3 (see example 1).	Avec une photo de référence : six sections dans l'ordre (subject_definitions, summary, retention_analysis, detailed_description, overall_soundscape, non_diegetic_music) ; la photo est <Picture 1>. Sans photo : les trois champs de H3 (voir l'exemple 1).
+The picture is too large for SeedVR2: the result is limited to about 4 megapixels (2048×2048)	L'image est trop grande pour SeedVR2 : le résultat est limité à environ 4 mégapixels (2048×2048)
+Encoding %s/%s	Encodage %s/%s
+Restoring (DiT)…	Restauration (DiT)…
+Decoding %s/%s	Décodage %s/%s
+More frames in a video (Upscale → Video)	Plus d'images dans une vidéo (Agrandir → Vidéo)
+In the menu → Upscale → Video the RIFE v4.6 network (hzwer, MIT) draws new frames between every pair of frames of your clip: x2 or x4, so motion gets smoother (12 → 24 or 48 frames per second). It runs on the NPU, the sound is kept and the result goes to the gallery. Videos up to 1920x1088 work; a small network (12-40 MB) is downloaded for each size. About a minute and a half for 3 seconds of HD video at x4, several times faster for small sizes. Hard cuts are not interpolated. The picture size does not change: only the smoothness improves.	Dans le menu → Agrandir → Vidéo, le réseau RIFE v4.6 (hzwer, MIT) dessine de nouvelles images entre chaque paire d'images de votre clip : x2 ou x4, le mouvement devient plus fluide (12 → 24 ou 48 images par seconde). Il tourne sur le NPU, le son est conservé et le résultat va dans la galerie. Les vidéos jusqu'à 1920x1088 fonctionnent ; un petit réseau (12–40 Mo) est téléchargé pour chaque taille. Environ une minute et demie pour 3 secondes de vidéo HD en x4, bien plus vite pour les petites tailles. Les coupes franches ne sont pas interpolées. La taille de l'image ne change pas : seule la fluidité s'améliore.
+Tags from a picture (photo button)	Tags depuis une image (bouton photo)
+The picture button above the prompt field picks a photo and finds its Danbooru tags with the WD EVA02 Tagger v3 model (SmilingWolf, Apache-2.0): they replace the prompt or are added to it (for Anima). The model runs on the NPU, about 3 seconds, and is downloaded once (674 MB). Thresholds: normal tags from 0.35, characters from 0.85. Ratings are not included.	Le bouton image au-dessus du champ du prompt choisit une photo et trouve ses tags Danbooru avec le modèle WD EVA02 Tagger v3 (SmilingWolf, Apache-2.0) : ils remplacent le prompt ou s'y ajoutent (pour Anima). Le modèle tourne sur le NPU, environ 3 secondes, et est téléchargé une seule fois (674 Mo). Seuils : tags normaux à partir de 0,35, personnages à partir de 0,85. Les classifications d'âge ne sont pas incluses.
+The video is larger than 1280x768 (720p): not supported	La vidéo dépasse 1280x768 (720p) : non prise en charge
+%d×%d: larger than 1280x768 (720p), not supported	%d×%d : dépasse 1280x768 (720p), non pris en charge
+In the menu → Upscale → Video the RIFE v4.6 network (hzwer, MIT) draws new frames between every pair of frames of your clip: x2 or x4, so motion gets smoother (12 → 24 or 48 frames per second). It runs on the NPU, the sound is kept and the result goes to the gallery. Videos up to 1280x768 (720p) work; a small network (12-40 MB) is downloaded for each size. About a minute and a half for 3 seconds of HD video at x4, several times faster for small sizes. Hard cuts are not interpolated. The picture size does not change: only the smoothness improves.	Dans le menu → Agrandir → Vidéo, le réseau RIFE v4.6 (hzwer, MIT) dessine de nouvelles images entre chaque paire d'images de votre clip : x2 ou x4, pour un mouvement plus fluide (de 12 à 24 ou 48 images par seconde). Il tourne sur le NPU, le son est conservé et le résultat va dans la galerie. Les vidéos jusqu'à 1280x768 (720p) fonctionnent ; un petit réseau (12–40 Mo) est téléchargé pour chaque taille. Environ une minute et demie pour 3 secondes de vidéo HD en x4, plusieurs fois plus vite pour les petites tailles. Les coupes franches ne sont pas interpolées. La taille de l'image ne change pas : seule la fluidité s'améliore.
+SeedVR2 needs a download: the model (about 3.6 GB, Apache 2.0, converted for the NPU) is downloaded once from Hugging Face. Better on Wi-Fi.	SeedVR2 nécessite un téléchargement : le modèle (environ 3,6 Go, Apache 2.0, converti pour le NPU) est téléchargé une seule fois depuis Hugging Face. De préférence en Wi-Fi.
+Not enough free space: about %.1f GB are needed	Pas assez d'espace libre : environ %.1f Go sont nécessaires
+SeedVR2: %.1f of %.1f GB	SeedVR2 : %.1f sur %.1f Go
+Install MiniMax-H3-Image first: the video model uses its text encoder.	Installez d'abord MiniMax-H3-Image : le modèle vidéo utilise son encodeur de texte.
+The model is distributed under the MiniMax-H3 Community License Agreement (the licence text downloads with the files). It must not be used in the United States, the European Union, the United Kingdom or South Korea, and its outputs must not be used to improve other AI models. Size: %s GB. Download?	Le modèle est distribué sous la MiniMax-H3 Community License Agreement (le texte de la licence est téléchargé avec les fichiers). Il ne doit pas être utilisé aux États-Unis, dans l'Union européenne, au Royaume-Uni ni en Corée du Sud, et ses résultats ne doivent pas servir à améliorer d'autres modèles d'IA. Taille : %s Go. Télécharger ?
+MiniMax-H3 Ref2VA (33B) makes a video from a prompt and, optionally, a reference photo: the person, animal or object in the photo appears in the video while the setting and the motion come from the prompt. 22–90 frames, 4 steps (distilled turbo LoRA, no CFG), no sound. It is downloaded from the Models screen after MiniMax-H3-Image: they share the text encoder. MiniMax H3 Community licence: not for the US, EU, UK and Korea.	MiniMax-H3 Ref2VA (33B) crée une vidéo à partir d'un prompt et, en option, d'une photo de référence : la personne, l'animal ou l'objet de la photo apparaît dans la vidéo, tandis que le décor et le mouvement viennent du prompt. 22–90 images, 4 étapes (LoRA turbo distillée, sans CFG), sans son. Il se télécharge dans l'écran « Modèles » après MiniMax-H3-Image : ils partagent l'encodeur de texte. Licence MiniMax H3 Community : pas pour les États-Unis, l'UE, le Royaume-Uni et la Corée.
+A diffusion upscaler: the best quality, slower. Pick it on the Upscale screen. Apache 2.0  ·  ByteDance Seed	Un agrandisseur par diffusion : la meilleure qualité, plus lent. À choisir dans l'écran « Agrandir ». Apache 2.0  ·  ByteDance Seed
+The model did not load	Le modèle ne s'est pas chargé
+Chip %s. It may not be supported.\n\n%s	Puce %s. Elle n'est peut-être pas prise en charge.\n\n%s
+No internet: the saved catalog is shown. Downloads are unavailable, models can be deleted.	Pas de connexion internet : le catalogue enregistré est affiché. Les téléchargements sont impossibles, les modèles peuvent être supprimés.
+The size includes the MiniMax-H3 text encoder (%s GB), which is downloaded with the video model: the whole MiniMax-H3-Image is not needed.	La taille inclut l'encodeur de texte MiniMax-H3 (%s Go), téléchargé avec le modèle vidéo : tout MiniMax-H3-Image n'est pas nécessaire.
+The MiniMax-H3-Image catalog entry is not available	L'entrée du catalogue de MiniMax-H3-Image n'est pas disponible
+Stop the generation? The progress is lost and the model unloads.	Arrêter la génération ? La progression sera perdue et le modèle déchargé.
+Keep going	Continuer
+Tags from a picture (WD Tagger)	Tags à partir d'une image (WD Tagger)
+Finds Danbooru tags for a prompt from a picture on the NPU, about 3 seconds. The button is next to the prompt field. Apache 2.0  ·  SmilingWolf, WD EVA02-Large Tagger v3	Trouve sur le NPU des tags Danbooru pour un prompt à partir d'une image, environ 3 secondes. Le bouton est à côté du champ du prompt. Apache 2.0  ·  SmilingWolf, WD EVA02-Large Tagger v3
+Delete “%s”? The files have to be downloaded again.	Supprimer « %s » ? Les fichiers devront être retéléchargés.
+Import a model from a folder (made by Export)	Importer un modèle depuis un dossier (créé par Exporter)
+Cancelled	Annulé
+Export: %s	Exporter : %s
+The model was saved to the chosen folder	Le modèle a été enregistré dans le dossier choisi
+Importing a model	Importation d'un modèle
+Imported: %s	Importé : %s
+Export	Exporter
+The model has no files	Le modèle n'a pas de fichiers
+Could not create the folder	Impossible de créer le dossier
+Could not create the file 	Impossible de créer le fichier 
+Could not write the model description	Impossible d'écrire la description du modèle
+Could not create the folder 	Impossible de créer le dossier 
+This folder has no hexanima-model.json: pick the folder an export made	Ce dossier ne contient pas hexanima-model.json : choisissez le dossier créé par une exportation
+Unknown export format	Format d'exportation inconnu
+The folder has no file 	Le dossier n'a pas le fichier 
+The file is damaged: 	Le fichier est endommagé : 
+Smoother video (RIFE ×2 / ×4)	Vidéo plus fluide (RIFE ×2 / ×4)
+Draws new frames between the frames of your clip on the NPU: motion gets smoother. Menu → Upscale → Video. Every video size has its own small network (12–40 MB); here all of them can be downloaded at once. MIT  ·  hzwer, Practical-RIFE v4.6	Dessine sur le NPU de nouvelles images entre celles de votre clip : le mouvement devient plus fluide. Menu → Agrandir → Vidéo. Chaque taille de vidéo a son propre petit réseau (12–40 Mo) ; ici on peut tout télécharger d'un coup. MIT  ·  hzwer, Practical-RIFE v4.6
+Networks: %d of %d	Réseaux : %d sur %d
+Download all	Tout télécharger
+Phone gallery (Pictures/Anima)	Galerie du téléphone (Pictures/Anima)
+Where to save pictures	Où enregistrer les images
+Saved: %s	Enregistré : %s
+Save right after generating	Enregistrer juste après la génération
+Every finished picture and video is copied to the place chosen above by itself, without tapping Download. They stay in the app gallery either way.	Chaque image et vidéo terminée est copiée d'elle-même à l'endroit choisi ci-dessus, sans appuyer sur « Télécharger ». Elles restent de toute façon dans la galerie de l'application.
+Applies to the next run: %d	S'appliquera à la prochaine génération : %d
+Time calibration	Calibrage du temps
+No suitable sizes for this model	Aucune taille adaptée à ce modèle
+Model “%s”: %d short runs (%s), about %d s. The pictures appear in the history. Afterwards the time on the Generate button is more exact for this phone.	Modèle « %s » : %d courtes générations (%s), environ %d s. Les images apparaissent dans l'historique. Ensuite, le temps du bouton « Générer » sera plus précis pour ce téléphone.
+Start	Lancer
+Calibration done: the time on the button is more exact now	Calibrage terminé : le temps du bouton est maintenant plus précis
+Calibration stopped	Calibrage arrêté
+  (text %.1f · DiT %.1f · decode %.1f s)	  (texte %.1f · DiT %.1f · décod. %.1f s)

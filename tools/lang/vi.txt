@@ -1,0 +1,673 @@
+0	Chọn
+1	Lịch sử
+2	Chọn tất cả
+3	Xong
+4	Đã chọn: %d
+5	Khôi phục
+6	Xóa vĩnh viễn
+7	Xóa vĩnh viễn %d mục?
+8	Đã lưu vào thư viện: %d
+9	Chuyển %d mục vào thùng rác?
+10	Có
+11	Hủy
+12	Tất cả
+13	★ Yêu thích
+14	Thùng rác
+15	Lưu giữ 30 ngày
+16	Dọn sạch
+17	Dọn sạch thùng rác hoàn toàn?
+18	Chưa có gì.\nẢnh xuất hiện ở đây và chỉ vào thư viện điện thoại sau khi bấm «Tải xuống».
+19	Chưa có mục yêu thích.\nGắn sao cho ảnh để giữ ở đây.
+20	Thùng rác trống.
+21	  ·  %.1f giây
+22	Xóa vĩnh viễn?
+23	Tải xuống
+24	Đã lưu vào thư viện: Pictures/Anima
+25	Chia sẻ
+26	Yêu thích
+27	Dùng lại cài đặt này
+28	Chuyển vào thùng rác
+29	Tải
+30	Đang kiểm tra…
+31	Ảnh của bạn sẽ hiện ở đây
+32	MÔ TẢ
+33	Xóa
+34	KÍCH THƯỚC
+35	Tùy chỉnh
+36	rộng
+37	cao
+38	SEED  ·  -1 = ngẫu nhiên
+39	RAM  tổng %.1f  ·  đã dùng %.1f  ·  còn trống %.1f GB
+40	Mô hình
+41	Thông tin
+42	Ngôn ngữ: %s
+43	Hãy đợi quá trình tạo ảnh kết thúc
+44	Ngôn ngữ
+45	chưa có mô hình
+46	Danh mục mô hình…
+47	Mô hình
+48	Kích thước: tối thiểu 256 mỗi cạnh
+49	Chiều rộng và chiều cao phải là bội số của 16
+50	Số patch (%d) phải chia hết cho 32, ví dụ 640×640, 1024×1024, 704×832
+51	Quá lớn: tối đa 6144 patch (ví dụ 1536×960)
+52	Tải mô hình
+53	Tạo ảnh  ·  ~%d giây
+54	Mô hình đã được nạp vào NPU, bắt đầu tạo ảnh ngay
+55	Mô hình chưa nạp: sẽ tự nạp khi tạo ảnh (~5 giây)
+56	Gỡ nạp
+57	Đang tạo…
+58	Không khởi động được shell: %s
+59	Đang đổi mô hình…
+60	Đang nạp mô hình…
+61	Đang gỡ nạp mô hình…
+62	Hãy nhập mô tả
+63	Đang bắt đầu…
+64	Đang lưu…
+65	Đang giải mã…
+66	Bước %d/%d
+67	Đang mã hóa văn bản…
+68	Tạo ảnh thất bại (nhật ký: files/anima/animad.log)
+69	Xong sau %.1f giây
+70	%s  ·  %.0f giây
+71	Nguồn
+72	Địa chỉ danh mục (…/resolve/main/)
+73	Chip %s · được hỗ trợ (Hexagon V69)
+74	Chip %s · chỉ thử trên Snapdragon 8 Gen 1 / 8+ Gen 1
+75	Còn trống %.1f GB
+76	Đang tải danh mục…
+77	Danh mục không khả dụng: %s
+78	~%d giây ở 512×768
+79	%s GB
+80	Tác giả: %s
+81	Xóa
+82	Tải xuống  %s GB
+83	Danh mục trống
+84	Mô hình đầu tiên cũng tải các tệp dùng chung (%s GB): bộ mã hóa văn bản và VAE, chỉ một lần.
+85	Không đủ dung lượng: cần %s GB
+86	Đang kết nối…
+87	%s / %s GB  ·  %s
+88	Đã hủy: các tệp được giữ lại, bạn có thể tiếp tục
+89	Lỗi: %s
+90	Tải mô hình
+91	Đang tải tệp mô hình…
+92	Vì sao luôn là 4 bước
+93	Các mô hình được chưng cất (turbo) đúng cho 4 bước và lịch nhiễu được tích hợp trong công cụ. Ít bước hơn làm ảnh mờ, nhiều bước hơn không tốt hơn mà chỉ chậm hơn, nên không có tùy chọn số bước.
+94	Kích thước nào dùng được
+95	Chiều rộng và chiều cao là bội số của 16, số patch (rộng/16 × cao/16) chia hết cho 32 và tối đa 6144. Ví dụ: 512×768, 640×640, 1024×1024, 960×1536. Nút ⇄ đổi giữa dọc và ngang. Kích thước lớn mất nhiều thời gian hơn và được giải mã theo ô.
+96	Seed
+97	-1 là ngẫu nhiên mỗi lần. Một con số sẽ lặp lại cùng một ảnh với cùng mô tả, kích thước và mô hình. Seed đã dùng hiển thị dưới ảnh và trong lịch sử.
+98	Vì sao các bước đầu nhanh hơn
+99	Hai bước đầu chạy ở độ phân giải thấp (bố cục tổng thể), hai bước cuối chạy ở độ phân giải đầy đủ nên chi tiết vẫn được giữ. Với một số kích thước lạ, tính năng này tự tắt.
+100	Nạp và gỡ nạp
+101	Mô hình đã nạp chiếm vài gigabyte RAM. Nếu điện thoại chậm hoặc bạn đã dùng xong, hãy chạm «Gỡ nạp». Mô hình tự nạp khi tạo ảnh (~5 giây).
+102	Ảnh được lưu ở đâu
+103	Chỉ bên trong ứng dụng. Ảnh vào thư viện điện thoại (Pictures/Anima) sau khi bấm «Tải xuống». Ảnh đã xóa vào thùng rác và được giữ 30 ngày.
+104	Điện thoại được hỗ trợ
+105	Đã thử trên Snapdragon 8 Gen 1 / 8+ Gen 1 (Hexagon V69). Không cần root. Các chip khác không được hỗ trợ.
+106	Giấy phép
+107	Các mô hình MiaoMiao (của MIAOKA, Civitai) được xây dựng trên Anima của CircleStone Labs và NVIDIA Cosmos. Chỉ dùng phi thương mại. Tác giả mô hình có thể yêu cầu gỡ khỏi danh mục.
+108	Nhanh, phong cách render 3D
+109	Nhanh, làn da chân thực
+110	Chất lượng và chi tiết cao hơn
+111	Chất lượng cao hơn, làn da chân thực
+112	Dọc
+113	Ngang
+114	Vuông
+115	Chip %s: được hỗ trợ (Hexagon V69)
+116	Chip %s: không được hỗ trợ, cần Snapdragon 8 Gen 1 / 8+ Gen 1
+117	RAM %.1f GB: đủ
+118	RAM %.1f GB: thấp, cần từ 8 GB trở lên
+119	Dung lượng trống %.1f GB: đủ
+120	Dung lượng trống %.1f GB: thấp, một mô hình cần tới 5,4 GB
+121	Mẫu
+122	Chip %s không được hỗ trợ
+123	Điện thoại nóng: tốc độ bị giảm
+124	Tiết kiệm pin làm NPU chậm đi
+125	Pin yếu (%d%%)
+126	Tệp này không có cài đặt tạo ảnh
+127	Đã nạp cài đặt từ tệp
+128	Nạp cài đặt từ PNG
+129	Cài đặt
+130	Lưu mô tả hiện tại
+131	Đã lưu
+132	Gần đây
+133	Tạo ×%d  ·  ~%d giây
+134	Đang dừng…
+135	Dừng
+136	Điện thoại rất nóng: việc tạo ảnh sẽ chậm
+137	Đã dừng
+138	Ảnh đã xong
+139	Xong: %d ảnh
+140	Ảnh đã sẵn sàng
+141	Theo hệ thống
+142	Sáng
+143	Tối
+144	Giao diện
+145	Nạp mô hình khi khởi động
+146	Ảnh đầu tiên nhanh hơn nhưng mô hình chiếm RAM
+147	Không bao giờ
+148	%d phút
+149	Gỡ nạp khi rảnh
+150	Giải phóng RAM khi bạn lâu không tạo ảnh
+151	Giữ màn hình sáng khi tạo ảnh
+152	Thẻ chất lượng trước mô tả
+153	Đặt lại mặc định
+154	Chào mừng
+155	Tạo ảnh ngay trên điện thoại, không cần internet và không cần root: mạng nơ-ron chạy trên NPU của Snapdragon.
+156	Điện thoại của bạn
+157	Nên biết
+158	Để sau
+159	Tải trên chip không được hỗ trợ là tự chịu rủi ro: nhiều khả năng ứng dụng sẽ không chạy.
+160	Chip %s không được hỗ trợ: các mô hình được làm cho Snapdragon 8 Gen 1 / 8+ Gen 1. Vẫn tải?
+161	Tạo ảnh
+162	Đang tạo ảnh…
+163	Vì sao không có prompt âm
+164	Mô hình turbo chạy không có CFG (scale 1), nên prompt âm không thay đổi gì và vì vậy không có ô nhập. Chỉ cần đừng viết điều không muốn vào mô tả.
+165	Thẻ chất lượng và gợi ý
+166	Thẻ chất lượng được tự động thêm trước mô tả của bạn (đổi trong Cài đặt). Khi gõ sẽ hiện gợi ý thẻ Danbooru, và nút Mẫu lưu các mô tả đã lưu và gần đây.
+167	Tốc độ: khoảng 7 giây cho ảnh 512×768 (mô hình 2B) và 12 giây (2.9B).
+168	Luôn 4 bước và không có prompt âm: các mô hình turbo hoạt động như vậy.
+169	Ảnh chỉ nằm trong ứng dụng và vào thư viện sau khi bấm «Tải xuống».
+170	Giới thiệu
+171	Chip %s · Android %s
+172	Gửi nhật ký
+173	Tác giả và liên kết
+174	Giấy phép thành phần
+175	, thử nghiệm
+176	Chip %s: được hỗ trợ (%s)
+177	Quá lớn: tối đa 6144 patch (vd. 1536×1024)
+178	Tương thích: rank %d, %d trên 42 khối
+179	Rank cao: một số chi tiết nhỏ có thể mất khi gộp với adapter turbo
+180	Phần text encoder không được áp dụng
+181	Một số tensor bổ sung bị bỏ qua
+182	LoRA này dành cho model khác (FLUX, SDXL hoặc tương tự). Nó không phù hợp với MOSS-Image.
+183	Tệp này không giống LoRA của MOSS-Image: thiếu các lớp cần có (layers.N.proj.*).
+184	Tệp chỉ có trọng số LoRA của text encoder. Loại này chưa được hỗ trợ.
+185	Kích thước lớp không khớp với MOSS-Image (%s). Có thể đây là LoRA cho phiên bản khác của model.
+186	Rank quá lớn (%s). Hỗ trợ: từ 1 đến 128.
+187	LoRA có các khối mà MOSS-Image không có (%s).
+188	Định dạng trọng số không được hỗ trợ: cần F32, F16 hoặc BF16.
+189	Không đọc được tệp (%s). Cần tệp .safetensors.
+190	Kiểm tra thất bại: %s %s
+191	Quá lớn: tối đa 4608 patch (vd. 1152×1024)
+192	LORA  ·  tùy chọn
+193	không có
+194	Chọn
+195	Cường độ
+196	SỬA ẢNH  ·  tùy chọn
+197	Ảnh %d×%d. Prompt nói cần đổi gì, vd. "đổi bầu trời thành hoàng hôn".
+198	Chọn một ảnh để sửa theo prompt. Không có ảnh thì model chỉ vẽ một bức tranh.
+199	Không mở được ảnh: %s
+200	Tệp .safetensors cho MOSS-Image: được kiểm tra ngay khi bạn chọn
+201	Đang kiểm tra tệp…
+202	tệp lớn hơn 1 GB
+203	Không đọc được tệp: %s
+204	LoRA "%s" không phù hợp
+205	Qwen-Image: text encoder, DiT và VAE chạy trên NPU; trọng số được đọc từ bộ nhớ cho mỗi ảnh
+206	MOSS-Image: text encoder, DiT và VAE chạy trên NPU; trọng số được đọc từ bộ nhớ cho mỗi ảnh
+207	Đang tách token…
+208	Đang chuẩn bị LoRA… %d/%d
+209	Không chuẩn bị được LoRA: %s
+210	Đang chuẩn bị văn bản…
+211	Đang mã hóa văn bản trên NPU…
+212	Tạo ảnh thất bại: %s (nhật ký files/moss/moss.log)
+213	Đang chuẩn bị ảnh…
+214	Ảnh và kết quả cộng lại quá lớn: hãy chọn kích thước nhỏ hơn
+215	Bước 1/4 (đang đọc ảnh)
+216	Đang phân tích ảnh trên NPU…
+217	Tạo ảnh thất bại: %s (nhật ký files/qwen/qwen.log)
+218	Tag chất lượng đặt trước prompt (model Anima)
+219	Chip %s · được hỗ trợ (%s)
+220	Điện thoại này có %.1f GB RAM: model này nên dùng 12 GB. Vẫn tải xuống?
+221	Thông báo QNN (thành phần của bên thứ ba)
+222	Thông báo Qwen-Image (các thay đổi đã thực hiện)
+223	Thông báo MOSS-Image (các thay đổi đã thực hiện)
+224	Đóng
+225	Tag chất lượng: chỉ Anima
+226	Tag chất lượng trong Cài đặt chỉ được thêm vào prompt của model Anima. MOSS-Image không nhận chúng, và tùy chọn này bị ẩn khi MOSS-Image đang được chọn.
+227	MOSS-Image
+228	MOSS-Image 5B (Apache-2.0) là model thứ hai, lớn hơn: hãy mô tả ảnh bằng câu thường, không dùng tag. Text encoder, transformer và decoder đều chạy trên NPU. Cần khoảng 14 GB bộ nhớ và đã được thử trên điện thoại 12 GB RAM. Trọng số được đọc từ bộ nhớ cho mỗi ảnh: khoảng 30 giây cho 512×768, khoảng 80 giây cho 1 Mpx. Không có gì cần tải trước.
+229	Kích thước MOSS-Image
+230	Kích thước nào cũng được: cả hai cạnh là bội số của 16, tối thiểu 256, tối đa 6144 patch (rộng/16 × cao/16), ví dụ 1536×1024. Adapter 4 bước được huấn luyện ở khoảng 1 Mpx (1024×1024, 832×1216…), nhưng kích thước nhỏ hơn cũng chạy được. Kích thước chưa có decoder dựng sẵn được giải mã theo từng ô, nên tông màu có thể lệch nhẹ.
+231	LoRA cho MOSS-Image
+232	Chọn tệp .safetensors của riêng bạn làm cho MOSS-Image (LoRA cho FLUX, SDXL và model khác không phù hợp). Tệp được kiểm tra ngay khi chọn, và nếu không phù hợp ứng dụng sẽ nêu lý do. Cường độ 1,00 là thiết lập của tác giả: thấp hơn thì yếu hơn, cao hơn thì mạnh hơn. Ảnh đầu tiên với LoRA hoặc cường độ mới mất khoảng 15 giây để chuẩn bị (tệp tạm khoảng 300 MB). Việc dùng LoRA tuân theo giấy phép của tác giả.
+233	Qwen-Image 2.1
+234	Qwen-Image 2.1 Turbo (nhóm Qwen) với adapter Lightning 4 bước (LightX2V): vẽ chữ đọc được trong ảnh và làm theo các prompt dài viết bằng câu thường. Text encoder, ViT, transformer và VAE đều chạy trên NPU; cần khoảng 14 GB bộ nhớ và nên dùng điện thoại 12 GB RAM. Chỉ dùng phi thương mại (Qwen Research License).
+235	Sửa ảnh
+236	Chọn một ảnh trong khối Sửa ảnh và viết cần đổi gì: "đổi bầu trời thành hoàng hôn", "xóa người bên phải". Kết quả được tạo từ ảnh của bạn và prompt; kích thước đầu ra theo tỉ lệ ảnh, và ảnh được thu nhỏ còn khoảng 0,4 Mpx. Nếu lần đầu chưa như ý, hãy thử seed khác. Không có ảnh thì model vẽ từ đầu. Sửa ảnh mất khoảng gấp 1,3 lần thời gian tạo ảnh thường.
+237	Kích thước Qwen-Image
+238	Cả hai cạnh là bội số của 16, số patch (rộng/16 × cao/16) chia hết cho 32 và tối đa 4608, ví dụ 1024×1024 hoặc 768×1152. Khi sửa ảnh, ảnh và kết quả cộng lại phải trong khoảng 6800 patch.
+239	Giấy phép MOSS-Image
+240	MOSS-Image (OpenMOSS), Qwen3.5-9B (nhóm Qwen), adapter rapid-moss (darask0, lodestones), decoder nhỏ FLUX.2 (Black Forest Labs) và các bản lượng tử hóa của Unsloth đều theo Apache License 2.0. Các tệp là bản sao đã chuyển đổi cho NPU; các thay đổi được liệt kê trong phần thông báo bên dưới. Văn bản giấy phép nằm ở cuối, trong Giấy phép thành phần.
+241	Chế độ tiết kiệm bộ nhớ (chậm hơn)
+242	Trọng số của model được đọc từ bộ nhớ cho mỗi ảnh thay vì giữ trong RAM. Cần cho điện thoại 8 GB RAM, không cần với 12 GB.
+243	  ·  ứng dụng %.1f GB
+244	Quá lớn: tối đa 6144 patch (1536×1024)
+246	Tương thích: rank %d, %d trên %d khối
+247	LoRA này dành cho mô hình khác (FLUX, SDXL hoặc tương tự). Nó không phù hợp với Anima.
+248	Tệp này không giống LoRA của Anima: thiếu các lớp cần có (blocks.N.*).
+249	Kích thước các lớp không khớp với Anima (%s). Có thể đây là LoRA cho phiên bản khác của mô hình.
+250	LoRA có các khối mà Anima không có (%s).
+251	Tất cả mô hình
+253	Nhiệt độ  pin %.1f °C
+254	  ·  còn cách mức giảm xung %d%%
+255	Ảnh %d  ·  %d×%d
+256	+ Thêm ảnh (%d trên %d)
+257	Số ảnh: %d. Hãy nhắc đến chúng trong prompt: "ảnh 1", "ảnh 2", ví dụ "nhân vật từ ảnh 1 đứng trong khung cảnh của ảnh 2".
+258	Tệp .safetensors cho Anima: được kiểm tra ngay khi bạn chọn
+259	Mage-Flow-Edit: bộ mã hóa văn bản, DiT và VAE chạy trên NPU; trọng số được đọc từ bộ nhớ cho mỗi ảnh
+260	Hết bộ nhớ
+261	Điện thoại hết bộ nhớ nên quá trình tạo ảnh đã bị dừng để ứng dụng không bị đóng. Hãy đóng ứng dụng khác hoặc chọn kích thước nhỏ hơn (và ảnh nhỏ hơn khi chỉnh sửa) rồi thử lại.
+262	⏹ Dừng
+271	Bộ nhớ trống ít (%d MB): hãy đóng ứng dụng khác, nếu không quá trình tạo có thể dừng
+272	Đã dừng: hết bộ nhớ
+273	Đang tải LoRA…
+274	Khi chỉnh sửa, kích thước tối đa là 1024×768
+275	Prompt quá dài cho kích thước này: hãy rút gọn hoặc chọn kích thước nhỏ hơn
+276	Tạo ảnh thất bại: %s (nhật ký files/mage/mage.log)
+279	Mô hình gốc (không turbo)
+280	Hai lượt chạy mạng mỗi bước (CFG): một ảnh mất lâu hơn 10–15 lần so với các mô hình turbo.
+281	Số bước
+282	Prompt phủ định
+283	Thông báo Mage-Flow (các thay đổi đã thực hiện)
+284	LoRA cho Anima
+286	Mage-Flow-Edit
+287	Mage-Flow-Edit-Turbo (Microsoft, 4B, giấy phép MIT) vẽ ảnh và chỉnh sửa ảnh chụp bằng prompt trong 4 bước, khoảng 12 giây mỗi ảnh. Bộ mã hóa văn bản, ViT, transformer và VAE đều chạy trên NPU; dung lượng tải khoảng 8,7 GB. Để chỉnh sửa ảnh chụp, hãy chọn ảnh trong khối "Chỉnh sửa ảnh" và mô tả điều cần thay đổi.
+288	Kích thước Mage-Flow
+289	Cả hai cạnh là bội số của 16 và số patch (rộng/16 × cao/16) chia hết cho 32. Với ảnh tạo mới: tối đa 6144 patch, ví dụ 1536×1024. Với chỉnh sửa: tối đa 3200 patch, ví dụ 1024×768, vì ảnh chụp cũng tham gia vào phép tính.
+290	Hôm nay
+291	Hôm qua
+292	Menu
+293	Prompt
+294	Ảnh cần chỉnh sửa
+295	Kích thước
+296	Đổi chỗ
+297	Ngẫu nhiên
+298	Seed  (−1 = ngẫu nhiên)
+299	Số ảnh mỗi lần
+300	Cường độ LoRA turbo
+301	Ảnh 1  ·  %d×%d
+302	Ảnh chụp  ·  %d×%d
+303	Ảnh 1
+304	Ảnh chụp
+305	Thay thế
+306	Ảnh %d
+307	Hãy nhắc đến các ảnh trong prompt: "ảnh 1", "ảnh 2", ví dụ "nhân vật từ ảnh 1 đứng trong khung cảnh của ảnh 2".
+308	Prompt nói rõ điều cần thay đổi, ví dụ "đổi bầu trời thành hoàng hôn".
+309	tệp lớn hơn 2 GB
+310	LoRA này được làm cho sampler nào?
+311	4 bước (như rapid-moss)
+312	8 bước (như DMD, cần 8 step)
+313	8 bước cần phần bổ sung MOSS 8 step
+314	4 bước (như Lightning)
+315	8 bước (như Turbo thường)
+316	Số bước (%d–%d, mặc định %d)
+317	Nhập một số từ %d đến %d
+318	Giá trị tùy chọn…
+319	Nhập một số từ 1 đến 20
+320	Danh mục mô hình
+321	Không
+322	Chọn tệp…
+323	LoRA turbo
+324	~%d giây
+325	4 bước · không CFG · một ảnh trong vài giây
+326	20–30 bước · CFG và prompt phủ định
+327	mô tả bằng câu thông thường, chữ trong ảnh
+328	chỉnh sửa ảnh, tối đa 3 ảnh
+329	4 bước · chỉnh sửa ảnh
+330	Quá lớn: tối đa 65536 patch (ví dụ 4096×4096)
+331	Token: %d / %d
+332	  ·  phủ định: %d
+333	  ·  quá dài
+334	Đã tải lên NPU, việc tạo ảnh bắt đầu ngay
+335	Đã gỡ khỏi bộ nhớ · tự tải khi bạn tạo ảnh (~5 giây)
+336	Prompt quá dài: %d token, giới hạn là %d. Hãy rút gọn.
+337	Đang chuẩn bị LoRA… (một lần cho bộ này)
+338	Đang chuẩn bị LoRA turbo…
+339	Đen (AMOLED)
+340	Màu nhấn theo hệ thống
+341	Lấy từ hình nền (Android 12 trở lên)
+342	Tương thích: rank %d, %d trên 32 khối, %d lớp chủ
+343	LoRA này dành cho mô hình khác. Nó không phù hợp với Qwen-Image.
+344	Tệp này không giống LoRA của Qwen-Image: thiếu các lớp cần có (transformer_blocks).
+345	Kích thước các lớp không khớp với Qwen-Image (%s).
+346	Rank quá lớn (%s). Hỗ trợ đến 128.
+347	Các lớp gate/proj nhận rank đến 64 (%s).
+348	LoRA có các khối mà Qwen-Image không có (%s).
+349	Tìm theo tên hoặc tác giả…
+350	Đã cài
+351	Phù hợp với điện thoại này
+352	Mô hình trên điện thoại: %s GB  ·  còn trống %.1f GB
+353	Phiên bản cũ
+354	Đã cài %d trên %d
+355	Không tìm thấy gì
+356	Mô hình Anima đầu tiên cũng tải các tệp dùng chung (%s GB): bộ mã hóa văn bản và VAE, chỉ một lần.
+357	một phần
+358	GB
+359	Hãy cài MOSS-Image trước
+360	Số bước và LoRA turbo
+361	Chỉ tải các mô hình gốc. Tốc độ đến từ một LoRA turbo riêng: chọn tệp của nó (.safetensors) ở hàng dưới mô hình; mọi LoRA làm cho mô hình đó đều dùng được, ví dụ Lightning cho Qwen, DMD 8 bước cho MOSS-Image, Turbo v1.1 cho Anima. Số bước được đặt thủ công trong khối "Số bước": dùng đúng số mà LoRA được làm ra (thường là 4 hoặc 8). Không có LoRA turbo thì cần nhiều bước hơn (với Anima còn dùng CFG). Ít bước hơn LoRA mong đợi sẽ cho ảnh mờ, nhiều hơn chỉ tốn thời gian. Cường độ LoRA turbo có thanh trượt.
+362	Ô prompt phủ định hiển thị với các mô hình gốc Anima không có LoRA turbo, nơi CFG được dùng. Với LoRA turbo, CFG tắt (thang 1), prompt phủ định không thay đổi gì và ô này bị ẩn. Chỉ cần không viết điều không muốn vào prompt.
+363	MOSS-Image 5B (Apache-2.0) là mô hình thứ hai, lớn hơn: hãy mô tả ảnh bằng câu thông thường, không dùng thẻ. Bộ mã hóa văn bản, transformer và bộ giải mã đều chạy trên NPU. Cần khoảng 14 GB bộ nhớ và đã được thử trên điện thoại 12 GB RAM. Trọng số được đọc từ bộ nhớ cho mỗi ảnh: khoảng 30 giây cho 512×768, khoảng 80 giây cho 1 Mpx. Không có gì cần tải trước. Với 4 hoặc 8 bước, hãy chọn tệp LoRA turbo (rapid-moss: 4 bước, DMD 8 bước của lodestones: 8 bước) và đặt cùng số bước.
+364	Kích thước nào cũng được: cả hai cạnh là bội số của 16, tối thiểu 256, tối đa 6144 patch (rộng/16 × cao/16), ví dụ 1536×1024. Các adapter turbo được huấn luyện ở khoảng 1 Mpx (1024×1024, 832×1216…), nhưng kích thước nhỏ hơn cũng chạy được. Kích thước chưa có bộ giải mã sẵn sẽ được giải mã theo ô, nên tông màu có thể lệch nhẹ.
+365	Chọn tệp .safetensors của riêng bạn được làm cho Anima (định dạng kohya, diffusers/PEFT, LoKr và LoHa; 28 hoặc 40 khối). Tệp được kiểm tra ngay khi bạn chọn. Cường độ 1,00 là thiết lập của tác giả. LoRA turbo và LoRA thường có thể dùng cùng nhau: chúng được gộp vào trọng số trong một lượt. Việc gộp diễn ra khi tải: ảnh đầu tiên với bộ mới (hoặc cường độ mới) chờ khoảng 12–13 giây, trạng thái "Đang chuẩn bị LoRA…". Trọng số đã gộp được giữ dưới dạng khối 8 bit (khoảng 2 GB bộ nhớ) chỉ cho bộ gần nhất: quay lại bộ trước đó sẽ mất lại những giây này. Phần bộ mã hóa văn bản của LoRA không được áp dụng.
+366	Chọn tệp .safetensors của riêng bạn được làm cho MOSS-Image (LoRA cho FLUX, SDXL và các mô hình khác không phù hợp). Tệp được kiểm tra ngay khi bạn chọn, và nếu không phù hợp, ứng dụng sẽ cho biết lý do. Cường độ 1,00 là thiết lập của tác giả: thấp hơn thì yếu hơn, cao hơn thì mạnh hơn. Ảnh đầu tiên với LoRA hoặc cường độ mới mất khoảng 15 giây để chuẩn bị (tệp tạm khoảng 300 MB). Các khe nhận LoRA có rank đến 128; một LoRA thay thế khe turbo. Việc sử dụng LoRA tuân theo giấy phép của tác giả.
+367	Qwen-Image-2.1-Turbo
+368	Qwen-Image 2.1 Turbo (nhóm Qwen) vẽ chữ đọc được trong ảnh và làm theo các prompt dài viết bằng câu thông thường. Với 4 bước, hãy chọn tệp LoRA turbo (ví dụ Lightning của LightX2V) ở hàng dưới mô hình; việc chuẩn bị mất vài giây và được giữ trong bộ nhớ đệm nhỏ (khoảng 16 MB). Bộ mã hóa văn bản, ViT, transformer và VAE đều chạy trên NPU; cần khoảng 14 GB bộ nhớ và nên dùng điện thoại 12 GB RAM. Chỉ dùng phi thương mại (Qwen Research License).
+369	Không đủ dung lượng cho bản sao của tệp
+370	Đang sao chép tệp…
+371	Tệp không phù hợp: %s
+372	Thường (20 bước, CFG và prompt âm; có thể thêm LoRA Turbo dưới dạng tệp)
+373	Turbo đã được chưng cất sẵn (4 bước, không CFG)
+374	Tệp BF16 / FP16 / FP32, số khối: %d (%s). Cần %.1f GB trống, khoảng một phút.
+375	Nên chọn gì.\n• Thường (base): checkpoint không tăng tốc, đúng như tác giả đăng (trên Civitai: base, v1.x, v.v.). Chạy 20–30 bước với CFG 3–5 cho chất lượng tốt nhất; để chạy nhanh hơn, hãy thêm tệp LoRA Turbo trong phần cài đặt ảnh.\n• Turbo: tên hoặc mô tả của tác giả có turbo, 4 step hoặc distilled, nghĩa là phần tăng tốc đã được gộp sẵn vào trọng số. Chạy 4 bước không cần CFG và nhanh nhất.\nKhông chắc? Hãy chọn Thường: checkpoint Turbo cũng chạy được ở đó, chỉ là sẽ hiện thêm các ô phụ (CFG, prompt âm).
+376	Checkpoint Anima của bạn
+377	Chuyển đổi
+378	Cần các tệp cơ sở
+379	Mọi mô hình Anima đều cần các tệp chung: bộ mã hóa văn bản và VAE (khoảng %.1f GB). Tải ngay bây giờ và tiếp tục?
+380	Tệp cơ sở của Anima
+381	Đã có mô hình với tên này: hãy xóa nó hoặc dùng tên khác
+382	Không đủ dung lượng trống
+383	Đang chuyển đổi…
+384	Khối %s / %s
+385	Xong: đã thêm mô hình
+386	Thất bại: %s
+387	Sampler
+388	mặc định
+389	Scheduler
+390	＋ Checkpoint Anima của bạn (BF16/FP16)
+391	Không · 6 bước
+392	33B · 6 bước · ảnh từ 1 MP, vài phút mỗi ảnh
+393	Tạo ảnh thất bại: %s (nhật ký files/h3/h3.log)
+394	Trong hàng đợi: %d
+395	Nhập một số
+396	＋ Checkpoint Anima của bạn (.safetensors, BF16/FP16)
+397	Mô hình của bạn: chưa có. Nút “＋ Checkpoint Anima của bạn” ở trên chuyển đổi tệp .safetensors ngay trên điện thoại.
+398	Mô hình của bạn (%d)  %s
+399	%s · %d khối · %s GB trên điện thoại\nid: %s
+400	thường
+401	Xóa “%s”? Các tệp của mô hình sẽ bị xóa khỏi điện thoại (checkpoint gốc không bị động tới).
+402	Chiều rộng và chiều cao phải là bội số của 32
+403	Số token (%d) phải chia hết cho 32, ví dụ 512×512, 768×1024, 1024×1024
+404	Quá lớn: tối đa 4096 token (2048×2048)
+245	Prompt quá dài để cải thiện
+252	✨ Cải thiện
+263	↶ Hoàn tác
+264	Cải thiện prompt
+265	Mô hình Qwen3-4B để cải thiện prompt chưa được cài (thư mục files/llm: te/, tok_*.txt).
+266	Đang cải thiện prompt…
+267	Đang cải thiện prompt… (tối đa một phút)
+268	Đang cải thiện: %s
+269	Không thể cải thiện prompt (nhật ký files/llm/llm.log)
+270	Đã cải thiện prompt
+277	Cải thiện prompt trên NPU (chậm hơn)
+278	Mặc định Qwen3-4B chạy trên CPU: khoảng 5 token mỗi giây. Trên NPU khoảng 1,3 token mỗi giây, nhưng CPU vẫn rảnh.
+285	Chọn tệp .safetensors của riêng bạn được làm cho Anima (định dạng kohya, diffusers/PEFT, LoKr và LoHa; 28 hoặc 40 khối). Tệp được kiểm tra ngay khi bạn chọn. Cường độ 1.00 là thiết lập của tác giả. LoRA được gộp vào trọng số mô hình khi mô hình tải, nên ảnh đầu tiên với LoRA mới (hoặc cường độ mới) lâu hơn 10–15 giây; các trọng số đã gộp được giữ dưới dạng khối 8 bit (khoảng 2 GB dung lượng cho LoRA gần nhất). Phần bộ mã hóa văn bản của LoRA không được áp dụng.
+405	＋ Thêm
+406	Gỡ
+407	Gỡ “%s” khỏi danh sách?
+408	Các tệp .safetensors của riêng bạn cho Anima (kohya, diffusers/PEFT, LoKr, LoHa): thêm bao nhiêu tùy ý, mỗi tệp có công tắc và cường độ riêng. Chúng được gộp vào mô hình khi tải, nên ảnh đầu tiên với bộ mới lâu hơn 10–15 giây.
+409	Đang bật: %d / %d. Bộ hoặc cường độ mới làm ảnh đầu tiên chậm hơn 10–15 giây.
+410	Đổi tên
+411	Tên LoRA
+412	Lưu siêu dữ liệu trong ảnh
+413	Prompt, seed và mô hình được ghi vào PNG để có thể khôi phục cài đặt từ đó. Khi tắt: tệp sạch (tiện trước khi chia sẻ); chi tiết vẫn được giữ trong thư viện của ứng dụng.
+414	  ·  âm: %d / %d
+415	Có sẵn ▾
+416	đến 0,5 MP
+417	≈ 1 MP
+418	≈ 2 MP
+419	3+ MP
+420	Mọi kích thước
+421	Không có kích thước nào khớp bộ lọc
+422	MP
+423	＋ Checkpoint Anima của bạn (BF16/FP16/FP32)
+424	＋ Checkpoint Anima của bạn (.safetensors, BF16/FP16/FP32)
+425	Tên mô hình
+426	Đặt lại
+427	Cập nhật tệp dùng chung
+428	Bộ mã hóa văn bản và VAE trong danh mục đã thay đổi (%s GB). Bản cập nhật sửa lỗi như nhiễu ở ảnh thứ hai với prompt dài. Các mô hình giữ nguyên.
+429	Cập nhật  %s GB
+430	Đã hủy: có thể tiếp tục
+431	Đã cập nhật tệp dùng chung
+432	Số bước khử nhiễu mà mô hình thực hiện. Nhiều bước hơn: chi tiết mịn hơn nhưng ảnh chậm hơn, và chỉ đến một mức nhất định. Hãy dùng số được khuyến nghị cho mô hình: mô hình gốc Anima thường cần 20–30, Turbo và Lightning 4–8. Số màu cam nghĩa là bạn đã đổi giá trị khuyến nghị.
+433	Ảnh bám sát prompt đến mức nào. Cao hơn: gần mô tả hơn nhưng tương phản gắt và nhiều lỗi hơn; thấp hơn: tự do và mềm hơn. Mô hình gốc chạy tốt ở khoảng 3–5, mô hình Turbo dùng 1. Giá trị trên 1 làm mỗi bước chậm hơn vì mô hình tính hai lần (có và không có prompt), và chỉ khi đó prompt phủ định mới được dùng.
+434	Thuật toán mô hình dùng để đi từ nhiễu đến ảnh. Các sampler khác nhau cho vẻ ngoài và tốc độ hơi khác nhau. euler là mặc định an toàn, euler_a và các biến thể dpm++ thêm sự đa dạng, lcm dành cho mô hình làm cho rất ít bước.
+435	Cách các bước được phân bổ theo mức nhiễu. “Mặc định” dùng thứ sampler thường dùng. karras và exponential dành nhiều bước hơn cho chi tiết nhỏ, simple và sgm_uniform phân bổ đều. Nếu không chắc, hãy để mặc định.
+436	Con số cố định nhiễu ngẫu nhiên mà ảnh bắt đầu từ đó. Cùng seed, cùng prompt và cài đặt cho ra cùng một ảnh. −1 chọn một giá trị ngẫu nhiên mới mỗi lần; nhập một số để lặp lại hoặc tinh chỉnh kết quả.
+437	Số bước khử nhiễu mà mô hình thực hiện. Nhiều bước hơn: chi tiết mịn hơn nhưng ảnh chậm hơn, và chỉ đến một mức nhất định. Hãy dùng số được khuyến nghị cho mô hình: mô hình nhanh (Turbo, Lightning) cần khoảng 4–8 bước, mô hình thường 20–30. Số màu cam nghĩa là bạn đã đổi giá trị khuyến nghị.
+438	Ảnh bám sát prompt đến mức nào. Cao hơn: gần mô tả hơn nhưng tương phản gắt và nhiều lỗi hơn; thấp hơn: tự do và mềm hơn. Mô hình thường chạy tốt ở khoảng 3–5, mô hình nhanh (Turbo) dùng 1. Giá trị trên 1 làm mỗi bước chậm hơn vì mô hình tính hai lần (có và không có prompt), và chỉ khi đó prompt phủ định mới được dùng.
+439	LoRA là một tệp .safetensors nhỏ thay đổi phong cách của mô hình hoặc dạy nó một nhân vật, vật thể hay diện mạo. Chỉ các tệp được huấn luyện cho cùng mô hình mới phù hợp (LoRA làm cho mô hình khác sẽ không hoạt động). Thêm bao nhiêu tùy ý: mỗi tệp có công tắc và độ mạnh riêng (1.00 là cài đặt của tác giả, thấp hơn là yếu hơn, cao hơn là mạnh hơn). LoRA được hợp nhất vào mô hình khi tải, nên ảnh đầu tiên với bộ hoặc độ mạnh mới sẽ lâu hơn một chút. Việc dùng LoRA tuân theo giấy phép của tác giả.
+440	Mẫu prompt
+441	Mẫu prompt phủ định
+442	Lưu prompt phủ định hiện tại
+443	Xóa tất cả
+444	Xóa lịch sử prompt? Ảnh trong thư viện vẫn được giữ.
+445	Nén tất cả
+446	Không có gì để nén
+447	Đang nén %d / %d…
+448	Đã lưu tệp nén vào Tải xuống: %d ảnh, %.1f MB
+449	Tên tệp nén
+450	Sẽ lưu vào: %s (.zip)
+451	Nén
+452	Đã lưu tệp nén: %d ảnh, %.1f MB
+453	Tải xuống
+454	Bộ nhớ trong
+455	Nơi lưu tệp nén
+456	Chọn thư mục…
+457	Không mở được ảnh: %s
+458	Hình nền
+459	Riêng
+460	Chọn ảnh…
+461	Xóa hình nền
+462	Độ trong suốt của khối
+463	Làm tối hình nền
+464	Chụm để phóng to, kéo để di chuyển
+465	Vị trí và tỷ lệ
+466	Đã tải
+467	Chưa tải
+468	Mô hình được phân phối theo MiniMax-H3-Image Community License Agreement (văn bản giấy phép được tải cùng các tệp). Không được dùng tại Hoa Kỳ, Liên minh châu Âu, Vương quốc Anh và Hàn Quốc, và kết quả không được dùng để cải thiện các mô hình AI khác. Dung lượng: %s GB. Tải xuống?
+469	Chấp nhận và tải xuống
+470	Số token mỗi khung hình (%d) phải chia hết cho 32, ví dụ 512×512, 1024×576, 768×768
+471	Video quá lớn: hãy giảm kích thước hoặc số khung hình
+472	Số patch (%d) phải chia hết cho 32, ví dụ 512×512, 768×1024, 1024×1024
+473	Ảnh quá lớn để phóng to
+474	Quá lớn cho ×4: hãy chọn ×2
+475	Số token (%d) phải chia hết cho 32, ví dụ 512×384, 384×512, 512×512
+476	Không thể phát video
+477	Một lần phóng to đang chạy
+478	×4 · ảnh
+479	×4 · anime
+480	×2 · ảnh
+481	×2 · anime
+482	Phóng to (Real-ESRGAN, NPU)
+483	Cần tải xuống
+484	Mạng phóng to (%s, %d MB) được tải một lần từ Hugging Face. Giấy phép Real-ESRGAN: BSD-3.
+485	anime
+486	ảnh
+487	Đang tải xuống…
+488	Tải xuống thất bại: %s
+489	Đang phóng to…
+490	Phóng to thất bại: %s
+491	Xong: một ảnh mới trong thư viện
+492	%d fps
+493	%d khung hình (%.1f giây ở %d fps)
+494	Tốc độ khung hình
+495	Khung hình
+496	Số bước khử nhiễu mà mô hình thực hiện. Nhiều bước hơn: chi tiết mịn hơn nhưng ảnh chậm hơn, và chỉ đến một mức nhất định. Hãy dùng số bước được khuyến nghị cho mô hình: mô hình nhanh (Turbo, Lightning) cần khoảng 4–8 bước, mô hình thường 20–30.
+497	Độ dài clip (danh sách phụ thuộc vào mô hình: LTX 17–97 khung hình, Ref2VA 22–90). Clip dài hơn làm mỗi bước chậm hơn (attention tăng theo số khung hình) và giải mã lâu hơn, đồng thời giới hạn kích thước ảnh vừa với bộ nhớ.
+498	Số khung hình mỗi giây của MP4 hoàn chỉnh. Chỉ thay đổi tốc độ phát: mô hình được huấn luyện ở 24 fps, nên 24–25 trông tự nhiên nhất, giá trị thấp hơn cho chuyển động chậm.
+499	Ảnh là tham chiếu: người, con vật hoặc đồ vật trong ảnh xuất hiện trong video; hãy viết trong mô tả điều gì xảy ra và máy quay chuyển động thế nào. Bối cảnh lấy từ mô tả.
+500	Chọn ảnh tham chiếu (tùy chọn): chủ thể của ảnh xuất hiện trong video. Nếu không có, video chỉ được tạo từ mô tả.
+501	Ảnh trở thành khung hình đầu tiên của video; hãy viết trong mô tả điều gì xảy ra và máy quay chuyển động thế nào.
+502	Chọn một ảnh để làm cho nó sống động (ảnh thành video). Nếu không có ảnh, video chỉ được tạo từ mô tả.
+503	33B · 4 bước · video từ mô tả và ảnh tham chiếu, không có âm thanh
+504	22B · 8 bước · video 17 khung hình, không có âm thanh
+505	5.6B · 16 bước · chân thực như ảnh chụp, chữ trong ảnh
+506	Tạo video  ·  ~%d giây
+507	Tạo thất bại: %s (nhật ký files/klein/klein.log)
+508	Đang giải mã video…
+509	Thiếu tệp bộ mã hóa ảnh (files/ltx/vae/etile.bin): không dùng được ảnh thành video
+510	Đang lưu video…
+511	Tạo thất bại: %s (nhật ký files/ltx/ltx.log)
+512	Đang giải mã video %d/%d…
+513	Thiếu tệp bộ mã hóa ảnh (files/r2v/enc/henc.bin): không dùng được ảnh tham chiếu
+514	Tạo thất bại: %s (nhật ký files/r2v/r2v.log)
+515	Bộ phóng to
+516	Phóng to một ảnh đã hoàn tất trên NPU. Nút nằm trong trình xem ảnh. BSD-3  ·  Xintao Wang và cộng sự
+517	Anime
+518	%s / %s GB
+519	Mô hình được phân phối theo FLUX Kommunity License (Black Forest Labs; văn bản giấy phép được tải cùng các tệp). Chỉ dùng phi thương mại (dùng thương mại chỉ theo điều khoản của giấy phép) và kết quả không được dùng để huấn luyện hoặc cải thiện các mô hình AI khác. Kích thước: %s GB. Tải xuống?
+520	Mô hình được phân phối theo LTX-2 Community License Agreement (Lightricks; văn bản giấy phép được tải cùng các tệp): miễn phí cho tổ chức có doanh thu hằng năm dưới 10 triệu USD, và áp dụng các hạn chế sử dụng của giấy phép. Bộ mã hóa văn bản Gemma (Google) được dùng theo điều khoản của Gemma. Kích thước: %s GB. Tải xuống?
+521	Thông báo FLUX.3 Klein (các thay đổi đã thực hiện)
+522	Thông báo LTX-2.5 (các thay đổi đã thực hiện)
+523	LTX-2.5 Video
+525	MiniMax H3 Ref2VA Video
+526	MiniMax-H3 Ref2VA (33B) tạo video từ mô tả và, tùy chọn, một ảnh tham chiếu: người, con vật hoặc đồ vật trong ảnh xuất hiện trong video, còn bối cảnh và chuyển động lấy từ mô tả. 22–90 khung hình, 4 bước (LoRA turbo chưng cất, không CFG), không có âm thanh. Các tệp (files/r2v) được đặt thủ công, bộ mã hóa văn bản dùng chung với MiniMax-H3-Image (files/h3/te). Giấy phép MiniMax H3 Community: không dành cho Hoa Kỳ, EU, Vương quốc Anh và Hàn Quốc.
+527	Kích thước Ref2VA
+528	Cả hai cạnh là bội số của 32, tối thiểu 256; số token mỗi khung hình (rộng/32 × cao/32) phải chia hết cho 32, ví dụ 512×512, 768×512, 1024×576, 768×768, 1024×1024. Tối đa 16000 token tổng cộng (khung hình tiềm ẩn × token mỗi khung hình): 1024×576 cho 56 khung hình trong ~20 phút, 512×512 cho 22 khung hình trong ~5 phút. Độ dài và kích thước clip làm thời gian thay đổi gần như theo bình phương.
+529	Kích thước LTX
+530	Cả hai cạnh là bội số của 32, tối thiểu 256; số token 3 × (rộng/32) × (cao/32) phải chia hết cho 32, ví dụ 512×384, 384×512, 512×512, 768×512, 768×768. Hãy viết mô tả chi tiết và bằng tiếng Anh: ai, họ làm gì, ánh sáng, máy quay.
+531	FLUX.3 Image Klein
+533	Kích thước Klein
+534	Cả hai cạnh là bội số của 16, số patch (rộng/16 × cao/16) chia hết cho 32 và tối đa 6144 (ví dụ 1536×1024), tối thiểu 256 mỗi cạnh. Hãy viết mô tả chi tiết, thành một đoạn văn liền mạch.
+535	LTX-2.5 (Lightricks, 22B, chưng cất) tạo một video ngắn từ mô tả: 17–97 khung hình (mặc định 17), tốc độ khung hình của MP4 tùy chọn, không có âm thanh. Bộ mã hóa văn bản Gemma, 48 khối DiT (8 bước, không CFG) và VAE chạy trên NPU; một clip hoàn chỉnh mất khoảng một phút rưỡi. Mô hình có trong danh mục tải xuống (khoảng 31 GB; LTX-2 Community License). Kết quả là một MP4 cạnh khung hình xem trước trong lịch sử (nút ▶).
+536	FLUX.3 Image Klein (Black Forest Labs, 5.6B) là mô hình chân thực như ảnh chụp, hiểu các mô tả dài viết bằng câu thông thường và vẽ được chữ. 16 bước, không CFG: khoảng một phút cho 512×512, 3–4 phút cho 1024×1024. Bộ mã hóa văn bản, transformer và bộ giải mã chạy trên NPU. Mô hình có trong danh mục tải xuống (khoảng 9 GB). Giấy phép FLUX Kommunity: chỉ dùng phi thương mại.
+537	Quá lớn: tối đa %d patch cùng với các ảnh
+538	Mage-Flow-Edit-Turbo (Microsoft, 4B, giấy phép MIT) vẽ ảnh và chỉnh sửa ảnh chụp bằng prompt trong 4 bước, khoảng 12 giây mỗi ảnh. Bộ mã hóa văn bản, ViT, transformer và VAE đều chạy trên NPU; dung lượng tải khoảng 8,7 GB. Để chỉnh sửa ảnh chụp, hãy chọn ảnh trong khối "Chỉnh sửa ảnh" và mô tả điều cần thay đổi; bạn có thể thêm tối đa hai ảnh tham chiếu nữa và nhắc đến chúng trong mô tả ("ảnh 1", "ảnh 2").
+539	Cả hai cạnh là bội số của 16 và số patch (rộng/16 × cao/16) chia hết cho 32. Mô hình tính theo cửa sổ nên không có giới hạn kích thước cứng: một ảnh, hoặc một lần chỉnh sửa cùng các ảnh của nó (mỗi ảnh chiếm số patch bằng kết quả), có thể có tối đa 24576 patch tổng cộng, ví dụ 2048×2048 (khoảng 3,5 phút) hoặc 1024×768 với ba ảnh. Kích thước càng lớn càng lâu: thời gian tăng xấp xỉ theo bình phương số patch.
+524	LTX-2.5 (Lightricks, 22B, chưng cất) tạo một video ngắn từ một prompt: 17–97 khung hình (mặc định 17), tốc độ khung hình của MP4 tùy bạn chọn, không có âm thanh. Bộ mã hóa văn bản Gemma, 48 khối DiT (8 bước, không CFG) và VAE chạy trên NPU; một clip hoàn chỉnh mất khoảng một phút rưỡi. Các tệp mô hình (khoảng 27 GB) được đặt thủ công vào files/ltx; mô hình không có trong danh mục tải xuống (LTX-2 Community License). Kết quả là một MP4 cạnh khung hình xem trước trong lịch sử (nút ▶).
+532	FLUX.3 Image Klein (Black Forest Labs, 5,6B) là mô hình ảnh chân thực, làm theo các prompt dài viết bằng câu thông thường và vẽ được chữ. 16 bước, không CFG: khoảng một phút cho 512×512, 3–4 phút cho 1024×1024. Bộ mã hóa văn bản, transformer và bộ giải mã chạy trên NPU. Giấy phép FLUX Kommunity (chỉ dùng phi thương mại), vì vậy hiện mô hình được cài thủ công và không có trong danh mục.
+541	Lưu vào thư viện
+542	Bỏ khỏi mục yêu thích
+543	Thêm vào mục yêu thích
+544	Dùng lại (prompt và seed)
+545	Phóng to…
+546	×2 · SeedVR2 (khuếch tán, chất lượng tốt nhất)
+547	Phóng to (NPU)
+548	Mô hình SeedVR2 (khoảng 3,6 GB) chưa được cài: các tệp phải nằm trong files/seedvr2 (pack/, vae/). Tải từ danh mục sẽ có sau.
+549	Đang chuẩn bị…
+550	Làm lại (seed mới)
+551	Thẻ từ một ảnh
+552	Phóng to
+553	Định dạng cho mô hình này
+554	Mẫu
+555	Ví dụ 
+556	Mô hình WD EVA02 Tagger v3 (SmilingWolf, Apache-2.0, %d MB, đã chuyển đổi cho NPU) chỉ tải một lần. Nó tìm các thẻ Danbooru của một ảnh: hãy dùng chúng trong prompt cho Anima. Mất khoảng 3 giây.
+557	Đang tìm thẻ…
+558	Khoảng 5 giây
+559	không tìm thấy thẻ
+560	Thẻ của ảnh
+561	Dùng
+562	Thêm
+563	Prompt âm cho Turbo (NAG, thử nghiệm)
+564	Hoạt động trên Turbo không có CFG: sự chú ý của văn bản được chạy thêm một lần cho prompt âm (ô của nó hiện dưới prompt), không có lượt chạy thứ hai của mô hình. Cường độ: mức đẩy ra xa khỏi phần âm. Giới hạn (tau): hạn chế bị cháy sáng. Pha trộn (alpha): tỷ lệ kết quả NAG. Hiện chậm hơn Turbo thường khoảng hai lần. Với Anima 2B, 3 / 1,75 / 0,2 hoạt động tốt.
+565	Giới hạn tau
+566	Pha trộn alpha
+567	Ảnh
+568	Video
+569	Ảnh
+570	Chưa chọn
+571	Chọn từ điện thoại…
+572	Chọn từ thư viện của ứng dụng
+573	Phương pháp
+574	ảnh chụp (nhanh)
+575	anime (nhanh)
+576	khuếch tán, chất lượng tốt nhất
+577	Tỷ lệ
+578	Kết quả: %d×%d
+579	Không mở được ảnh
+580	%d×%d
+581	ảnh của bạn
+582	Không mở được: %s
+583	Hãy chọn ảnh trước
+584	%d×%d → %d×%d
+585	Thư viện trống
+586	trước
+587	sau
+588	Video · nhiều khung hình mỗi giây hơn (RIFE)
+589	NPU vẽ thêm các khung hình mới giữa mỗi cặp: chuyển động mượt hơn. Âm thanh được giữ nguyên.
+590	Chưa chọn video
+591	Chọn video…
+592	Chọn video từ thư viện của ứng dụng
+593	Hệ số khung hình
+594	Thêm khung hình
+595	Không mở được video: %s
+597	%d×%d, %d → %d fps, %d giây video · khoảng %d phút
+598	Hãy chọn video trước
+599	Video quá lớn
+600	Đang có tác vụ chạy
+601	Không truy cập được danh sách tệp (không có mạng?)
+602	Mạng RIFE v4.6 cho %d×%d (%d MB, MIT) được tải một lần từ Hugging Face.
+603	Khung hình %d / ~%d · %d giây
+604	Khung hình %d · %d giây
+605	Xong: một video mới trong thư viện
+606	Các thẻ Danbooru cách nhau bằng dấu phẩy, tiếng Anh, chữ thường, có dấu cách (long hair). Thứ tự: số nhân vật, tóc, mắt, trang phục, tư thế, bối cảnh, ánh sáng. Ứng dụng tự thêm các thẻ chất lượng.
+607	Một đoạn văn chi tiết gồm các câu tiếng Anh thông thường (60–90 từ): ai và trông thế nào, trang phục, tư thế và hành động, bối cảnh, ánh sáng và màu sắc, tâm trạng, phong cách. Đặt chữ cần vẽ trong dấu ngoặc kép.
+608	Chỉnh sửa: một chỉ dẫn ngắn bằng tiếng Anh nói rõ cần đổi gì và giữ gì. Gọi các ảnh bổ sung là "picture 1", "picture 2".
+609	Một đoạn văn ở thì hiện tại, 4–8 câu tiếng Anh: cảnh quay, bối cảnh và ánh sáng, hành động (mỗi câu có một động từ), nhân vật, chuyển động máy quay, âm thanh. Đặt lời thoại trong dấu ngoặc kép.
+610	Ba trường theo thứ tự, bằng tiếng Anh: integrated_multimodal_description (các cảnh [Shot 1], [Shot 2] At 00:03.500…, máy quay, lời thoại dạng <d>[English] …</d> kèm người nói (S1)), overall_soundscape (chỉ âm thanh môi trường), non_diegetic_music.
+611	Có ảnh tham chiếu: sáu phần theo thứ tự (subject_definitions, summary, retention_analysis, detailed_description, overall_soundscape, non_diegetic_music); ảnh là <Picture 1>. Không có ảnh: ba trường của H3 (xem ví dụ 1).
+612	Ảnh quá lớn cho SeedVR2: kết quả bị giới hạn ở khoảng 4 megapixel (2048×2048)
+613	Đang mã hóa %s/%s
+614	Đang khôi phục (DiT)…
+615	Đang giải mã %s/%s
+616	Thêm khung hình trong video (Phóng to → Video)
+618	Thẻ từ một ảnh (nút ảnh)
+619	Nút ảnh phía trên ô prompt chọn một ảnh và tìm các thẻ Danbooru của nó bằng mô hình WD EVA02 Tagger v3 (SmilingWolf, Apache-2.0): chúng thay thế prompt hoặc được thêm vào (cho Anima). Mô hình chạy trên NPU, khoảng 3 giây, và chỉ tải một lần (674 MB). Ngưỡng: thẻ thường từ 0,35, nhân vật từ 0,85. Không bao gồm xếp hạng độ tuổi.
+620	Video lớn hơn 1280x768 (720p): không được hỗ trợ
+621	%d×%d: lớn hơn 1280x768 (720p), không được hỗ trợ
+622	Trong menu → Phóng to → Video, mạng RIFE v4.6 (hzwer, MIT) vẽ thêm các khung hình mới giữa mỗi cặp khung hình của clip: x2 hoặc x4, để chuyển động mượt hơn (12 → 24 hoặc 48 khung hình mỗi giây). Nó chạy trên NPU, âm thanh được giữ nguyên và kết quả vào thư viện. Video đến 1280x768 (720p) hoạt động được; với mỗi kích thước sẽ tải một mạng nhỏ (12–40 MB). Khoảng một phút rưỡi cho 3 giây video HD ở x4, nhanh hơn nhiều lần ở kích thước nhỏ. Các đoạn cắt đột ngột không được nội suy. Kích thước ảnh không đổi: chỉ độ mượt được cải thiện.
+623	SeedVR2 cần tải xuống: mô hình (khoảng 3,6 GB, Apache 2.0, đã chuyển đổi cho NPU) chỉ tải một lần từ Hugging Face. Nên dùng Wi-Fi.
+624	Không đủ dung lượng trống: cần khoảng %.1f GB
+625	SeedVR2: %.1f / %.1f GB
+626	Hãy cài MiniMax-H3-Image trước: mô hình video dùng bộ mã hóa văn bản của nó.
+627	Mô hình được phân phối theo MiniMax-H3 Community License Agreement (văn bản giấy phép được tải cùng các tệp). Không được dùng ở Hoa Kỳ, Liên minh châu Âu, Vương quốc Anh hoặc Hàn Quốc, và kết quả không được dùng để cải thiện các mô hình AI khác. Dung lượng: %s GB. Tải xuống?
+628	MiniMax-H3 Ref2VA (33B) tạo video từ một prompt và, tùy chọn, một ảnh tham chiếu: người, con vật hoặc đồ vật trong ảnh xuất hiện trong video, còn bối cảnh và chuyển động lấy từ prompt. 22–90 khung hình, 4 bước (LoRA turbo chưng cất, không CFG), không có âm thanh. Được tải ở màn hình «Mô hình» sau MiniMax-H3-Image: hai mô hình dùng chung bộ mã hóa văn bản. Giấy phép MiniMax H3 Community: không dành cho Hoa Kỳ, EU, Vương quốc Anh và Hàn Quốc.
+629	Bộ phóng to dùng khuếch tán: chất lượng tốt nhất, chậm hơn. Chọn ở màn hình Phóng to. Apache 2.0  ·  ByteDance Seed
+540	Video lớn hơn 1920x1088: không được hỗ trợ
+596	%d×%d: lớn hơn 1920x1088, không được hỗ trợ
+617	Trong menu → Phóng to → Video, mạng RIFE v4.6 (hzwer, MIT) vẽ thêm khung hình mới giữa mỗi cặp khung hình của clip: x2 hoặc x4, chuyển động mượt hơn (12 → 24 hoặc 48 khung hình mỗi giây). Chạy trên NPU, âm thanh được giữ nguyên và kết quả vào thư viện. Hỗ trợ video đến 1920x1088; mỗi kích thước tải một mạng nhỏ (12–40 MB). Khoảng một phút rưỡi cho 3 giây video HD ở x4, nhanh hơn nhiều với kích thước nhỏ. Cảnh cắt đột ngột không được nội suy. Kích thước ảnh không đổi: chỉ độ mượt được cải thiện.
+630	Không tải được mô hình
+631	Chip %s. Có thể không được hỗ trợ.\n\n%s
+632	Không có internet: đang hiển thị danh mục đã lưu. Không thể tải xuống, nhưng có thể xóa mô hình.
+633	Dung lượng đã gồm bộ mã hóa văn bản MiniMax-H3 (%s GB), được tải cùng mô hình video: không cần toàn bộ MiniMax-H3-Image.
+634	Mục danh mục MiniMax-H3-Image không khả dụng
+635	Dừng quá trình tạo? Tiến trình sẽ mất và mô hình bị gỡ khỏi bộ nhớ.
+636	Tiếp tục
+637	Thẻ từ một ảnh (WD Tagger)
+638	Tìm thẻ Danbooru cho prompt từ một ảnh trên NPU, khoảng 3 giây. Nút nằm cạnh ô prompt. Apache 2.0  ·  SmilingWolf, WD EVA02-Large Tagger v3
+639	Xóa “%s”? Các tệp sẽ phải tải lại.
+640	Nhập mô hình từ thư mục (do Xuất tạo ra)
+641	Đã hủy
+642	Xuất: %s
+643	Đã lưu mô hình vào thư mục đã chọn
+644	Đang nhập mô hình
+645	Đã nhập: %s
+646	Xuất
+647	Mô hình không có tệp
+648	Không thể tạo thư mục
+649	Không thể tạo tệp 
+650	Không thể ghi mô tả mô hình
+651	Không thể tạo thư mục 
+652	Thư mục này không có hexanima-model.json: hãy chọn thư mục do Xuất tạo ra
+653	Định dạng xuất không rõ
+654	Thư mục không có tệp 
+655	Tệp bị hỏng: 
+656	Video mượt hơn (RIFE ×2 / ×4)
+657	Vẽ thêm khung hình mới giữa các khung hình của clip trên NPU: chuyển động mượt hơn. Menu → Phóng to → Video. Mỗi kích thước video có mạng nhỏ riêng (12–40 MB); ở đây có thể tải tất cả cùng lúc. MIT  ·  hzwer, Practical-RIFE v4.6
+658	Mạng: %d / %d
+659	Tải tất cả
+660	Thư viện ảnh của điện thoại (Pictures/Anima)
+661	Nơi lưu ảnh
+662	Đã lưu: %s
+663	Lưu ngay sau khi tạo
+664	Mỗi ảnh và video hoàn thành tự được sao chép vào nơi đã chọn ở trên, không cần bấm «Tải xuống». Chúng vẫn nằm trong thư viện của ứng dụng.
+665	Áp dụng cho lần tạo tiếp theo: %d
+666	Hiệu chỉnh thời gian
+667	Không có kích thước phù hợp cho mô hình này
+668	Mô hình “%s”: %d lần tạo ngắn (%s), khoảng %d giây. Ảnh xuất hiện trong lịch sử. Sau đó thời gian trên nút «Tạo» sẽ chính xác hơn cho điện thoại này.
+669	Bắt đầu
+670	Đã hiệu chỉnh: thời gian trên nút giờ chính xác hơn
+671	Đã dừng hiệu chỉnh
+672	  (văn bản %.1f · DiT %.1f · giải mã %.1f giây)

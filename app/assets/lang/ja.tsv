@@ -1,0 +1,673 @@
+Select	選択
+History	履歴
+Select all	すべて選択
+Done	完了
+Selected: %d	選択中：%d
+Restore	復元
+Delete forever	完全に削除
+Delete %d forever?	%d 件を完全に削除しますか？
+Saved to gallery: %d	ギャラリーに保存しました：%d
+Move %d to trash?	%d 件をゴミ箱に移動しますか？
+Yes	はい
+Cancel	キャンセル
+All	すべて
+★ Favourites	★ お気に入り
+Trash	ゴミ箱
+Kept for 30 days	30日間保存されます
+Empty	空にする
+Empty the trash for good?	ゴミ箱を完全に空にしますか？
+Nothing here yet.\nPictures appear here; they reach the phone gallery only after Download.	まだ何もありません。\n画像はここに表示されます。端末のギャラリーには「ダウンロード」した後にのみ保存されます。
+No favourites.\nStar a picture to keep it here.	お気に入りはありません。\n画像にスターを付けるとここに残ります。
+Trash is empty.	ゴミ箱は空です。
+  ·  %.1f s	  ·  %.1f 秒
+Delete forever?	完全に削除しますか？
+Download	ダウンロード
+Saved to gallery: Pictures/Anima	ギャラリーに保存しました：Pictures/Anima
+Share	共有
+Favourite	お気に入り
+Reuse settings	この設定を使う
+Move to trash	ゴミ箱へ移動
+Load	読み込み
+Checking…	確認中…
+Your picture will appear here	ここに画像が表示されます
+PROMPT	プロンプト
+Clear	クリア
+SIZE	サイズ
+Custom	カスタム
+width	幅
+height	高さ
+SEED  ·  -1 = random	SEED  ·  -1 = ランダム
+RAM  total %.1f  ·  used %.1f  ·  free %.1f GB	RAM  合計 %.1f  ·  使用中 %.1f  ·  空き %.1f GB
+Models	モデル
+Info	情報
+Language: %s	言語：%s
+Wait for the generation to finish	生成が終わるまでお待ちください
+Language	言語
+no model	モデルなし
+Model catalog…	モデルカタログ…
+Model	モデル
+Size: at least 256 on each side	サイズ：各辺256以上
+Width and height must be multiples of 16	幅と高さは16の倍数にしてください
+Patch count (%d) must be divisible by 32, e.g. 640×640, 1024×1024, 704×832	パッチ数（%d）は32で割り切れる必要があります（例：640×640、1024×1024、704×832）
+Too large: at most 6144 patches (e.g. 1536×960)	大きすぎます：最大6144パッチ（例：1536×960）
+Get a model	モデルを入手
+Generate  ·  ~%d s	生成  ·  約 %d 秒
+Model is loaded on the NPU, generation starts at once	モデルはNPUに読み込み済みです。すぐに生成を開始できます
+Model is unloaded: it loads itself when you generate (~5 s)	モデルは未読み込みです：生成時に自動で読み込まれます（約5秒）
+Unload	読み込み解除
+Generating…	生成中…
+Shell does not start: %s	シェルを起動できません：%s
+Switching model…	モデルを切り替えています…
+Loading the model…	モデルを読み込み中…
+Unloading the model…	モデルを解放中…
+Enter a prompt	プロンプトを入力してください
+Starting…	開始中…
+Saving…	保存中…
+Decoding…	デコード中…
+Step %d/%d	ステップ %d/%d
+Encoding the text…	テキストをエンコード中…
+Generation failed (log: files/anima/animad.log)	生成に失敗しました（ログ：files/anima/animad.log）
+Done in %.1f s	%.1f 秒で完了
+%s  ·  %.0f s	%s  ·  %.0f 秒
+Source	ソース
+Catalog URL (…/resolve/main/)	カタログURL（…/resolve/main/）
+Chip %s · supported (Hexagon V69)	チップ %s · 対応（Hexagon V69）
+Chip %s · tested only on Snapdragon 8 Gen 1 / 8+ Gen 1	チップ %s · Snapdragon 8 Gen 1 / 8+ Gen 1 でのみ検証済み
+Free %.1f GB	空き容量 %.1f GB
+Loading catalog…	カタログを読み込み中…
+Catalog unavailable: %s	カタログに接続できません：%s
+~%d s at 512×768	512×768 で約 %d 秒
+%s GB	%s GB
+By %s	作者：%s
+Delete	削除
+Download  %s GB	ダウンロード  %s GB
+The catalog is empty	カタログは空です
+The first model also fetches the shared files (%s GB): text encoder and VAE, once.	最初のモデルでは共有ファイル（%s GB）も取得します：テキストエンコーダーとVAE。ダウンロードは一度だけです。
+Not enough space: need %s GB	空き容量が足りません：%s GB 必要です
+Connecting…	接続中…
+%s / %s GB  ·  %s	%s / %s GB  ·  %s
+Cancelled: the files are kept, you can resume	キャンセルしました：ファイルは保持されています。再開できます
+Error: %s	エラー：%s
+Model downloads	モデルのダウンロード
+Downloading model files…	モデルファイルをダウンロード中…
+Why always 4 steps	なぜ常に4ステップなのか
+The models are distilled (turbo) for exactly 4 steps and the noise schedule is built into the engine. Fewer steps look blurry, more steps do not help and only cost time, so there is no steps setting.	モデルはちょうど4ステップ向けに蒸留（turbo）されており、ノイズスケジュールはエンジンに組み込まれています。ステップが少ないとぼやけ、多くしても良くならず時間が掛かるだけなので、ステップ数の設定はありません。
+Which sizes work	使えるサイズ
+Width and height are multiples of 16, the patch count (width/16 × height/16) is divisible by 32 and at most 6144. Examples: 512×768, 640×640, 1024×1024, 960×1536. The ⇄ button swaps portrait and landscape. Larger sizes take longer and are decoded in tiles.	幅と高さは16の倍数で、パッチ数（幅/16 × 高さ/16）は32で割り切れ、6144以下である必要があります。例：512×768、640×640、1024×1024、960×1536。⇄ ボタンで縦と横を入れ替えます。大きいサイズは時間がかかり、タイルに分けてデコードされます。
+Seed	シード
+-1 is random every time. A number repeats the same picture with the same prompt, size and model. The seed used is shown under the picture and in the history.	-1 は毎回ランダムです。数値を指定すると、同じプロンプト・サイズ・モデルで同じ画像になります。使用したシードは画像の下と履歴に表示されます。
+Why the first steps are faster	最初のステップが速い理由
+The first two steps run at reduced resolution (overall composition), the last two at full resolution, so details are kept. On some unusual sizes this switches off automatically.	最初の2ステップは低解像度（全体の構図）、最後の2ステップはフル解像度で処理するため、ディテールは保たれます。特殊なサイズでは自動的にオフになります。
+Loading and unloading	読み込みと解放
+A loaded model holds several gigabytes of RAM. If the phone slows down or you are done, tap Unload. It loads itself when you generate (~5 s).	読み込んだモデルは数GBのRAMを使います。端末が重くなったときや使い終わったときは「読み込み解除」をタップしてください。生成時には自動で読み込まれます（約5秒）。
+Where pictures are stored	画像の保存場所
+Only inside the app. A picture goes to the phone gallery (Pictures/Anima) after Download. Deleted pictures go to the trash and stay there for 30 days.	アプリ内のみです。「ダウンロード」すると端末のギャラリー（Pictures/Anima）に保存されます。削除した画像はゴミ箱に30日間残ります。
+Supported phones	対応端末
+Tested on Snapdragon 8 Gen 1 / 8+ Gen 1 (Hexagon V69). No root needed. Other chips are not supported.	Snapdragon 8 Gen 1 / 8+ Gen 1（Hexagon V69）で動作確認済みです。root は不要です。その他のチップは非対応です。
+Licenses	ライセンス
+MiaoMiao models (by MIAOKA, Civitai) are built on Anima by CircleStone Labs and NVIDIA Cosmos. Non-commercial use only. A model author can ask for removal from the catalog.	MiaoMiao モデル（作者 MIAOKA、Civitai）は CircleStone Labs の Anima と NVIDIA Cosmos をベースにしています。非商業利用のみ。モデルの作者はカタログからの削除を求めることができます。
+Fast, 3D-render style	高速、3Dレンダー風
+Fast, realistic skin	高速、リアルな肌
+Higher quality and detail	高品質・高精細
+Higher quality, realistic skin	高品質、リアルな肌
+Portrait	縦
+Landscape	横
+Square	正方形
+Chip %s: supported (Hexagon V69)	チップ %s：対応（Hexagon V69）
+Chip %s: not supported, a Snapdragon 8 Gen 1 / 8+ Gen 1 is required	チップ %s：非対応です。Snapdragon 8 Gen 1 / 8+ Gen 1 が必要です
+RAM %.1f GB: enough	RAM %.1f GB：十分
+RAM %.1f GB: low, 8 GB or more is needed	RAM %.1f GB：不足気味です。8 GB 以上が必要です
+Free space %.1f GB: enough	空き容量 %.1f GB：十分
+Free space %.1f GB: low, a model needs up to 5.4 GB	空き容量 %.1f GB：不足気味です。モデルには最大 5.4 GB 必要です
+Templates	テンプレート
+Chip %s is not supported	チップ %s は非対応です
+The phone is hot: speed is reduced	端末が高温です：速度が低下しています
+Battery saver slows the NPU	バッテリーセーバーはNPUを遅くします
+Low battery (%d%%)	バッテリー残量が少ない（%d%%）
+This file has no generation settings	このファイルには生成設定がありません
+Settings loaded from the file	ファイルから設定を読み込みました
+Load settings from a PNG	PNGから設定を読み込む
+Settings	設定
+Save the current prompt	現在のプロンプトを保存
+Saved	保存済み
+Recent	最近
+Generate ×%d  ·  ~%d s	生成 ×%d  ·  約 %d 秒
+Stopping…	停止しています…
+Stop	停止
+The phone is very hot: generation will be slow	端末が非常に高温です：生成が遅くなります
+Stopped	停止しました
+Finished pictures	完成した画像
+Done: %d pictures	完了：%d 枚
+Picture is ready	画像ができました
+Follow system	システムに従う
+Light	ライト
+Dark	ダーク
+Theme	テーマ
+Load the model at start	起動時にモデルを読み込む
+The first picture is faster, but the model holds RAM	最初の1枚は速くなりますが、モデルがRAMを占有します
+Never	しない
+%d min	%d 分
+Unload when idle	アイドル時に解放
+Frees RAM when you have not generated anything for a while	しばらく生成しないときにRAMを解放します
+Keep the screen on while generating	生成中は画面を点灯したままにする
+Quality tags before the prompt	プロンプトの前に付ける品質タグ
+Reset to default	初期設定に戻す
+Welcome	ようこそ
+Image generation right on your phone, offline and without root: the network runs on the Snapdragon NPU.	インターネットもrootも不要で、スマートフォン上で画像を生成します。ネットワークはSnapdragonのNPUで動作します。
+Your phone	お使いの端末
+Good to know	ご注意
+Later	あとで
+Downloading on an unsupported chip is at your own risk: the app will most likely not work.	非対応のチップでのダウンロードは自己責任です。アプリはおそらく動作しません。
+Chip %s is not supported: the models are built for Snapdragon 8 Gen 1 / 8+ Gen 1. Download anyway?	チップ %s は非対応です：モデルは Snapdragon 8 Gen 1 / 8+ Gen 1 向けです。それでもダウンロードしますか？
+Generation	生成
+Generating a picture…	画像を生成しています…
+Why there is no negative prompt	ネガティブプロンプトがない理由
+Turbo models run without CFG (scale 1), so a negative prompt would change nothing and there is no field for it. Simply leave unwanted things out of the prompt.	Turbo モデルは CFG（scale 1）なしで動作するため、ネガティブプロンプトは何も変えません。そのため入力欄はありません。不要なものはプロンプトに書かないでください。
+Quality tags and suggestions	品質タグと候補表示
+Quality tags are added before your prompt automatically (change them in Settings). While you type, Danbooru tag suggestions appear, and the Templates button keeps saved and recent prompts.	品質タグはプロンプトの前に自動で追加されます（設定で変更できます）。入力中に Danbooru タグの候補が表示され、「テンプレート」ボタンで保存済みや最近のプロンプトを使えます。
+Speed: about 7 seconds per 512×768 picture (2B model) and 12 seconds (2.9B).	速度：512×768 の画像で約7秒（2Bモデル）、約12秒（2.9B）。
+Always 4 steps and no negative prompt: that is how turbo models work.	常に4ステップで、ネガティブプロンプトはありません。turbo モデルはそういう仕組みです。
+Pictures stay inside the app and reach the gallery only after Download.	画像はアプリ内にのみ保存され、「ダウンロード」するとギャラリーに保存されます。
+About	このアプリについて
+Chip %s · Android %s	チップ %s · Android %s
+Send the log	ログを送信
+Authors and links	作者とリンク
+Component licenses	コンポーネントのライセンス
+, experimental	、実験的
+Chip %s: supported (%s)	チップ %s: 対応 (%s)
+Too large: at most 6144 patches (e.g. 1536×1024)	大きすぎます: 最大 6144 パッチ（例: 1536×1024）
+Compatible: rank %d, %d of 42 blocks	互換性あり: ランク %d、42 ブロック中 %d
+High rank: some fine detail may be lost when it is merged with the turbo adapter	高ランク: ターボアダプターとマージすると細かいディテールが失われることがあります
+The text-encoder part is not applied	テキストエンコーダー部分は適用されません
+Some extra tensors are skipped	一部の追加テンソルはスキップされます
+This LoRA is for another model (FLUX, SDXL or similar). It does not fit MOSS-Image.	この LoRA は別のモデル（FLUX、SDXL など）用です。MOSS-Image には合いません。
+This file does not look like a MOSS-Image LoRA: the expected layers (layers.N.proj.*) are missing.	このファイルは MOSS-Image の LoRA ではないようです: 必要なレイヤー (layers.N.proj.*) がありません。
+The file only has text-encoder LoRA weights. Those are not supported yet.	このファイルにはテキストエンコーダーの LoRA 重みしかありません。これはまだ非対応です。
+Layer sizes do not match MOSS-Image (%s). It is probably a LoRA for another version of the model.	レイヤーのサイズが MOSS-Image と一致しません (%s)。モデルの別バージョン用の LoRA と思われます。
+The rank is too large (%s). Supported: 1 to 128.	ランクが大きすぎます (%s)。対応範囲: 1〜128。
+The LoRA has blocks that MOSS-Image does not have (%s).	この LoRA には MOSS-Image にないブロックがあります (%s)。
+Unsupported weight format: F32, F16 or BF16 are needed.	非対応の重み形式です: F32、F16、BF16 のいずれかが必要です。
+Cannot read the file (%s). A .safetensors file is needed.	ファイルを読めません (%s)。.safetensors ファイルが必要です。
+Check failed: %s %s	チェックに失敗しました: %s %s
+Too large: at most 4608 patches (e.g. 1152×1024)	大きすぎます: 最大 4608 パッチ（例: 1152×1024）
+LORA  ·  optional	LORA  ·  任意
+none	なし
+Choose	選択
+Strength	強度
+EDIT A PHOTO  ·  optional	写真を編集  ·  任意
+Photo %d×%d. The prompt says what to change, e.g. "make the sky a sunset".	写真 %d×%d。プロンプトで変更内容を指示します。例:「空を夕焼けにして」。
+Pick a photo to change it by the prompt. Without one the model just draws a picture.	写真を選ぶと、プロンプトに従って変更します。写真がない場合、モデルは普通に絵を描きます。
+Cannot open the photo: %s	写真を開けません: %s
+A .safetensors file for MOSS-Image: it is checked as soon as you pick it	MOSS-Image 用の .safetensors ファイル: 選ぶとすぐにチェックされます
+Checking the file…	ファイルを確認中…
+the file is larger than 1 GB	ファイルが 1 GB を超えています
+Cannot read the file: %s	ファイルを読めません: %s
+LoRA "%s" does not fit	LoRA「%s」は合いません
+Qwen-Image: text encoder, DiT and VAE run on the NPU; the weights are streamed from storage for every picture	Qwen-Image: テキストエンコーダー、DiT、VAE は NPU で動作し、重みは 1 枚ごとにストレージから読み込まれます
+MOSS-Image: text encoder, DiT and VAE run on the NPU; the weights are streamed from storage for every picture	MOSS-Image: テキストエンコーダー、DiT、VAE は NPU で動作し、重みは 1 枚ごとにストレージから読み込まれます
+Tokenising…	トークン化中…
+Preparing the LoRA… %d/%d	LoRA を準備中… %d/%d
+Could not prepare the LoRA: %s	LoRA を準備できませんでした: %s
+Preparing the text…	テキストを準備中…
+Encoding the text on the NPU…	NPU でテキストをエンコード中…
+Generation failed: %s (log files/moss/moss.log)	生成に失敗しました: %s（ログ files/moss/moss.log）
+Preparing the photo…	写真を準備中…
+The photo and the result together are too large: pick a smaller size	写真と結果の合計が大きすぎます: 小さいサイズを選んでください
+Step 1/4 (reading the photo)	ステップ 1/4（写真を読み取り中）
+Analysing the photo on the NPU…	NPU で写真を解析中…
+Generation failed: %s (log files/qwen/qwen.log)	生成に失敗しました: %s（ログ files/qwen/qwen.log）
+Quality tags before the prompt (Anima models)	プロンプトの前の品質タグ（Anima モデル）
+Chip %s · supported (%s)	チップ %s · 対応 (%s)
+This phone has %.1f GB of RAM: 12 GB is recommended for this model. Download anyway?	この端末の RAM は %.1f GB です: このモデルには 12 GB を推奨します。それでもダウンロードしますか?
+QNN notices (third-party components)	QNN の通知（サードパーティ製コンポーネント）
+Qwen-Image notices (changes made)	Qwen-Image の通知（行った変更）
+MOSS-Image notices (changes made)	MOSS-Image の通知（行った変更）
+Close	閉じる
+Quality tags: Anima only	品質タグ: Anima のみ
+The quality tags from Settings are added only to prompts for Anima models. MOSS-Image does not get them, and the setting is hidden while MOSS-Image is selected.	設定の品質タグは Anima モデルのプロンプトにのみ追加されます。MOSS-Image には追加されず、MOSS-Image の選択中はこの設定は非表示になります。
+MOSS-Image	MOSS-Image
+MOSS-Image 5B (Apache-2.0) is a second, larger model: describe pictures in plain sentences, not tags. The text encoder, the transformer and the decoder all run on the NPU. It needs about 14 GB of storage and was tested on a phone with 12 GB of RAM. Its weights are streamed from storage for every picture: about 30 s for 512×768, about 80 s for 1 Mpx. There is nothing to preload.	MOSS-Image 5B（Apache-2.0）は 2 つ目の、より大きなモデルです: タグではなく普通の文章で絵を説明してください。テキストエンコーダー、トランスフォーマー、デコーダーはすべて NPU で動作します。約 14 GB のストレージが必要で、RAM 12 GB の端末でテストされています。重みは 1 枚ごとにストレージから読み込まれます: 512×768 で約 30 秒、1 Mpx で約 80 秒。事前に読み込むものはありません。
+MOSS-Image sizes	MOSS-Image のサイズ
+Any size works: both sides are multiples of 16, at least 256, at most 6144 patches (width/16 × height/16), for example 1536×1024. The 4-step adapter was trained at about 1 Mpx (1024×1024, 832×1216…), but smaller sizes also work. Sizes without a ready decoder are decoded in tiles, so the tone can shift slightly.	どのサイズも使えます: 両辺は 16 の倍数で 256 以上、パッチ数（幅/16 × 高さ/16）は最大 6144、例: 1536×1024。4 ステップアダプターは約 1 Mpx（1024×1024、832×1216…）で学習されましたが、小さいサイズでも動作します。用意済みデコーダーのないサイズはタイル単位でデコードされるため、色調がわずかに変わることがあります。
+LoRA for MOSS-Image	MOSS-Image 用 LoRA
+Pick your own .safetensors file made for MOSS-Image (LoRAs for FLUX, SDXL and other models do not fit). It is checked as soon as you pick it, and if it does not fit the app says why. Strength 1.00 is the author's setting: lower is weaker, higher is stronger. The first picture with a new LoRA or strength spends about 15 s preparing it (temporary files of about 300 MB). Using a LoRA is subject to its author's license.	MOSS-Image 用に作られた自分の .safetensors ファイルを選んでください（FLUX、SDXL などの LoRA は合いません）。選んだ時点でチェックされ、合わない場合は理由が表示されます。強度 1.00 は作者の設定です: 低いと弱く、高いと強くなります。新しい LoRA や強度での最初の 1 枚は、準備に約 15 秒かかります（約 300 MB の一時ファイル）。LoRA の使用は作者のライセンスに従います。
+Qwen-Image 2.1	Qwen-Image 2.1
+Qwen-Image 2.1 Turbo (Qwen team) with the 4-step Lightning adapter (LightX2V): draws legible text in pictures and follows long prompts written as plain sentences. The text encoder, the ViT, the transformer and the VAE all run on the NPU; it needs about 14 GB of storage and a phone with 12 GB of RAM is recommended. Non-commercial use only (Qwen Research License).	Qwen-Image 2.1 Turbo（Qwen チーム）と 4 ステップの Lightning アダプター（LightX2V）: 画像内の読める文字を描き、普通の文章で書かれた長いプロンプトに従います。テキストエンコーダー、ViT、トランスフォーマー、VAE はすべて NPU で動作します。約 14 GB のストレージが必要で、RAM 12 GB の端末を推奨します。非商用利用のみ（Qwen Research License）。
+Editing photos	写真の編集
+Pick a photo in the Edit a photo block and write what to change: "make the sky a sunset", "remove the person on the right". The result is built from your photo and the prompt; the output size follows the photo's shape and the photo itself is reduced to about 0.4 Mpx. If the first try is not what you wanted, try another seed. Without a photo the model draws from scratch. Editing takes about 1.3 times as long as plain generation.	「写真を編集」ブロックで写真を選び、変更内容を書いてください:「空を夕焼けにして」「右の人を消して」。結果はあなたの写真とプロンプトから作られます。出力サイズは写真の形に合わせ、写真自体は約 0.4 Mpx に縮小されます。最初の結果が思い通りでなければ、別のシードを試してください。写真がない場合、モデルはゼロから描きます。編集は通常の生成の約 1.3 倍かかります。
+Qwen-Image sizes	Qwen-Image のサイズ
+Both sides are multiples of 16, the patch count (width/16 × height/16) is divisible by 32 and at most 4608, for example 1024×1024 or 768×1152. When editing, the photo and the result together must stay within about 6800 patches.	両辺は 16 の倍数で、パッチ数（幅/16 × 高さ/16）は 32 で割り切れ、最大 4608 です。例: 1024×1024 や 768×1152。編集時は、写真と結果の合計が約 6800 パッチ以内である必要があります。
+MOSS-Image licenses	MOSS-Image のライセンス
+MOSS-Image (OpenMOSS), Qwen3.5-9B (Qwen team), the rapid-moss adapter (darask0, lodestones), the FLUX.2 small decoder (Black Forest Labs) and the Unsloth quantisations are all under the Apache License 2.0. The files are converted copies made for the NPU; the changes are listed in the notices below. License texts are at the bottom, under Component licenses.	MOSS-Image（OpenMOSS）、Qwen3.5-9B（Qwen チーム）、rapid-moss アダプター（darask0、lodestones）、FLUX.2 small デコーダー（Black Forest Labs）、Unsloth の量子化はすべて Apache License 2.0 です。ファイルは NPU 向けに変換されたコピーで、変更点は下の通知に記載されています。ライセンス本文は一番下の「コンポーネントのライセンス」にあります。
+Low-memory mode (slower)	省メモリモード（遅くなります）
+The model's weights are read from storage for every picture instead of staying in RAM. Needed on phones with 8 GB of RAM, not on 12 GB.	モデルの重みは RAM に常駐させず、1 枚ごとにストレージから読み込みます。RAM 8 GB の端末で必要で、12 GB では不要です。
+  ·  app %.1f GB	  ·  アプリ %.1f GB
+Too large: at most 6144 patches (1536×1024)	大きすぎます：パッチは最大6144個（1536×1024）
+The prompt is too long to enhance	プロンプトが長すぎて改善できません
+Compatible: rank %d, %d of %d blocks	互換性あり：ランク %d、%d / %d ブロック
+This LoRA is for another model (FLUX, SDXL or similar). It does not fit Anima.	このLoRAは別のモデル（FLUX、SDXLなど）用です。Animaには合いません。
+This file does not look like an Anima LoRA: the expected layers (blocks.N.*) are missing.	このファイルはAnimaのLoRAではないようです：必要なレイヤー（blocks.N.*）がありません。
+Layer sizes do not match Anima (%s). It is probably a LoRA for another version of the model.	レイヤーのサイズがAnimaと一致しません（%s）。モデルの別バージョン用のLoRAと思われます。
+The LoRA has blocks that Anima does not have (%s).	このLoRAにはAnimaにないブロックがあります（%s）。
+All models	すべてのモデル
+✨ Enhance	✨ 改善
+Temperature  battery %.1f °C	温度  バッテリー %.1f °C
+  ·  margin before throttling %d%%	  ·  サーマルスロットリングまで %d%%
+Picture %d  ·  %d×%d	画像 %d  ·  %d×%d
++ Another picture (%d of %d)	＋ 別の画像を追加（%d / %d）
+Pictures: %d. Refer to them in the prompt: "picture 1", "picture 2", e.g. "the character from picture 1 stands in the scene of picture 2".	画像：%d。プロンプトでは「画像1」「画像2」のように指定します。例：「画像1のキャラクターが画像2の場面に立っている」。
+A .safetensors file for Anima: it is checked as soon as you pick it	Anima用の .safetensors ファイル：選択するとすぐに確認されます
+Mage-Flow-Edit: text encoder, DiT and VAE run on the NPU; the weights are streamed from storage for every picture	Mage-Flow-Edit：テキストエンコーダー、DiT、VAEはNPUで動作し、重みは画像ごとにストレージから読み込まれます
+Out of memory	メモリ不足
+The phone ran out of memory, so the generation was stopped to keep the app from being closed. Close other apps, or pick a smaller size (and a smaller photo for editing), and try again.	スマートフォンのメモリが足りなくなったため、アプリが終了しないよう生成を停止しました。他のアプリを閉じるか、より小さいサイズ（編集では小さい写真）を選んで、もう一度お試しください。
+⏹ Stop	⏹ 停止
+↶ Undo	↶ 元に戻す
+Prompt enhancement	プロンプトの改善
+The Qwen3-4B model for enhancing prompts is not installed (folder files/llm: te/, tok_*.txt).	プロンプト改善用の Qwen3-4B モデルがインストールされていません（フォルダ files/llm：te/、tok_*.txt）。
+Enhancing the prompt…	プロンプトを改善しています…
+Enhancing the prompt… (up to a minute)	プロンプトを改善しています…（最長 1 分）
+Enhancing: %s	改善中：%s
+Could not enhance the prompt (log files/llm/llm.log)	プロンプトを改善できませんでした（ログ files/llm/llm.log）
+Prompt enhanced	プロンプトを改善しました
+Little free memory (%d MB): close other apps, or the generation may stop	空きメモリが少なくなっています（%d MB）：他のアプリを閉じてください。生成が止まる場合があります
+Stopped: out of memory	停止：メモリ不足
+Loading the LoRA…	LoRAを読み込み中…
+For editing the size is at most 1024×768	編集時のサイズは最大1024×768です
+The prompt is too long for this size: shorten it or pick a smaller size	このサイズにはプロンプトが長すぎます：短くするか、小さいサイズを選んでください
+Generation failed: %s (log files/mage/mage.log)	生成に失敗しました：%s（ログ files/mage/mage.log）
+Enhance prompts on the NPU (slower)	プロンプトを NPU で改善する（遅い）
+By default Qwen3-4B runs on the CPU: about 5 tokens per second. On the NPU it is about 1.3 tokens per second, but the CPU stays free.	既定では Qwen3-4B は CPU で動作し、毎秒約 5 トークンです。NPU では毎秒約 1.3 トークンですが、CPU は空いたままになります。
+Base model (no turbo)	ベースモデル（ターボなし）
+Two network passes per step (CFG): a picture takes 10-15 times longer than with the turbo models.	1ステップにつきネットワークを2回実行します（CFG）：1枚の生成にターボモデルの10〜15倍の時間がかかります。
+Steps	ステップ数
+Negative prompt	ネガティブプロンプト
+Mage-Flow notices (changes made)	Mage-Flowの表示事項（変更点）
+LoRA for Anima	Anima用LoRA
+Pick your own .safetensors file made for Anima (kohya, diffusers/PEFT, LoKr and LoHa formats; 28 or 40 blocks). It is checked as soon as you pick it. Strength 1.00 is the author's setting. The LoRA is folded into the model weights when the model loads, so the first picture with a new LoRA (or a new strength) takes 10-15 seconds longer; the folded weights are kept as 8-bit blocks (about 2 GB of storage for the last LoRA). The text-encoder part of a LoRA is not applied.	Anima 用に作られた自分の .safetensors ファイルを選びます（kohya、diffusers/PEFT、LoKr、LoHa 形式、28 または 40 ブロック）。選択するとすぐに確認されます。強度 1.00 は作者の設定です。LoRA はモデルの読み込み時にモデルの重みへ統合されるため、新しい LoRA（または新しい強度）での最初の 1 枚は 10〜15 秒長くかかります。統合した重みは 8 ビットのブロックとして保存されます（直近の LoRA で約 2 GB）。LoRA のテキストエンコーダー部分は適用されません。
+Mage-Flow-Edit	Mage-Flow-Edit
+Mage-Flow-Edit-Turbo (Microsoft, 4B, MIT license) draws pictures and edits photos by a prompt in 4 steps, about 12 seconds a picture. The text encoder, the ViT, the transformer and the VAE all run on the NPU; the download is about 8.7 GB. To edit a photo, pick it in the Edit a photo block and describe what to change.	Mage-Flow-Edit-Turbo（Microsoft、4B、MITライセンス）は、プロンプトで画像を描き、写真を編集します。4ステップで1枚あたり約12秒。テキストエンコーダー、ViT、トランスフォーマー、VAEはすべてNPUで動作し、ダウンロードは約8.7 GBです。写真を編集するには「写真を編集」ブロックで写真を選び、変更したい内容を書いてください。
+Mage-Flow sizes	Mage-Flowのサイズ
+Both sides are multiples of 16 and the patch count (width/16 × height/16) is divisible by 32. For a picture: at most 6144 patches, for example 1536×1024. For editing: at most 3200 patches, for example 1024×768, because the photo is part of the computation too.	両辺は16の倍数で、パッチ数（幅/16 × 高さ/16）は32で割り切れる必要があります。画像生成：最大6144パッチ、例：1536×1024。編集：最大3200パッチ、例：1024×768（写真も計算に含まれるため）。
+Today	今日
+Yesterday	昨日
+Menu	メニュー
+Prompt	プロンプト
+Pictures to edit	編集する画像
+Size	サイズ
+Swap	入れ替え
+Random	ランダム
+Seed  (−1 = random)	Seed  （−1 = ランダム）
+Pictures per run	1回あたりの枚数
+Turbo LoRA strength	ターボLoRAの強さ
+Picture 1  ·  %d×%d	画像1  ·  %d×%d
+Photo  ·  %d×%d	写真  ·  %d×%d
+Picture 1	画像1
+Photo	写真
+Replace	置き換え
+Picture %d	画像%d
+Refer to the pictures in the prompt: "picture 1", "picture 2", e.g. "the character from picture 1 stands in the scene of picture 2".	プロンプトでは画像を「画像1」「画像2」のように指定します。例：「画像1のキャラクターが画像2の場面に立っている」。
+The prompt says what to change, e.g. "make the sky a sunset".	プロンプトで変更内容を書きます。例：「空を夕焼けにして」。
+the file is larger than 2 GB	ファイルが2 GBを超えています
+Which sampler is this LoRA made for?	このLoRAはどのサンプラー用ですか？
+4 steps (like rapid-moss)	4ステップ（rapid-mossと同じ）
+8 steps (like DMD, needs 8 step)	8ステップ（DMDと同じ、8 stepが必要）
+8 steps need the MOSS 8 step add-on	8ステップにはMOSS 8 stepの追加パックが必要です
+4 steps (like Lightning)	4ステップ（Lightningと同じ）
+8 steps (like plain Turbo)	8ステップ（通常のTurboと同じ）
+Steps (%d–%d, default %d)	ステップ数（%d〜%d、既定 %d）
+Enter a number from %d to %d	%d〜%dの数値を入力してください
+Custom value…	任意の値…
+Enter a number from 1 to 20	1〜20の数値を入力してください
+Model catalog	モデルカタログ
+None	なし
+Pick a file…	ファイルを選択…
+Turbo LoRA	ターボLoRA
+~%d s	約%d秒
+4 steps · no CFG · a picture in seconds	4ステップ · CFGなし · 数秒で1枚
+20–30 steps · CFG and negative prompt	20〜30ステップ · CFGとネガティブプロンプト
+plain-sentence prompts, text in pictures	普通の文章での記述、画像内の文字
+photo editing, up to 3 pictures	写真編集、最大3枚
+4 steps · photo editing	4ステップ · 写真編集
+Too large: at most 65536 patches (e.g. 4096×4096)	大きすぎます：パッチは最大65536個（例：4096×4096）
+Tokens: %d / %d	トークン：%d / %d
+  ·  negative: %d	  ·  ネガティブ：%d
+  ·  too long	  ·  長すぎます
+Loaded on the NPU, generation starts at once	NPUに読み込み済み、生成はすぐに始まります
+Unloaded · loads itself when you generate (~5 s)	読み込み解除済み · 生成時に自動で読み込まれます（約5秒）
+Prompt too long: %d tokens, the limit is %d. Shorten it.	プロンプトが長すぎます：%dトークン、上限は%dです。短くしてください。
+Preparing the LoRA… (once for this set)	LoRAを準備中…（このセットでは1回のみ）
+Preparing the turbo LoRA…	ターボLoRAを準備中…
+Black (AMOLED)	ブラック（AMOLED）
+Accent colour from the system	システムのアクセントカラー
+Taken from the wallpaper (Android 12 and newer)	壁紙から取得（Android 12以降）
+Compatible: rank %d, %d of 32 blocks, %d host layers	互換性あり：ランク %d、%d / 32 ブロック、ホストレイヤー %d
+This LoRA is for another model. It does not fit Qwen-Image.	このLoRAは別のモデル用です。Qwen-Imageには合いません。
+This file does not look like a Qwen-Image LoRA: the expected layers (transformer_blocks) are missing.	このファイルはQwen-ImageのLoRAではないようです：必要なレイヤー（transformer_blocks）がありません。
+Layer sizes do not match Qwen-Image (%s).	レイヤーのサイズがQwen-Imageと一致しません（%s）。
+The rank is too large (%s). Up to 128 is supported.	ランクが大きすぎます（%s）。128まで対応しています。
+The gate/proj layers take rank up to 64 (%s).	gate/projレイヤーはランク64まで対応しています（%s）。
+The LoRA has blocks that Qwen-Image does not have (%s).	このLoRAにはQwen-Imageにないブロックがあります（%s）。
+Search by name or author…	名前または作者で検索…
+Installed	インストール済み
+Fits this phone	この端末で動作可
+Models on the phone: %s GB  ·  free %.1f GB	端末内のモデル：%s GB  ·  空き %.1f GB
+Old version	旧バージョン
+%d of %d installed	%d / %d インストール済み
+Nothing found	見つかりませんでした
+The first Anima model also fetches the shared files (%s GB): text encoder and VAE, once.	最初のAnimaモデルでは共通ファイル（%s GB）も取得します：テキストエンコーダーとVAE、1回のみ。
+partly	一部
+GB	GB
+Install MOSS-Image first	先にMOSS-Imageをインストールしてください
+Steps and the Turbo LoRA	ステップ数とターボLoRA
+Only base models are downloaded. Speed comes from a separate Turbo LoRA: pick its file (.safetensors) in the row under the model; any LoRA made for that model works, for example Lightning for Qwen, 8-step DMD for MOSS-Image, Turbo v1.1 for Anima. The number of steps is set by hand in the Steps block: use what the LoRA was made for (usually 4 or 8). Without a Turbo LoRA more steps are needed (Anima also uses CFG). Fewer steps than the LoRA expects look blurry, more only cost time. The Turbo LoRA strength has a slider.	ダウンロードするのはベースモデルのみです。高速化は別のターボLoRAで行います：モデルの下の行でそのファイル（.safetensors）を選んでください。そのモデル用のLoRAなら何でも使えます（例：Qwen用Lightning、MOSS-Image用8ステップDMD、Anima用Turbo v1.1）。ステップ数は「ステップ数」ブロックで手動設定します：LoRAが想定する数（通常4または8）にしてください。ターボLoRAなしではより多くのステップが必要です（AnimaではCFGも使います）。LoRAが想定するより少ないとぼやけた画像になり、多いと時間がかかるだけです。ターボLoRAの強さにはスライダーがあります。
+The negative prompt field is shown for base Anima models without a Turbo LoRA, where CFG is used. With a Turbo LoRA CFG is off (scale 1), a negative prompt would change nothing and the field is hidden. Simply leave unwanted things out of the prompt.	ネガティブプロンプト欄は、CFGを使うターボLoRAなしのAnimaベースモデルで表示されます。ターボLoRAではCFGがオフ（スケール1）で、ネガティブプロンプトは何も変えないため、欄は非表示です。不要なものはプロンプトに書かないでください。
+MOSS-Image 5B (Apache-2.0) is a second, larger model: describe pictures in plain sentences, not tags. The text encoder, the transformer and the decoder all run on the NPU. It needs about 14 GB of storage and was tested on a phone with 12 GB of RAM. Its weights are streamed from storage for every picture: about 30 s for 512×768, about 80 s for 1 Mpx. There is nothing to preload. For 4 or 8 steps pick a Turbo LoRA file (rapid-moss: 4 steps, the 8-step DMD by lodestones: 8 steps) and set the same number of steps.	MOSS-Image 5B（Apache-2.0）は、より大きな2つ目のモデルです：タグではなく普通の文章で画像を説明してください。テキストエンコーダー、トランスフォーマー、デコーダーはすべてNPUで動作します。約14 GBのストレージが必要で、RAM 12 GBのスマートフォンで動作確認済みです。重みは画像ごとにストレージから読み込まれます：512×768で約30秒、1 Mpxで約80秒。事前に読み込む必要はありません。4または8ステップにするには、ターボLoRAファイル（rapid-moss：4ステップ、lodestonesの8ステップDMD：8ステップ）を選び、同じステップ数を設定してください。
+Any size works: both sides are multiples of 16, at least 256, at most 6144 patches (width/16 × height/16), for example 1536×1024. The turbo adapters were trained at about 1 Mpx (1024×1024, 832×1216…), but smaller sizes also work. Sizes without a ready decoder are decoded in tiles, so the tone can shift slightly.	どのサイズでも使えます：両辺は16の倍数で、256以上、パッチは最大6144個（幅/16 × 高さ/16）、例：1536×1024。ターボアダプターは約1 Mpx（1024×1024、832×1216など）で学習されていますが、小さいサイズでも動作します。用意されたデコーダーがないサイズはタイル単位でデコードされるため、色味がわずかにずれることがあります。
+Pick your own .safetensors file made for Anima (kohya, diffusers/PEFT, LoKr and LoHa formats; 28 or 40 blocks). It is checked as soon as you pick it. Strength 1.00 is the author's setting. A Turbo LoRA and a regular LoRA can be used together: they are folded into the weights in one pass. Folding happens on load: the first picture with a new set (or a new strength) waits about 12-13 s, with the status "Preparing the LoRA…". The folded weights are kept as 8-bit blocks (about 2 GB of storage) for the last set only: going back to an earlier set takes those seconds again. The text-encoder part of a LoRA is not applied.	Anima用の自分の .safetensors ファイルを選んでください（kohya、diffusers/PEFT、LoKr、LoHa形式、28または40ブロック）。選択するとすぐに確認されます。強さ1.00は作者の設定です。ターボLoRAと通常のLoRAは併用でき、1回の処理で重みに組み込まれます。組み込みは読み込み時に行われ、新しいセット（または新しい強さ）での最初の画像は約12〜13秒待ち、状態は「LoRAを準備中…」と表示されます。組み込み済みの重みは8ビットブロック（約2 GBのストレージ）として最後のセット分だけ保持されます：前のセットに戻ると、この待ち時間がもう一度かかります。LoRAのテキストエンコーダー部分は適用されません。
+Pick your own .safetensors file made for MOSS-Image (LoRAs for FLUX, SDXL and other models do not fit). It is checked as soon as you pick it, and if it does not fit the app says why. Strength 1.00 is the author's setting: lower is weaker, higher is stronger. The first picture with a new LoRA or strength spends about 15 s preparing it (temporary files of about 300 MB). The slots take a LoRA of rank up to 128; one LoRA replaces the Turbo slot. Using a LoRA is subject to its author's license.	MOSS-Image用の自分の .safetensors ファイルを選んでください（FLUX、SDXLなど他のモデル用LoRAは使えません）。選択するとすぐに確認され、合わない場合はアプリが理由を表示します。強さ1.00は作者の設定です：低いと弱く、高いと強くなります。新しいLoRAまたは新しい強さでの最初の画像は、準備に約15秒かかります（一時ファイル約300 MB）。スロットはランク128までのLoRAを受け付け、LoRAを1つ使うとターボスロットが置き換わります。LoRAの利用は作者のライセンスに従います。
+Qwen-Image-2.1-Turbo	Qwen-Image-2.1-Turbo
+Qwen-Image 2.1 Turbo (Qwen team) draws legible text in pictures and follows long prompts written as plain sentences. For 4 steps pick a Turbo LoRA file (for example Lightning by LightX2V) in the row under the model; preparing it takes seconds and is kept in a small cache (about 16 MB). The text encoder, the ViT, the transformer and the VAE all run on the NPU; it needs about 14 GB of storage and a phone with 12 GB of RAM is recommended. Non-commercial use only (Qwen Research License).	Qwen-Image 2.1 Turbo（Qwenチーム）は、画像内の読みやすい文字を描き、普通の文章で書かれた長いプロンプトに従います。4ステップにするには、モデルの下の行でターボLoRAファイル（例：LightX2VのLightning）を選んでください。準備は数秒で、小さなキャッシュ（約16 MB）に保持されます。テキストエンコーダー、ViT、トランスフォーマー、VAEはすべてNPUで動作します。約14 GBのストレージが必要で、RAM 12 GBのスマートフォンを推奨します。非商用利用のみ（Qwen Research License）。
+Not enough space for a copy of the file	ファイルのコピーを置く空き容量が足りません
+Copying the file…	ファイルをコピーしています…
+The file does not fit: %s	このファイルは使えません：%s
+Regular (20 steps, CFG and negative prompt; a Turbo LoRA can be added as a file)	通常（20 ステップ、CFG とネガティブプロンプト。Turbo LoRA はファイルで追加できます）
+Already distilled Turbo (4 steps, no CFG)	蒸留済みの Turbo（4 ステップ、CFG なし）
+A BF16 / FP16 / FP32 file, blocks: %d (%s). Needs %.1f GB of free space, about a minute.	BF16 / FP16 / FP32 ファイル、ブロック数：%d（%s）。空き容量が %.1f GB 必要です。所要時間は約 1 分です。
+What to pick.\n• Regular (base): a checkpoint without acceleration, as the author published it (on Civitai: base, v1.x and so on). It runs at 20-30 steps with CFG 3-5 for the best quality; add a Turbo LoRA file in the picture settings to speed it up.\n• Turbo: the author's name or description says turbo, 4 step or distilled, so the acceleration is already merged into the weights. It runs at 4 steps without CFG and is the fastest.\nNot sure? Pick Regular: a Turbo checkpoint works there too, you will just see extra fields (CFG, negative prompt).	選び方。\n• 通常（base）：高速化されていないチェックポイントで、作者が公開したままのものです（Civitai では base、v1.x など）。20〜30 ステップ、CFG 3〜5 で最高の品質になります。高速化したいときは、画像設定で Turbo LoRA ファイルを追加してください。\n• Turbo：作者の名前や説明に turbo、4 step、distilled とあるもので、高速化がすでに重みに統合されています。CFG なしの 4 ステップで動作し、最速です。\n迷ったら「通常」を選んでください。Turbo のチェックポイントもそこで動作しますが、余分な項目（CFG、ネガティブプロンプト）が表示されます。
+Own Anima checkpoint	自分の Anima チェックポイント
+Convert	変換
+Base files are needed	基本ファイルが必要です
+Every Anima model needs the common files: the text encoder and the VAE (about %.1f GB). Download them now and go on?	Anima モデルにはすべて共通ファイル（テキストエンコーダーと VAE、約 %.1f GB）が必要です。今ダウンロードして続けますか？
+Anima base files	Anima の基本ファイル
+A model with this name exists: delete it or use another name	同じ名前のモデルがあります。削除するか、別の名前にしてください
+Not enough free space	空き容量が足りません
+Converting…	変換中…
+Block %s of %s	ブロック %s / %s
+Done: the model is added	完了：モデルを追加しました
+Failed: %s	失敗：%s
+Sampler	サンプラー
+default	デフォルト
+Scheduler	スケジューラー
+＋ Own Anima checkpoint (BF16/FP16)	＋ 自分の Anima チェックポイント（BF16/FP16）
+None · 6 steps	なし · 6 ステップ
+33B · 6 steps · pictures from 1 MP, minutes per picture	33B · 6 ステップ · 1 MP 以上の画像、1 枚あたり数分
+Generation failed: %s (log files/h3/h3.log)	生成に失敗しました：%s（ログ files/h3/h3.log）
+In the queue: %d	キュー内：%d
+Enter a number	数値を入力してください
+＋ Own Anima checkpoint (.safetensors, BF16/FP16)	＋ 自分の Anima チェックポイント（.safetensors、BF16/FP16）
+Own models: none yet. The “＋ Own Anima checkpoint” button above converts a .safetensors file on the phone.	自分のモデル：まだありません。上の「＋ 自分の Anima チェックポイント」ボタンで、.safetensors ファイルをスマホ上で直接変換できます。
+Own models (%d)  %s	自分のモデル（%d）  %s
+%s · %d blocks · %s GB on the phone\nid: %s	%s · %d ブロック · スマホ上で %s GB\nid：%s
+regular	通常
+Delete "%s"? The model files are removed from the phone (the original checkpoint is not touched).	「%s」を削除しますか？モデルのファイルはスマホから削除されます（元のチェックポイントには触れません）。
+Width and height must be multiples of 32	幅と高さは 32 の倍数にしてください
+Token count (%d) must be divisible by 32, e.g. 512×512, 768×1024, 1024×1024	トークン数（%d）は 32 で割り切れる必要があります（例：512×512、768×1024、1024×1024）
+Too large: at most 4096 tokens (2048×2048)	大きすぎます：最大 4096 トークン（2048×2048）
+＋ Add	＋ 追加
+Remove	外す
+Remove "%s" from the list?	「%s」をリストから外しますか？
+Own .safetensors files for Anima (kohya, diffusers/PEFT, LoKr, LoHa): add as many as you need, each with its own switch and strength. They are folded into the model when it loads, so the first picture with a new set takes 10-15 seconds longer.	Anima 用の自分の .safetensors ファイル（kohya、diffusers/PEFT、LoKr、LoHa）：必要なだけ追加でき、それぞれ専用のスイッチと強度があります。モデルの読み込み時に統合されるため、新しい組み合わせでの最初の 1 枚は 10〜15 秒長くかかります。
+Active: %d of %d. A new set or strength makes the first picture 10-15 seconds slower.	有効：%d / %d。新しい組み合わせや強度にすると、最初の 1 枚が 10〜15 秒遅くなります。
+Rename	名前を変更
+LoRA name	LoRA の名前
+Keep metadata in the picture	画像にメタデータを保存
+The prompt, seed and model are written into the PNG so the settings can be restored from it. Off: the file stays clean (handy before sharing); the details are still kept in the app's gallery.	プロンプト、シード、モデルが PNG に書き込まれ、そこから設定を復元できます。オフにするとファイルがきれいなままになります（共有前に便利）。詳細はアプリのギャラリーには残ります。
+  ·  negative: %d / %d	  ·  ネガティブ：%d / %d
+Presets ▾	プリセット ▾
+up to 0.5 MP	0.5 MP まで
+≈ 1 MP	≈ 1 MP
+≈ 2 MP	≈ 2 MP
+3+ MP	3+ MP
+Any size	すべてのサイズ
+No sizes match these filters	この条件に合うサイズがありません
+MP	MP
+＋ Own Anima checkpoint (BF16/FP16/FP32)	＋ 自分の Anima チェックポイント（BF16/FP16/FP32）
+＋ Own Anima checkpoint (.safetensors, BF16/FP16/FP32)	＋ 自分の Anima チェックポイント（.safetensors、BF16/FP16/FP32）
+Model name	モデル名
+Reset	リセット
+Update for the shared files	共有ファイルのアップデート
+The text encoder / VAE changed in the catalog (%s GB). The update fixes, for example, noise on the second picture with a long prompt. The models stay as they are.	カタログのテキストエンコーダーとVAEが変更されました(%s GB)。長いプロンプトで2枚目の画像にノイズが出る問題などが直ります。モデルはそのままです。
+Update  %s GB	更新  %s GB
+Cancelled: you can resume	キャンセルしました。再開できます
+Shared files updated	共有ファイルを更新しました
+How many denoising steps the model takes. More steps: finer detail but a slower picture, and only up to a point. Use the number recommended for the model: base Anima usually wants 20–30, Turbo and Lightning models 4–8. An orange number means you changed the recommended value.	モデルが行うノイズ除去のステップ数です。ステップが多いほど細部は細かくなりますが、画像は遅くなり、効果にも限界があります。モデルの推奨値を使ってください。Anima のベースモデルは通常 20〜30、Turbo と Lightning は 4〜8 です。オレンジ色の数字は推奨値から変更したことを示します。
+How strictly the picture follows the prompt. Higher: closer to the description but harsher contrast and more artifacts; lower: freer and softer. Base models work well at about 3–5, Turbo models use 1. A value above 1 slows every step because the model runs twice (with and without the prompt), and only then is the negative prompt used.	画像がプロンプトにどれだけ厳密に従うかです。高い:説明に近づきますが、コントラストが強くなりアーティファクトが増えます。低い:より自由で柔らかくなります。ベースモデルは 3〜5 前後が良好で、Turbo モデルは 1 を使います。1 を超えるとモデルが 2 回計算する(プロンプトあり・なし)ため各ステップが遅くなり、そのときだけネガティブプロンプトが使われます。
+The algorithm the model uses to walk from noise to the picture. Different samplers give a slightly different look and speed. euler is the safe default, euler_a and the dpm++ variants add more variation, lcm is for models made for very few steps.	モデルがノイズから画像へ進むためのアルゴリズムです。サンプラーによって見た目と速度が少し変わります。euler は安全な標準、euler_a と dpm++ 系はバリエーションが増え、lcm は非常に少ないステップ向けのモデル用です。
+How the steps are spread over the noise levels. “default” uses what the sampler normally takes. karras and exponential spend more steps on fine detail, simple and sgm_uniform spread them evenly. If unsure, leave it at default.	ステップをノイズレベルにどう配分するかです。「デフォルト」はサンプラーが通常使うものを選びます。karras と exponential は細部により多くのステップを使い、simple と sgm_uniform は均等に配分します。迷ったらデフォルトのままにしてください。
+The number that fixes the random noise the picture starts from. The same seed with the same prompt and settings gives the same picture. −1 picks a new random one every time; type a number to repeat or fine-tune a result.	画像の出発点となるランダムノイズを固定する数値です。同じシード・同じプロンプト・同じ設定なら同じ画像になります。−1 は毎回新しいランダム値を選びます。結果を再現したり微調整したりするには数値を入力してください。
+How many denoising steps the model takes. More steps: finer detail but a slower picture, and only up to a point. Use the number recommended for the model: fast models (Turbo, Lightning) need about 4–8 steps, regular ones 20–30. An orange number means you changed the recommended value.	モデルが行うノイズ除去のステップ数です。ステップが多いほど細部は細かくなりますが、画像は遅くなり、効果にも限界があります。モデルの推奨値を使ってください。高速モデル(Turbo、Lightning)は 4〜8 ステップ程度、通常のモデルは 20〜30 です。オレンジ色の数字は推奨値から変更したことを示します。
+How strictly the picture follows the prompt. Higher: closer to the description but harsher contrast and more artifacts; lower: freer and softer. Regular models work well at about 3–5, fast (Turbo) models use 1. A value above 1 slows every step because the model runs twice (with and without the prompt), and only then is the negative prompt used.	画像がプロンプトにどれだけ厳密に従うかです。高い:説明に近づきますが、コントラストが強くなりアーティファクトが増えます。低い:より自由で柔らかくなります。通常のモデルは 3〜5 前後が良好で、高速(Turbo)モデルは 1 を使います。1 を超えるとモデルが 2 回計算する(プロンプトあり・なし)ため各ステップが遅くなり、そのときだけネガティブプロンプトが使われます。
+A LoRA is a small .safetensors file that changes a model's style or teaches it a character, object or look. Only files trained for the same model fit (a LoRA made for another model will not work). Add as many as you need: each has its own switch and strength (1.00 is the author's setting, lower is weaker, higher is stronger). A LoRA is merged into the model while it loads, so the first picture with a new set or strength takes a little longer. Using a LoRA is subject to its author's license.	LoRA は、モデルのスタイルを変えたり、キャラクター・物・雰囲気を覚えさせたりする小さな .safetensors ファイルです。同じモデル用に学習されたファイルだけが使えます(別のモデル用の LoRA は動きません)。必要なだけ追加でき、それぞれ個別のスイッチと強さがあります(1.00 は作者の設定、低いと弱く、高いと強くなります)。LoRA はモデルの読み込み時に統合されるため、新しい組み合わせや強さでの最初の1枚は少し時間がかかります。LoRA の利用は作者のライセンスに従います。
+Prompt templates	プロンプトテンプレート
+Negative prompt templates	ネガティブプロンプトテンプレート
+Save the current negative prompt	現在のネガティブプロンプトを保存
+Clear all	すべて消去
+Clear the prompt history? Pictures in the gallery stay.	プロンプト履歴を消去しますか?ギャラリーの画像は残ります。
+Pack all	すべてまとめる
+Nothing to pack	まとめるものがありません
+Packing %d of %d…	%d / %d をまとめています…
+The archive is saved in Downloads: %d pictures, %.1f MB	アーカイブをダウンロードに保存しました:%d枚、%.1f MB
+Archive name	アーカイブ名
+Saved to: %s (.zip)	保存先:%s(.zip)
+Pack	まとめる
+The archive is saved: %d pictures, %.1f MB	アーカイブを保存しました:%d枚、%.1f MB
+Downloads	ダウンロード
+Internal storage	内部ストレージ
+Where to save archives	アーカイブの保存先
+Choose a folder…	フォルダを選択…
+Could not open the picture: %s	画像を開けませんでした:%s
+Wallpaper	壁紙
+Own	独自
+Choose a picture…	画像を選択…
+Remove the wallpaper	壁紙を削除
+Block transparency	ブロックの透明度
+Wallpaper dimming	壁紙の暗さ
+Pinch to zoom, drag to move	ピンチで拡大、ドラッグで移動
+Position and scale	位置と拡大率
+Loaded	読み込み済み
+Unloaded	未読み込み
+The model is distributed under the MiniMax-H3-Image Community License Agreement (the licence text downloads with the files). It must not be used in the United States, the European Union, the United Kingdom or South Korea, and its outputs must not be used to improve other AI models. Size: %s GB. Download?	このモデルは MiniMax-H3-Image Community License Agreement のもとで配布されています(ライセンス本文はファイルと一緒にダウンロードされます)。米国、EU、英国、韓国では使用できず、出力を他の AI モデルの改良に使うこともできません。サイズ:%s GB。ダウンロードしますか?
+Accept and download	同意してダウンロード
+Tokens per frame (%d) must be divisible by 32, e.g. 512×512, 1024×576, 768×768	1フレームあたりのトークン数（%d）は32で割り切れる必要があります（例：512×512、1024×576、768×768）
+Video too large: reduce the size or the frame count	動画が大きすぎます：サイズまたはフレーム数を減らしてください
+Patch count (%d) must be divisible by 32, e.g. 512×512, 768×1024, 1024×1024	パッチ数（%d）は32で割り切れる必要があります（例：512×512、768×1024、1024×1024）
+The picture is too large to upscale	画像が大きすぎて拡大できません
+Too large for x4: choose x2	×4には大きすぎます：×2を選んでください
+Token count (%d) must be divisible by 32, e.g. 512×384, 384×512, 512×512	トークン数（%d）は32で割り切れる必要があります（例：512×384、384×512、512×512）
+Cannot play the video	動画を再生できません
+An upscale is already running	拡大処理がすでに実行中です
+×4 · photo	×4 · 写真
+×4 · anime	×4 · アニメ
+×2 · photo	×2 · 写真
+×2 · anime	×2 · アニメ
+Upscale (Real-ESRGAN, NPU)	拡大（Real-ESRGAN、NPU）
+Download needed	ダウンロードが必要です
+The upscaling network (%s, %d MB) is downloaded once from Hugging Face. Real-ESRGAN licence: BSD-3.	拡大用ネットワーク（%s、%d MB）はHugging Faceから一度だけダウンロードされます。Real-ESRGANのライセンス：BSD-3。
+anime	アニメ
+photo	写真
+Downloading…	ダウンロード中…
+Download failed: %s	ダウンロードに失敗しました：%s
+Upscaling…	拡大中…
+Upscale failed: %s	拡大に失敗しました：%s
+Done: a new picture in the gallery	完了：ギャラリーに新しい画像があります
+%d fps	%d fps
+%d frames (%.1f s at %d fps)	%dフレーム（%d fpsで%.1f秒）
+Frame rate	フレームレート
+Frames	フレーム数
+How many denoising steps the model takes. More steps: finer detail but a slower picture, and only up to a point. Use the number recommended for the model: fast models (Turbo, Lightning) need about 4–8 steps, regular ones 20–30.	モデルが行うノイズ除去のステップ数です。ステップが多いほど細部は細かくなりますが、画像の生成は遅くなり、効果もある程度までです。モデルの推奨値を使ってください：高速モデル（Turbo、Lightning）は約4〜8ステップ、通常のモデルは20〜30ステップです。
+Clip length (the list depends on the model: LTX 17–97 frames, Ref2VA 22–90). Longer clips make every step slower (attention grows with the number of frames) and the decoding longer, and limit the picture size that fits in memory.	クリップの長さ（リストはモデルによって異なります：LTXは17〜97フレーム、Ref2VAは22〜90）。長いクリップほど各ステップが遅くなり（アテンションはフレーム数とともに増えます）、デコードにも時間がかかり、メモリに収まる画像サイズも小さくなります。
+Frames per second of the finished MP4. It only changes the playback speed: the model was trained at 24 fps, so 24–25 looks the most natural and lower values give slow motion.	完成したMP4の毎秒フレーム数です。変わるのは再生速度だけです：モデルは24 fpsで学習されているため、24〜25が最も自然に見え、それより低い値はスローモーションになります。
+The photo is a reference: the person, animal or object in it appears in the video; say in the prompt what happens and how the camera moves. Take the setting from the prompt.	写真は参照です：写真の中の人物、動物、物が動画に登場します。プロンプトで何が起こるか、カメラがどう動くかを書いてください。周囲の様子はプロンプトから取られます。
+Pick a reference photo (optional): the subject of the photo appears in the video. Without one the video is made from the prompt alone.	参照写真を選んでください（任意）：写真の被写体が動画に登場します。選ばない場合、動画はプロンプトだけから作られます。
+The photo becomes the first frame of the video; say in the prompt what happens and how the camera moves.	写真が動画の最初のフレームになります。プロンプトで何が起こるか、カメラがどう動くかを書いてください。
+Pick a photo to bring it to life (image to video). Without one the video is made from the prompt alone.	動かしたい写真を選んでください（画像から動画）。選ばない場合、動画はプロンプトだけから作られます。
+33B · 4 steps · video from a prompt and a reference photo, no sound	33B · 4ステップ · プロンプトと参照写真からの動画、音声なし
+22B · 8 steps · 17-frame video, no sound	22B · 8ステップ · 17フレームの動画、音声なし
+5.6B · 16 steps · photorealism, text in pictures	5.6B · 16ステップ · フォトリアリズム、画像内の文字
+Create video  ·  ~%d s	動画を作成  ·  約%d秒
+Generation failed: %s (log files/klein/klein.log)	生成に失敗しました：%s（ログ files/klein/klein.log）
+Decoding the video…	動画をデコード中…
+The image encoder file (files/ltx/vae/etile.bin) is missing: image to video is unavailable	画像エンコーダのファイル（files/ltx/vae/etile.bin）がありません：画像から動画は利用できません
+Saving the video…	動画を保存中…
+Generation failed: %s (log files/ltx/ltx.log)	生成に失敗しました：%s（ログ files/ltx/ltx.log）
+Decoding the video %d/%d…	動画をデコード中 %d/%d…
+The image encoder file (files/r2v/enc/henc.bin) is missing: the reference photo is unavailable	画像エンコーダのファイル（files/r2v/enc/henc.bin）がありません：参照写真は利用できません
+Generation failed: %s (log files/r2v/r2v.log)	生成に失敗しました：%s（ログ files/r2v/r2v.log）
+Upscaler	拡大ツール
+Enlarges a finished picture on the NPU. The button is in the picture viewer. BSD-3  ·  Xintao Wang et al.	完成した画像をNPUで拡大します。ボタンは画像ビューアにあります。BSD-3  ·  Xintao Wangほか
+Anime	アニメ
+%s / %s GB	%s / %s GB
+The model is distributed under the FLUX Kommunity License (Black Forest Labs; the licence text downloads with the files). Use is non-commercial (commercial use only on the licence's terms) and its outputs must not be used to train or improve other AI models. Size: %s GB. Download?	このモデルはFLUX Kommunity Licenseのもとで配布されています（Black Forest Labs。ライセンス本文はファイルと一緒にダウンロードされます）。利用は非商用に限られ（商用利用はライセンスの条件による場合のみ）、出力を他のAIモデルの学習や改良に使うことはできません。サイズ：%s GB。ダウンロードしますか？
+The model is distributed under the LTX-2 Community License Agreement (Lightricks; the licence text downloads with the files): free for organisations with annual revenue under 10 million USD, and the use restrictions of the licence apply. The Gemma text encoder (Google) is used under the Gemma terms. Size: %s GB. Download?	このモデルはLTX-2 Community License Agreementのもとで配布されています（Lightricks。ライセンス本文はファイルと一緒にダウンロードされます）。年間収益が1,000万米ドル未満の組織は無料で、ライセンスの利用制限が適用されます。Gemmaテキストエンコーダ（Google）はGemmaの条件のもとで使用されます。サイズ：%s GB。ダウンロードしますか？
+FLUX.3 Klein notices (changes made)	FLUX.3 Kleinの告知（加えた変更）
+LTX-2.5 notices (changes made)	LTX-2.5の告知（加えた変更）
+LTX-2.5 Video	LTX-2.5 Video
+LTX-2.5 (Lightricks, 22B, distilled) makes a short video from a prompt: 17–97 frames (17 by default), a frame rate of your choice for the MP4, no sound. The Gemma text encoder, the 48 DiT blocks (8 steps, no CFG) and the VAE run on the NPU; a whole clip takes about a minute and a half. The model files (about 27 GB) are put into files/ltx by hand; the model is not in the download catalog (LTX-2 Community License). The result is an MP4 next to a preview frame in the history (the ▶ button).	LTX-2.5（Lightricks、22B、蒸留版）はプロンプトから短い動画を作ります：17〜97フレーム（標準は17）、MP4のフレームレートは自由に指定でき、音声はありません。Gemmaテキストエンコーダー、48個のDiTブロック（8ステップ、CFGなし）、VAEはNPUで動作し、1クリップに約1分半かかります。モデルファイル（約27 GB）はfiles/ltxに手動で置きます。モデルはダウンロードカタログにありません（LTX-2 Community License）。結果は履歴のプレビューフレームの横にあるMP4です（▶ボタン）。
+MiniMax H3 Ref2VA Video	MiniMax H3 Ref2VA Video
+MiniMax-H3 Ref2VA (33B) makes a video from a prompt and, optionally, a reference photo: the person, animal or object in the photo appears in the video while the setting and the motion come from the prompt. 22–90 frames, 4 steps (distilled turbo LoRA, no CFG), no sound. The files (files/r2v) are put in by hand, the text encoder is shared with MiniMax-H3-Image (files/h3/te). MiniMax H3 Community licence: not for the US, EU, UK and Korea.	MiniMax-H3 Ref2VA（33B）は、プロンプトと、必要に応じて参照写真から動画を作ります。写真の中の人物、動物、物が動画に登場し、周囲の様子と動きはプロンプトから取られます。22〜90フレーム、4ステップ（蒸留したturbo LoRA、CFGなし）、音声なし。ファイル（files/r2v）は手動で配置し、テキストエンコーダはMiniMax-H3-Imageと共有します（files/h3/te）。MiniMax H3 Communityライセンス：米国、EU、英国、韓国では使用できません。
+Ref2VA sizes	Ref2VAのサイズ
+Both sides are multiples of 32, at least 256; the tokens per frame (width/32 × height/32) must be divisible by 32, e.g. 512×512, 768×512, 1024×576, 768×768, 1024×1024. At most 16000 tokens in total (latent frames × tokens per frame): 1024×576 gives 56 frames in ~20 minutes, 512×512 gives 22 frames in ~5 minutes. Clip length and size change the time almost quadratically.	両辺は32の倍数で、256以上です。1フレームあたりのトークン数（幅/32 × 高さ/32）は32で割り切れる必要があります（例：512×512、768×512、1024×576、768×768、1024×1024）。合計で最大16000トークン（潜在フレーム数 × 1フレームあたりのトークン数）：1024×576で56フレームは約20分、512×512で22フレームは約5分です。クリップの長さとサイズによって、時間はほぼ二乗で変わります。
+LTX sizes	LTXのサイズ
+Both sides are multiples of 32, at least 256; the token count 3 × (width/32) × (height/32) must be divisible by 32, for example 512×384, 384×512, 512×512, 768×512, 768×768. Write the prompt in detail, in English: who, what they do, the light, the camera.	両辺は32の倍数で、256以上です。トークン数 3 × （幅/32）× （高さ/32）は32で割り切れる必要があります（例：512×384、384×512、512×512、768×512、768×768）。プロンプトは英語で詳しく書いてください：誰が、何をしているか、光、カメラ。
+FLUX.3 Image Klein	FLUX.3 Image Klein
+FLUX.3 Image Klein (Black Forest Labs, 5.6B) is a photorealistic model that follows long prompts written as plain sentences and draws text. 16 steps, no CFG: about a minute for 512×512, 3–4 minutes for 1024×1024. The text encoder, the transformer and the decoder run on the NPU. FLUX Kommunity licence (non-commercial use only), so the model is installed by hand for now and is not in the catalog.	FLUX.3 Image Klein（Black Forest Labs、5.6B）は、普通の文章で書いた長いプロンプトに従い、文字も描けるフォトリアルなモデルです。16ステップ、CFGなし：512×512で約1分、1024×1024で3〜4分。テキストエンコーダー、トランスフォーマー、デコーダーはNPUで動作します。FLUX Kommunityライセンス（非商用のみ）のため、モデルは今のところ手動でインストールし、カタログにはありません。
+Klein sizes	Kleinのサイズ
+Both sides are multiples of 16, the patch count (width/16 × height/16) is divisible by 32 and at most 6144 (for example 1536×1024), at least 256 on each side. Write the prompt in detail, as one connected paragraph.	両辺は16の倍数で、パッチ数（幅/16 × 高さ/16）は32で割り切れ、最大6144（例：1536×1024）、各辺256以上です。プロンプトは詳しく、一続きの段落として書いてください。
+LTX-2.5 (Lightricks, 22B, distilled) makes a short video from a prompt: 17–97 frames (17 by default), a frame rate of your choice for the MP4, no sound. The Gemma text encoder, the 48 DiT blocks (8 steps, no CFG) and the VAE run on the NPU; a whole clip takes about a minute and a half. The model is in the download catalog (about 31 GB; LTX-2 Community License). The result is an MP4 next to a preview frame in the history (the ▶ button).	LTX-2.5（Lightricks、22B、蒸留版）は、プロンプトから短い動画を作ります：17〜97フレーム（既定は17）、MP4のフレームレートは自由に選べ、音声なし。Gemmaテキストエンコーダ、48個のDiTブロック（8ステップ、CFGなし）、VAEはNPUで動作し、1クリップ全体で約1分半かかります。このモデルはダウンロードカタログにあります（約31 GB、LTX-2 Community License）。結果は、履歴のプレビューフレームの隣にあるMP4です（▶ボタン）。
+FLUX.3 Image Klein (Black Forest Labs, 5.6B) is a photorealistic model that follows long prompts written as plain sentences and draws text. 16 steps, no CFG: about a minute for 512×512, 3–4 minutes for 1024×1024. The text encoder, the transformer and the decoder run on the NPU. The model is in the download catalog (about 9 GB). FLUX Kommunity licence: non-commercial use only.	FLUX.3 Image Klein（Black Forest Labs、5.6B）は、普通の文章で書かれた長いプロンプトに従い、文字も描けるフォトリアルなモデルです。16ステップ、CFGなし：512×512で約1分、1024×1024で3〜4分。テキストエンコーダ、トランスフォーマー、デコーダはNPUで動作します。このモデルはダウンロードカタログにあります（約9 GB）。FLUX Kommunityライセンス：非商用利用のみ。
+Too large: at most %d patches together with the pictures	大きすぎます：画像と合わせて最大%dパッチです
+Mage-Flow-Edit-Turbo (Microsoft, 4B, MIT license) draws pictures and edits photos by a prompt in 4 steps, about 12 seconds a picture. The text encoder, the ViT, the transformer and the VAE all run on the NPU; the download is about 8.7 GB. To edit a photo, pick it in the Edit a photo block and describe what to change; you can add up to two more reference pictures and refer to them in the prompt ("picture 1", "picture 2").	Mage-Flow-Edit-Turbo（Microsoft、4B、MITライセンス）は、プロンプトで画像を描き、写真を編集します。4ステップで1枚あたり約12秒。テキストエンコーダー、ViT、トランスフォーマー、VAEはすべてNPUで動作し、ダウンロードは約8.7 GBです。写真を編集するには「写真を編集」ブロックで写真を選び、変更したい内容を書いてください。また、参照画像をあと2枚まで追加し、プロンプトで「画像1」「画像2」のように指定できます。
+Both sides are multiples of 16 and the patch count (width/16 × height/16) is divisible by 32. The model works in windows, so there is no hard limit on the size: a picture, or an edit together with its pictures (each picture takes as many patches as the result), may have up to 24576 patches in all, for example 2048×2048 (about 3.5 minutes) or 1024×768 with three pictures. The bigger the size, the longer: the time grows about with the square of the patch count.	両辺は16の倍数で、パッチ数（幅/16 × 高さ/16）は32で割り切れる必要があります。モデルはウィンドウ単位で計算するため、サイズに厳密な上限はありません：画像1枚、または写真付きの編集（各写真は結果と同じ数のパッチを使います）は、合計で最大24576パッチまで可能です。たとえば2048×2048（約3.5分）や、写真3枚付きの1024×768です。サイズが大きいほど時間がかかり、時間はおおよそパッチ数の2乗に比例して増えます。
+The video is larger than 1920x1088: not supported	動画が1920x1088より大きいため、対応していません
+Save to gallery	ギャラリーに保存
+Remove from favourites	お気に入りから外す
+Add to favourites	お気に入りに追加
+Reuse (prompt and seed)	再利用（プロンプトとシード）
+Upscale…	拡大…
+×2 · SeedVR2 (diffusion, best quality)	×2 · SeedVR2（拡散、最高画質）
+Upscale (NPU)	拡大（NPU）
+The SeedVR2 model (about 3.6 GB) is not installed yet: the files must be in files/seedvr2 (pack/, vae/). Download from the catalog will come later.	SeedVR2モデル（約3.6 GB）はまだインストールされていません：ファイルはfiles/seedvr2（pack/、vae/）に置く必要があります。カタログからのダウンロードは後日対応します。
+Preparing…	準備中…
+Again (new seed)	もう一度（新しいシード）
+Tags from a picture	画像からタグ
+Upscale	拡大
+Format for this model	このモデルの書式
+Template	テンプレート
+Example 	例 
+The WD EVA02 Tagger v3 model (SmilingWolf, Apache-2.0, %d MB, converted for the NPU) is downloaded once. It finds the Danbooru tags of a picture: use them in the prompt for Anima. It takes about 3 seconds.	WD EVA02 Tagger v3モデル（SmilingWolf、Apache-2.0、%d MB、NPU用に変換）は一度だけダウンロードされます。画像のDanbooruタグを見つけます：Anima用のプロンプトに使えます。約3秒かかります。
+Finding the tags…	タグを検索中…
+About 5 seconds	約5秒
+no tags found	タグが見つかりません
+Tags of the picture	画像のタグ
+Use it	使う
+Add	追加
+Negative prompt for Turbo (NAG, experiment)	Turbo用ネガティブプロンプト（NAG、実験）
+Works on Turbo without CFG: the text attention is run once more for the negative prompt (its field appears under the prompt), with no second pass of the model. Strength: how hard to push away from the negative. Limit (tau): caps over-burning. Blend (alpha): share of the NAG result. For now about twice as slow as plain Turbo. For Anima 2B 3 / 1.75 / 0.2 works.	CFGなしのTurboで動作します：ネガティブプロンプトのためにテキストアテンションをもう一度実行します（入力欄はプロンプトの下に表示）。モデルの2回目のパスはありません。強さ：ネガティブからどれだけ離すか。上限（tau）：焼き付きを抑えます。ブレンド（alpha）：NAG結果の割合。現時点では通常のTurboの約2倍遅くなります。Anima 2Bでは 3 / 1.75 / 0.2 が有効です。
+Limit tau	上限 tau
+Blend alpha	ブレンド alpha
+Image	画像
+Video	動画
+Picture	画像
+Not chosen	未選択
+Choose from the phone…	スマートフォンから選択…
+Choose from the app gallery	アプリのギャラリーから選択
+Method	方式
+photo (fast)	写真（高速）
+anime (fast)	アニメ（高速）
+diffusion, best quality	拡散、最高画質
+Scale	倍率
+Result: %d×%d	結果：%d×%d
+Cannot open the picture	画像を開けません
+%d×%d	%d×%d
+own picture	自分の画像
+Cannot open: %s	開けません：%s
+Choose a picture first	先に画像を選んでください
+%d×%d → %d×%d	%d×%d → %d×%d
+The gallery is empty	ギャラリーは空です
+before	前
+after	後
+Video · more frames per second (RIFE)	動画 · 毎秒のフレーム数を増やす（RIFE）
+The NPU draws new frames between every pair: smoother motion. The sound is kept.	NPUが各フレームの間に新しいフレームを描きます：動きがなめらかになります。音声はそのまま残ります。
+No video chosen	動画が選択されていません
+Choose a video…	動画を選択…
+Choose a video from the app gallery	アプリのギャラリーから動画を選択
+Frame rate multiplier	フレームレート倍率
+Add frames	フレームを追加
+Cannot open the video: %s	動画を開けません：%s
+%d×%d: larger than 1920x1088, not supported	%d×%d: 1920x1088より大きいため非対応
+%d×%d, %d → %d fps, %d s of video · about %d min	%d×%d、%d → %d fps、動画%d秒 · 約%d分
+Choose a video first	先に動画を選んでください
+The video is too large	動画が大きすぎます
+Something is already running	すでに何かが実行中です
+Cannot reach the file list (no network?)	ファイル一覧に接続できません（ネットワークなし？）
+The RIFE v4.6 network for %d×%d (%d MB, MIT) is downloaded once from Hugging Face.	%d×%d用のRIFE v4.6ネットワーク（%d MB、MIT）はHugging Faceから一度だけダウンロードされます。
+Frame %d of ~%d · %d s	フレーム %d / ~%d · %d秒
+Frame %d · %d s	フレーム %d · %d秒
+Done: a new video in the gallery	完了：ギャラリーに新しい動画
+Danbooru tags separated by commas, English, lowercase, with spaces (long hair). Order: subject count, hair, eyes, clothing, pose, setting, lighting. The app adds the quality tags itself.	カンマ区切りのDanbooruタグ、英語、小文字、スペースあり（long hair）。順序：人数、髪、目、服装、ポーズ、背景、照明。品質タグはアプリが自動で追加します。
+One detailed paragraph of plain English sentences (60-90 words): who and how they look, clothing, pose and action, setting, light and colour, mood, style. Put text to render in quotes.	普通の英語の文で書いた詳しい1段落（60〜90語）：誰がどんな外見か、服装、ポーズと動作、背景、光と色、雰囲気、スタイル。描画したい文字は引用符で囲みます。
+Editing: a short English instruction saying what to change and what to keep. Refer to extra pictures as "picture 1", "picture 2".	編集：何を変え、何を残すかを伝える短い英語の指示。追加の画像は「picture 1」「picture 2」と呼びます。
+One paragraph in present tense, 4-8 English sentences: the shot, scene and light, the action (a verb in every sentence), the character, camera movement, audio. Put speech in quotes.	現在形の1段落、英語4〜8文：ショット、シーンと光、動作（各文に動詞）、キャラクター、カメラの動き、音声。セリフは引用符で囲みます。
+Three fields in order, in English: integrated_multimodal_description (shots [Shot 1], [Shot 2] At 00:03.500…, camera, speech as <d>[English] …</d> with a speaker (S1)), overall_soundscape (ambient sounds only), non_diegetic_music.	英語で3つのフィールドを順に：integrated_multimodal_description（ショット [Shot 1]、[Shot 2] At 00:03.500…、カメラ、セリフは話者 (S1) 付きの <d>[English] …</d>）、overall_soundscape（環境音のみ）、non_diegetic_music。
+With a reference photo: six sections in order (subject_definitions, summary, retention_analysis, detailed_description, overall_soundscape, non_diegetic_music); the photo is <Picture 1>. Without a photo: the three fields of H3 (see example 1).	参照写真あり：6つのセクションを順に（subject_definitions、summary、retention_analysis、detailed_description、overall_soundscape、non_diegetic_music）。写真は <Picture 1> です。写真なし：H3の3つのフィールド（例1を参照）。
+The picture is too large for SeedVR2: the result is limited to about 4 megapixels (2048×2048)	画像がSeedVR2には大きすぎます：結果は約400万画素（2048×2048）に制限されます
+Encoding %s/%s	エンコード中 %s/%s
+Restoring (DiT)…	復元中（DiT）…
+Decoding %s/%s	デコード中 %s/%s
+More frames in a video (Upscale → Video)	動画のフレームを増やす（拡大 → 動画）
+In the menu → Upscale → Video the RIFE v4.6 network (hzwer, MIT) draws new frames between every pair of frames of your clip: x2 or x4, so motion gets smoother (12 → 24 or 48 frames per second). It runs on the NPU, the sound is kept and the result goes to the gallery. Videos up to 1920x1088 work; a small network (12-40 MB) is downloaded for each size. About a minute and a half for 3 seconds of HD video at x4, several times faster for small sizes. Hard cuts are not interpolated. The picture size does not change: only the smoothness improves.	メニュー → 拡大 → 動画で、RIFE v4.6ネットワーク（hzwer、MIT）がクリップの各フレームの間に新しいフレームを描き、x2またはx4で動きが滑らかになります（毎秒12 → 24または48フレーム）。NPUで動作し、音声は保持され、結果はギャラリーに入ります。1920x1088までの動画に対応し、サイズごとに小さなネットワーク（12〜40 MB）をダウンロードします。x4でHD動画3秒におよそ1分半、小さいサイズならずっと速くなります。急なカットは補間されません。画像サイズは変わらず、滑らかさだけが向上します。
+Tags from a picture (photo button)	画像からタグ（写真ボタン）
+The picture button above the prompt field picks a photo and finds its Danbooru tags with the WD EVA02 Tagger v3 model (SmilingWolf, Apache-2.0): they replace the prompt or are added to it (for Anima). The model runs on the NPU, about 3 seconds, and is downloaded once (674 MB). Thresholds: normal tags from 0.35, characters from 0.85. Ratings are not included.	プロンプト欄の上の画像ボタンで写真を選び、WD EVA02 Tagger v3モデル（SmilingWolf、Apache-2.0）でDanbooruタグを見つけます：プロンプトを置き換えるか、追加されます（Anima用）。モデルはNPUで動作し、約3秒で、ダウンロードは一度だけです（674 MB）。しきい値：通常タグは0.35以上、キャラクターは0.85以上。年齢レーティングは含まれません。
+The video is larger than 1280x768 (720p): not supported	動画が1280x768（720p）を超えています：非対応
+%d×%d: larger than 1280x768 (720p), not supported	%d×%d：1280x768（720p）を超えています、非対応
+In the menu → Upscale → Video the RIFE v4.6 network (hzwer, MIT) draws new frames between every pair of frames of your clip: x2 or x4, so motion gets smoother (12 → 24 or 48 frames per second). It runs on the NPU, the sound is kept and the result goes to the gallery. Videos up to 1280x768 (720p) work; a small network (12-40 MB) is downloaded for each size. About a minute and a half for 3 seconds of HD video at x4, several times faster for small sizes. Hard cuts are not interpolated. The picture size does not change: only the smoothness improves.	メニュー → 拡大 → 動画で、RIFE v4.6ネットワーク（hzwer、MIT）がクリップの各フレームの間に新しいフレームを描きます：×2または×4で動きがなめらかになります（毎秒12 → 24または48フレーム）。NPUで動作し、音声は保持され、結果はギャラリーに入ります。1280x768（720p）までの動画に対応します。サイズごとに小さなネットワーク（12〜40 MB）がダウンロードされます。×4でHD動画3秒に約1分半、小さいサイズでは数倍速くなります。カットの切り替わりは補間されません。画像サイズは変わりません：なめらかさだけが向上します。
+SeedVR2 needs a download: the model (about 3.6 GB, Apache 2.0, converted for the NPU) is downloaded once from Hugging Face. Better on Wi-Fi.	SeedVR2にはダウンロードが必要です：モデル（約3.6 GB、Apache 2.0、NPU用に変換）はHugging Faceから一度だけダウンロードされます。Wi-Fi推奨。
+Not enough free space: about %.1f GB are needed	空き容量が足りません：約%.1f GB必要です
+SeedVR2: %.1f of %.1f GB	SeedVR2：%.1f / %.1f GB
+Install MiniMax-H3-Image first: the video model uses its text encoder.	先にMiniMax-H3-Imageをインストールしてください：動画モデルはそのテキストエンコーダーを使います。
+The model is distributed under the MiniMax-H3 Community License Agreement (the licence text downloads with the files). It must not be used in the United States, the European Union, the United Kingdom or South Korea, and its outputs must not be used to improve other AI models. Size: %s GB. Download?	このモデルはMiniMax-H3 Community License Agreementの下で配布されています（ライセンス本文はファイルと一緒にダウンロードされます）。米国、欧州連合、英国、韓国では使用できず、出力を他のAIモデルの改良に使うことはできません。サイズ：%s GB。ダウンロードしますか？
+MiniMax-H3 Ref2VA (33B) makes a video from a prompt and, optionally, a reference photo: the person, animal or object in the photo appears in the video while the setting and the motion come from the prompt. 22–90 frames, 4 steps (distilled turbo LoRA, no CFG), no sound. It is downloaded from the Models screen after MiniMax-H3-Image: they share the text encoder. MiniMax H3 Community licence: not for the US, EU, UK and Korea.	MiniMax-H3 Ref2VA（33B）は、プロンプトと、任意で参照写真から動画を作ります：写真の人物・動物・物体が動画に登場し、背景や動きはプロンプトから決まります。22〜90フレーム、4ステップ（蒸留したturbo LoRA、CFGなし）、音声なし。「モデル」画面でMiniMax-H3-Imageの後にダウンロードされます：テキストエンコーダーを共有します。MiniMax H3 Communityライセンス：米国、EU、英国、韓国では使用不可。
+A diffusion upscaler: the best quality, slower. Pick it on the Upscale screen. Apache 2.0  ·  ByteDance Seed	拡散モデルによる拡大：最高画質、やや低速。「拡大」画面で選びます。Apache 2.0  ·  ByteDance Seed
+The model did not load	モデルを読み込めませんでした
+Chip %s. It may not be supported.\n\n%s	チップ %s。対応していない可能性があります。\n\n%s
+No internet: the saved catalog is shown. Downloads are unavailable, models can be deleted.	インターネットに接続されていません。保存済みのカタログを表示しています。ダウンロードはできませんが、モデルは削除できます。
+The size includes the MiniMax-H3 text encoder (%s GB), which is downloaded with the video model: the whole MiniMax-H3-Image is not needed.	サイズにはMiniMax-H3のテキストエンコーダー（%s GB）が含まれ、動画モデルと一緒にダウンロードされます。MiniMax-H3-Image全体は不要です。
+The MiniMax-H3-Image catalog entry is not available	MiniMax-H3-Imageのカタログ項目を利用できません
+Stop the generation? The progress is lost and the model unloads.	生成を停止しますか？進行状況は失われ、モデルはアンロードされます。
+Keep going	続ける
+Tags from a picture (WD Tagger)	画像からタグ（WD Tagger）
+Finds Danbooru tags for a prompt from a picture on the NPU, about 3 seconds. The button is next to the prompt field. Apache 2.0  ·  SmilingWolf, WD EVA02-Large Tagger v3	NPUで画像からプロンプト用のDanbooruタグを見つけます。約3秒。ボタンはプロンプト欄の隣にあります。Apache 2.0  ·  SmilingWolf、WD EVA02-Large Tagger v3
+Delete “%s”? The files have to be downloaded again.	「%s」を削除しますか？ファイルは再ダウンロードが必要です。
+Import a model from a folder (made by Export)	フォルダーからモデルをインポート（エクスポートで作成）
+Cancelled	キャンセルしました
+Export: %s	エクスポート: %s
+The model was saved to the chosen folder	モデルを選択したフォルダーに保存しました
+Importing a model	モデルをインポート中
+Imported: %s	インポート完了: %s
+Export	エクスポート
+The model has no files	モデルにファイルがありません
+Could not create the folder	フォルダーを作成できませんでした
+Could not create the file 	ファイルを作成できませんでした: 
+Could not write the model description	モデルの説明を書き込めませんでした
+Could not create the folder 	フォルダーを作成できませんでした: 
+This folder has no hexanima-model.json: pick the folder an export made	このフォルダーにhexanima-model.jsonがありません。エクスポートで作成されたフォルダーを選んでください
+Unknown export format	不明なエクスポート形式
+The folder has no file 	フォルダーにファイルがありません: 
+The file is damaged: 	ファイルが破損しています: 
+Smoother video (RIFE ×2 / ×4)	なめらかな動画 (RIFE ×2 / ×4)
+Draws new frames between the frames of your clip on the NPU: motion gets smoother. Menu → Upscale → Video. Every video size has its own small network (12–40 MB); here all of them can be downloaded at once. MIT  ·  hzwer, Practical-RIFE v4.6	NPUでクリップのフレームの間に新しいフレームを描き、動きをなめらかにします。メニュー → 拡大 → 動画。動画のサイズごとに小さなネットワーク（12〜40 MB）があり、ここでまとめてダウンロードできます。MIT  ·  hzwer、Practical-RIFE v4.6
+Networks: %d of %d	ネットワーク: %d / %d
+Download all	すべてダウンロード
+Phone gallery (Pictures/Anima)	スマートフォンのギャラリー（Pictures/Anima）
+Where to save pictures	画像の保存先
+Saved: %s	保存しました: %s
+Save right after generating	生成後すぐに保存
+Every finished picture and video is copied to the place chosen above by itself, without tapping Download. They stay in the app gallery either way.	完成した画像と動画は、「ダウンロード」を押さなくても上で選んだ保存先に自動でコピーされます。アプリのギャラリーにはどちらの場合も残ります。
+Applies to the next run: %d	次の生成から反映されます: %d
+Time calibration	時間のキャリブレーション
+No suitable sizes for this model	このモデルに適したサイズがありません
+Model “%s”: %d short runs (%s), about %d s. The pictures appear in the history. Afterwards the time on the Generate button is more exact for this phone.	モデル「%s」: 短い生成を%d回（%s）、約%d秒。画像は履歴に残ります。その後、「生成」ボタンの時間がこのスマートフォンに合わせてより正確になります。
+Start	開始
+Calibration done: the time on the button is more exact now	キャリブレーション完了: ボタンの時間がより正確になりました
+Calibration stopped	キャリブレーションを中止しました
+  (text %.1f · DiT %.1f · decode %.1f s)	  (テキスト %.1f · DiT %.1f · デコード %.1f 秒)

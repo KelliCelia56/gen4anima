@@ -1,0 +1,673 @@
+0	Pilih
+1	Riwayat
+2	Pilih semua
+3	Selesai
+4	Dipilih: %d
+5	Pulihkan
+6	Hapus permanen
+7	Hapus %d secara permanen?
+8	Disimpan ke galeri: %d
+9	Pindahkan %d ke sampah?
+10	Ya
+11	Batal
+12	Semua
+13	★ Favorit
+14	Sampah
+15	Disimpan selama 30 hari
+16	Kosongkan
+17	Kosongkan sampah secara permanen?
+18	Belum ada apa-apa.\nGambar muncul di sini dan baru masuk ke galeri ponsel setelah menekan «Unduh».
+19	Belum ada favorit.\nBeri bintang pada gambar agar tersimpan di sini.
+20	Sampah kosong.
+21	  ·  %.1f dtk
+22	Hapus permanen?
+23	Unduh
+24	Disimpan ke galeri: Pictures/Anima
+25	Bagikan
+26	Favorit
+27	Pakai pengaturan ini
+28	Pindahkan ke sampah
+29	Muat
+30	Memeriksa…
+31	Gambar Anda akan muncul di sini
+32	DESKRIPSI
+33	Hapus
+34	UKURAN
+35	Kustom
+36	lebar
+37	tinggi
+38	SEED  ·  -1 = acak
+39	RAM  total %.1f  ·  terpakai %.1f  ·  tersedia %.1f GB
+40	Model
+41	Info
+42	Bahasa: %s
+43	Tunggu sampai pembuatan selesai
+44	Bahasa
+45	tanpa model
+46	Katalog model…
+47	Model
+48	Ukuran: minimal 256 di setiap sisi
+49	Lebar dan tinggi harus kelipatan 16
+50	Jumlah patch (%d) harus habis dibagi 32, mis. 640×640, 1024×1024, 704×832
+51	Terlalu besar: maksimal 6144 patch (mis. 1536×960)
+52	Dapatkan model
+53	Buat  ·  ~%d dtk
+54	Model sudah dimuat di NPU, pembuatan langsung dimulai
+55	Model belum dimuat: akan dimuat otomatis saat membuat gambar (~5 dtk)
+56	Bongkar
+57	Membuat…
+58	Shell tidak dapat dimulai: %s
+59	Mengganti model…
+60	Memuat model…
+61	Membongkar model…
+62	Masukkan deskripsi
+63	Memulai…
+64	Menyimpan…
+65	Mendekode…
+66	Langkah %d/%d
+67	Mengodekan teks…
+68	Pembuatan gagal (log: files/anima/animad.log)
+69	Selesai dalam %.1f dtk
+70	%s  ·  %.0f dtk
+71	Sumber
+72	URL katalog (…/resolve/main/)
+73	Chip %s · didukung (Hexagon V69)
+74	Chip %s · hanya diuji di Snapdragon 8 Gen 1 / 8+ Gen 1
+75	Tersedia %.1f GB
+76	Memuat katalog…
+77	Katalog tidak tersedia: %s
+78	~%d dtk pada 512×768
+79	%s GB
+80	Oleh %s
+81	Hapus
+82	Unduh  %s GB
+83	Katalog kosong
+84	Model pertama juga mengunduh berkas bersama (%s GB): pengode teks dan VAE, hanya sekali.
+85	Ruang tidak cukup: butuh %s GB
+86	Menghubungkan…
+87	%s / %s GB  ·  %s
+88	Dibatalkan: berkas tetap tersimpan, Anda bisa melanjutkan
+89	Kesalahan: %s
+90	Unduhan model
+91	Mengunduh berkas model…
+92	Mengapa selalu 4 langkah
+93	Model didistilasi (turbo) tepat untuk 4 langkah dan jadwal noise sudah tertanam di mesin. Langkah lebih sedikit membuat gambar buram, langkah lebih banyak tidak membantu dan hanya memperlambat, jadi tidak ada pengaturan langkah.
+94	Ukuran yang bisa dipakai
+95	Lebar dan tinggi kelipatan 16, jumlah patch (lebar/16 × tinggi/16) habis dibagi 32 dan paling banyak 6144. Contoh: 512×768, 640×640, 1024×1024, 960×1536. Tombol ⇄ menukar potret dan lanskap. Ukuran besar butuh waktu lebih lama dan didekode per petak.
+96	Seed
+97	-1 berarti acak setiap kali. Angka tertentu mengulang gambar yang sama dengan deskripsi, ukuran, dan model yang sama. Seed yang dipakai tampil di bawah gambar dan di riwayat.
+98	Mengapa langkah awal lebih cepat
+99	Dua langkah pertama berjalan dengan resolusi lebih rendah (komposisi keseluruhan), dua langkah terakhir dengan resolusi penuh, sehingga detail tetap terjaga. Pada ukuran tidak lazim hal ini mati otomatis.
+100	Memuat dan membongkar
+101	Model yang dimuat memakai beberapa gigabyte RAM. Jika ponsel melambat atau Anda sudah selesai, ketuk «Bongkar». Model dimuat otomatis saat membuat gambar (~5 dtk).
+102	Tempat gambar disimpan
+103	Hanya di dalam aplikasi. Gambar masuk ke galeri ponsel (Pictures/Anima) setelah «Unduh». Gambar yang dihapus masuk ke sampah dan disimpan 30 hari.
+104	Ponsel yang didukung
+105	Diuji di Snapdragon 8 Gen 1 / 8+ Gen 1 (Hexagon V69). Tidak perlu root. Chip lain tidak didukung.
+106	Lisensi
+107	Model MiaoMiao (oleh MIAOKA, Civitai) dibangun di atas Anima dari CircleStone Labs dan NVIDIA Cosmos. Hanya untuk penggunaan non-komersial. Pembuat model dapat meminta penghapusan dari katalog.
+108	Cepat, gaya render 3D
+109	Cepat, kulit realistis
+110	Kualitas dan detail lebih tinggi
+111	Kualitas lebih tinggi, kulit realistis
+112	Potret
+113	Lanskap
+114	Persegi
+115	Chip %s: didukung (Hexagon V69)
+116	Chip %s: tidak didukung, diperlukan Snapdragon 8 Gen 1 / 8+ Gen 1
+117	RAM %.1f GB: cukup
+118	RAM %.1f GB: kurang, perlu 8 GB atau lebih
+119	Ruang kosong %.1f GB: cukup
+120	Ruang kosong %.1f GB: kurang, satu model butuh hingga 5,4 GB
+121	Templat
+122	Chip %s tidak didukung
+123	Ponsel panas: kecepatan dikurangi
+124	Penghemat baterai memperlambat NPU
+125	Baterai lemah (%d%%)
+126	Berkas ini tidak memiliki pengaturan pembuatan
+127	Pengaturan dimuat dari berkas
+128	Muat pengaturan dari PNG
+129	Pengaturan
+130	Simpan deskripsi saat ini
+131	Tersimpan
+132	Terbaru
+133	Buat ×%d  ·  ~%d dtk
+134	Menghentikan…
+135	Berhenti
+136	Ponsel sangat panas: pembuatan akan lambat
+137	Dihentikan
+138	Gambar selesai
+139	Selesai: %d gambar
+140	Gambar sudah siap
+141	Ikuti sistem
+142	Terang
+143	Gelap
+144	Tema
+145	Muat model saat dibuka
+146	Gambar pertama lebih cepat, tetapi model memakai RAM
+147	Tidak pernah
+148	%d mnt
+149	Bongkar saat menganggur
+150	Membebaskan RAM jika Anda lama tidak membuat gambar
+151	Biarkan layar menyala saat membuat gambar
+152	Tag kualitas sebelum deskripsi
+153	Kembalikan ke bawaan
+154	Selamat datang
+155	Buat gambar langsung di ponsel, tanpa internet dan tanpa root: jaringan berjalan di NPU Snapdragon.
+156	Ponsel Anda
+157	Perlu diketahui
+158	Nanti
+159	Mengunduh di chip yang tidak didukung adalah risiko Anda sendiri: aplikasi kemungkinan besar tidak akan berjalan.
+160	Chip %s tidak didukung: model dibuat untuk Snapdragon 8 Gen 1 / 8+ Gen 1. Tetap unduh?
+161	Pembuatan
+162	Membuat gambar…
+163	Mengapa tidak ada prompt negatif
+164	Model turbo berjalan tanpa CFG (scale 1), jadi prompt negatif tidak mengubah apa pun dan karena itu tidak ada kolomnya. Cukup jangan tulis hal yang tidak diinginkan di deskripsi.
+165	Tag kualitas dan saran
+166	Tag kualitas ditambahkan otomatis sebelum deskripsi Anda (ubah di Pengaturan). Saat mengetik muncul saran tag Danbooru, dan tombol Templat menyimpan deskripsi tersimpan dan terbaru.
+167	Kecepatan: sekitar 7 detik per gambar 512×768 (model 2B) dan 12 detik (2.9B).
+168	Selalu 4 langkah dan tanpa prompt negatif: begitulah cara kerja model turbo.
+169	Gambar hanya tersimpan di dalam aplikasi dan masuk ke galeri setelah «Unduh».
+170	Tentang
+171	Chip %s · Android %s
+172	Kirim log
+173	Pembuat dan tautan
+174	Lisensi komponen
+175	, eksperimental
+176	Chip %s: didukung (%s)
+177	Terlalu besar: maksimal 6144 patch (mis. 1536×1024)
+178	Kompatibel: rank %d, %d dari 42 blok
+179	Rank tinggi: sebagian detail halus bisa hilang saat digabung dengan adaptor turbo
+180	Bagian text encoder tidak diterapkan
+181	Beberapa tensor tambahan dilewati
+182	LoRA ini untuk model lain (FLUX, SDXL, atau sejenisnya). Tidak cocok untuk MOSS-Image.
+183	File ini tidak tampak seperti LoRA MOSS-Image: layer yang diharapkan (layers.N.proj.*) tidak ada.
+184	File ini hanya berisi bobot LoRA text encoder. Itu belum didukung.
+185	Ukuran layer tidak cocok dengan MOSS-Image (%s). Kemungkinan LoRA untuk versi model lain.
+186	Rank terlalu besar (%s). Yang didukung: 1 sampai 128.
+187	LoRA memiliki blok yang tidak ada di MOSS-Image (%s).
+188	Format bobot tidak didukung: perlu F32, F16, atau BF16.
+189	File tidak bisa dibaca (%s). Diperlukan file .safetensors.
+190	Pemeriksaan gagal: %s %s
+191	Terlalu besar: maksimal 4608 patch (mis. 1152×1024)
+192	LORA  ·  opsional
+193	tidak ada
+194	Pilih
+195	Kekuatan
+196	EDIT FOTO  ·  opsional
+197	Foto %d×%d. Prompt menyebutkan apa yang diubah, mis. "ubah langit jadi matahari terbenam".
+198	Pilih foto untuk diubah dengan prompt. Tanpa foto, model hanya menggambar sebuah gambar.
+199	Foto tidak bisa dibuka: %s
+200	File .safetensors untuk MOSS-Image: langsung diperiksa begitu dipilih
+201	Memeriksa file…
+202	file lebih besar dari 1 GB
+203	File tidak bisa dibaca: %s
+204	LoRA "%s" tidak cocok
+205	Qwen-Image: text encoder, DiT, dan VAE berjalan di NPU; bobot dialirkan dari penyimpanan untuk setiap gambar
+206	MOSS-Image: text encoder, DiT, dan VAE berjalan di NPU; bobot dialirkan dari penyimpanan untuk setiap gambar
+207	Tokenisasi…
+208	Menyiapkan LoRA… %d/%d
+209	LoRA tidak bisa disiapkan: %s
+210	Menyiapkan teks…
+211	Meng-encode teks di NPU…
+212	Pembuatan gagal: %s (log files/moss/moss.log)
+213	Menyiapkan foto…
+214	Foto dan hasilnya bersama-sama terlalu besar: pilih ukuran lebih kecil
+215	Langkah 1/4 (membaca foto)
+216	Menganalisis foto di NPU…
+217	Pembuatan gagal: %s (log files/qwen/qwen.log)
+218	Tag kualitas sebelum prompt (model Anima)
+219	Chip %s · didukung (%s)
+220	Ponsel ini punya RAM %.1f GB: 12 GB disarankan untuk model ini. Tetap unduh?
+221	Pemberitahuan QNN (komponen pihak ketiga)
+222	Pemberitahuan Qwen-Image (perubahan yang dibuat)
+223	Pemberitahuan MOSS-Image (perubahan yang dibuat)
+224	Tutup
+225	Tag kualitas: hanya Anima
+226	Tag kualitas dari Pengaturan hanya ditambahkan ke prompt untuk model Anima. MOSS-Image tidak mendapatkannya, dan pengaturan itu disembunyikan selama MOSS-Image dipilih.
+227	MOSS-Image
+228	MOSS-Image 5B (Apache-2.0) adalah model kedua yang lebih besar: deskripsikan gambar dengan kalimat biasa, bukan tag. Text encoder, transformer, dan decoder semuanya berjalan di NPU. Butuh sekitar 14 GB penyimpanan dan diuji di ponsel dengan RAM 12 GB. Bobotnya dialirkan dari penyimpanan untuk setiap gambar: sekitar 30 dtk untuk 512×768, sekitar 80 dtk untuk 1 Mpx. Tidak ada yang perlu dimuat sebelumnya.
+229	Ukuran MOSS-Image
+230	Ukuran apa pun bisa: kedua sisi kelipatan 16, minimal 256, maksimal 6144 patch (lebar/16 × tinggi/16), misalnya 1536×1024. Adaptor 4 langkah dilatih pada sekitar 1 Mpx (1024×1024, 832×1216…), tetapi ukuran lebih kecil juga bisa. Ukuran tanpa decoder siap pakai didekode per ubin, jadi nada warna bisa sedikit bergeser.
+231	LoRA untuk MOSS-Image
+232	Pilih file .safetensors milikmu yang dibuat untuk MOSS-Image (LoRA untuk FLUX, SDXL, dan model lain tidak cocok). File langsung diperiksa begitu dipilih, dan jika tidak cocok aplikasi menjelaskan alasannya. Kekuatan 1,00 adalah pengaturan pembuatnya: lebih rendah lebih lemah, lebih tinggi lebih kuat. Gambar pertama dengan LoRA atau kekuatan baru memakan sekitar 15 dtk untuk persiapan (file sementara sekitar 300 MB). Penggunaan LoRA tunduk pada lisensi pembuatnya.
+233	Qwen-Image 2.1
+234	Qwen-Image 2.1 Turbo (tim Qwen) dengan adaptor Lightning 4 langkah (LightX2V): menggambar teks yang terbaca di dalam gambar dan mengikuti prompt panjang berupa kalimat biasa. Text encoder, ViT, transformer, dan VAE semuanya berjalan di NPU; butuh sekitar 14 GB penyimpanan dan disarankan ponsel dengan RAM 12 GB. Hanya untuk penggunaan non-komersial (Qwen Research License).
+235	Mengedit foto
+236	Pilih foto di blok Edit foto dan tulis apa yang diubah: "ubah langit jadi matahari terbenam", "hapus orang di sebelah kanan". Hasilnya dibuat dari fotomu dan prompt; ukuran keluaran mengikuti bentuk foto, dan fotonya sendiri diperkecil menjadi sekitar 0,4 Mpx. Jika percobaan pertama belum sesuai, coba seed lain. Tanpa foto, model menggambar dari nol. Mengedit memakan waktu sekitar 1,3 kali lebih lama daripada pembuatan biasa.
+237	Ukuran Qwen-Image
+238	Kedua sisi kelipatan 16, jumlah patch (lebar/16 × tinggi/16) habis dibagi 32 dan maksimal 4608, misalnya 1024×1024 atau 768×1152. Saat mengedit, foto dan hasilnya bersama-sama harus tetap dalam sekitar 6800 patch.
+239	Lisensi MOSS-Image
+240	MOSS-Image (OpenMOSS), Qwen3.5-9B (tim Qwen), adaptor rapid-moss (darask0, lodestones), decoder kecil FLUX.2 (Black Forest Labs), dan kuantisasi Unsloth semuanya berlisensi Apache License 2.0. File-file itu adalah salinan yang dikonversi untuk NPU; perubahannya tercantum di pemberitahuan di bawah. Teks lisensi ada di bagian bawah, di Lisensi komponen.
+241	Mode hemat memori (lebih lambat)
+242	Bobot model dibaca dari penyimpanan untuk setiap gambar, bukan disimpan di RAM. Diperlukan di ponsel dengan RAM 8 GB, tidak perlu di 12 GB.
+243	  ·  aplikasi %.1f GB
+244	Terlalu besar: maksimal 6144 patch (1536×1024)
+246	Kompatibel: rank %d, %d dari %d blok
+247	LoRA ini untuk model lain (FLUX, SDXL, atau sejenisnya). Tidak cocok untuk Anima.
+248	Berkas ini tampaknya bukan LoRA Anima: lapisan yang diharapkan (blocks.N.*) tidak ada.
+249	Ukuran lapisan tidak cocok dengan Anima (%s). Kemungkinan ini LoRA untuk versi model yang lain.
+250	LoRA ini punya blok yang tidak dimiliki Anima (%s).
+251	Semua model
+253	Suhu  baterai %.1f °C
+254	  ·  batas sebelum throttling %d%%
+255	Gambar %d  ·  %d×%d
+256	+ Gambar lain (%d dari %d)
+257	Gambar: %d. Rujuk gambar di prompt: "gambar 1", "gambar 2", mis. "karakter dari gambar 1 berdiri di adegan gambar 2".
+258	Berkas .safetensors untuk Anima: diperiksa begitu Anda memilihnya
+259	Mage-Flow-Edit: encoder teks, DiT, dan VAE berjalan di NPU; bobot dibaca dari penyimpanan untuk setiap gambar
+260	Kehabisan memori
+261	Memori ponsel habis, sehingga pembuatan dihentikan agar aplikasi tidak ditutup. Tutup aplikasi lain atau pilih ukuran yang lebih kecil (dan foto yang lebih kecil untuk mengedit), lalu coba lagi.
+262	⏹ Berhenti
+271	Memori kosong sedikit (%d MB): tutup aplikasi lain, atau pembuatan bisa berhenti
+272	Dihentikan: kehabisan memori
+273	Memuat LoRA…
+274	Untuk mengedit, ukuran maksimal 1024×768
+275	Prompt terlalu panjang untuk ukuran ini: persingkat atau pilih ukuran yang lebih kecil
+276	Pembuatan gagal: %s (log files/mage/mage.log)
+279	Model dasar (tanpa turbo)
+280	Dua kali proses jaringan per langkah (CFG): satu gambar butuh 10–15 kali lebih lama daripada model turbo.
+281	Langkah
+282	Prompt negatif
+283	Pemberitahuan Mage-Flow (perubahan yang dibuat)
+284	LoRA untuk Anima
+286	Mage-Flow-Edit
+287	Mage-Flow-Edit-Turbo (Microsoft, 4B, lisensi MIT) menggambar dan mengedit foto lewat prompt dalam 4 langkah, sekitar 12 detik per gambar. Encoder teks, ViT, transformer, dan VAE semuanya berjalan di NPU; unduhannya sekitar 8,7 GB. Untuk mengedit foto, pilih di blok "Edit foto" dan jelaskan apa yang diubah.
+288	Ukuran Mage-Flow
+289	Kedua sisi kelipatan 16 dan jumlah patch (lebar/16 × tinggi/16) habis dibagi 32. Untuk gambar: maksimal 6144 patch, misalnya 1536×1024. Untuk mengedit: maksimal 3200 patch, misalnya 1024×768, karena foto juga ikut dihitung.
+290	Hari ini
+291	Kemarin
+292	Menu
+293	Prompt
+294	Gambar untuk diedit
+295	Ukuran
+296	Tukar
+297	Acak
+298	Seed  (−1 = acak)
+299	Gambar per proses
+300	Kekuatan LoRA turbo
+301	Gambar 1  ·  %d×%d
+302	Foto  ·  %d×%d
+303	Gambar 1
+304	Foto
+305	Ganti
+306	Gambar %d
+307	Rujuk gambar di prompt: "gambar 1", "gambar 2", mis. "karakter dari gambar 1 berdiri di adegan gambar 2".
+308	Prompt menyebutkan apa yang diubah, mis. "ubah langit jadi senja".
+309	berkas lebih besar dari 2 GB
+310	LoRA ini dibuat untuk sampler yang mana?
+311	4 langkah (seperti rapid-moss)
+312	8 langkah (seperti DMD, butuh 8 step)
+313	8 langkah butuh tambahan MOSS 8 step
+314	4 langkah (seperti Lightning)
+315	8 langkah (seperti Turbo biasa)
+316	Langkah (%d–%d, bawaan %d)
+317	Masukkan angka dari %d sampai %d
+318	Nilai kustom…
+319	Masukkan angka dari 1 sampai 20
+320	Katalog model
+321	Tidak ada
+322	Pilih berkas…
+323	LoRA turbo
+324	~%d dtk
+325	4 langkah · tanpa CFG · satu gambar dalam hitungan detik
+326	20–30 langkah · CFG dan prompt negatif
+327	deskripsi dengan kalimat biasa, teks di dalam gambar
+328	pengeditan foto, hingga 3 gambar
+329	4 langkah · pengeditan foto
+330	Terlalu besar: maksimal 65536 patch (mis. 4096×4096)
+331	Token: %d / %d
+332	  ·  negatif: %d
+333	  ·  terlalu panjang
+334	Dimuat di NPU, pembuatan langsung dimulai
+335	Dibongkar · dimuat sendiri saat Anda membuat gambar (~5 dtk)
+336	Prompt terlalu panjang: %d token, batasnya %d. Persingkat.
+337	Menyiapkan LoRA… (sekali untuk set ini)
+338	Menyiapkan LoRA turbo…
+339	Hitam (AMOLED)
+340	Warna aksen dari sistem
+341	Diambil dari wallpaper (Android 12 ke atas)
+342	Kompatibel: rank %d, %d dari 32 blok, %d lapisan host
+343	LoRA ini untuk model lain. Tidak cocok untuk Qwen-Image.
+344	Berkas ini tampaknya bukan LoRA Qwen-Image: lapisan yang diharapkan (transformer_blocks) tidak ada.
+345	Ukuran lapisan tidak cocok dengan Qwen-Image (%s).
+346	Rank terlalu besar (%s). Didukung hingga 128.
+347	Lapisan gate/proj menerima rank hingga 64 (%s).
+348	LoRA ini punya blok yang tidak dimiliki Qwen-Image (%s).
+349	Cari berdasarkan nama atau pembuat…
+350	Terpasang
+351	Cocok untuk ponsel ini
+352	Model di ponsel: %s GB  ·  kosong %.1f GB
+353	Versi lama
+354	%d dari %d terpasang
+355	Tidak ditemukan
+356	Model Anima pertama juga mengunduh berkas bersama (%s GB): encoder teks dan VAE, hanya sekali.
+357	sebagian
+358	GB
+359	Pasang MOSS-Image terlebih dahulu
+360	Langkah dan LoRA turbo
+361	Hanya model dasar yang diunduh. Kecepatan datang dari LoRA turbo terpisah: pilih berkasnya (.safetensors) di baris di bawah model; LoRA apa pun yang dibuat untuk model itu bisa dipakai, misalnya Lightning untuk Qwen, DMD 8 langkah untuk MOSS-Image, Turbo v1.1 untuk Anima. Jumlah langkah diatur manual di blok "Langkah": pakai yang dirancang untuk LoRA (biasanya 4 atau 8). Tanpa LoRA turbo dibutuhkan lebih banyak langkah (pada Anima CFG juga dipakai). Langkah lebih sedikit dari yang diharapkan LoRA membuat gambar buram, lebih banyak hanya memakan waktu. Kekuatan LoRA turbo punya penggeser.
+362	Kolom prompt negatif muncul untuk model dasar Anima tanpa LoRA turbo, di mana CFG dipakai. Dengan LoRA turbo CFG mati (skala 1), prompt negatif tidak mengubah apa pun dan kolomnya disembunyikan. Cukup jangan tulis hal yang tidak diinginkan di prompt.
+363	MOSS-Image 5B (Apache-2.0) adalah model kedua yang lebih besar: deskripsikan gambar dengan kalimat biasa, bukan tag. Encoder teks, transformer, dan decoder semuanya berjalan di NPU. Butuh sekitar 14 GB penyimpanan dan diuji pada ponsel dengan RAM 12 GB. Bobotnya dibaca dari penyimpanan untuk setiap gambar: sekitar 30 dtk untuk 512×768, sekitar 80 dtk untuk 1 Mpx. Tidak ada yang perlu dimuat lebih dulu. Untuk 4 atau 8 langkah, pilih berkas LoRA turbo (rapid-moss: 4 langkah, DMD 8 langkah dari lodestones: 8 langkah) dan atur jumlah langkah yang sama.
+364	Ukuran apa pun bisa: kedua sisi kelipatan 16, minimal 256, maksimal 6144 patch (lebar/16 × tinggi/16), misalnya 1536×1024. Adaptor turbo dilatih pada sekitar 1 Mpx (1024×1024, 832×1216…), tetapi ukuran lebih kecil juga bisa. Ukuran tanpa decoder siap pakai didekode per kotak, sehingga warna bisa sedikit bergeser.
+365	Pilih berkas .safetensors Anda sendiri yang dibuat untuk Anima (format kohya, diffusers/PEFT, LoKr, dan LoHa; 28 atau 40 blok). Berkas diperiksa begitu Anda memilihnya. Kekuatan 1,00 adalah pengaturan pembuatnya. LoRA turbo dan LoRA biasa bisa dipakai bersamaan: keduanya dilebur ke bobot dalam satu proses. Peleburan terjadi saat memuat: gambar pertama dengan set baru (atau kekuatan baru) menunggu sekitar 12–13 dtk, dengan status "Menyiapkan LoRA…". Bobot hasil peleburan disimpan sebagai blok 8-bit (sekitar 2 GB penyimpanan) hanya untuk set terakhir: kembali ke set sebelumnya memakan detik-detik itu lagi. Bagian encoder teks dari LoRA tidak diterapkan.
+366	Pilih berkas .safetensors Anda sendiri yang dibuat untuk MOSS-Image (LoRA untuk FLUX, SDXL, dan model lain tidak cocok). Berkas diperiksa begitu Anda memilihnya, dan jika tidak cocok aplikasi menjelaskan alasannya. Kekuatan 1,00 adalah pengaturan pembuatnya: lebih rendah lebih lemah, lebih tinggi lebih kuat. Gambar pertama dengan LoRA atau kekuatan baru menghabiskan sekitar 15 dtk untuk menyiapkannya (berkas sementara sekitar 300 MB). Slot menerima LoRA dengan rank hingga 128; satu LoRA menggantikan slot turbo. Penggunaan LoRA tunduk pada lisensi pembuatnya.
+367	Qwen-Image-2.1-Turbo
+368	Qwen-Image 2.1 Turbo (tim Qwen) menggambar teks yang terbaca di dalam gambar dan mengikuti prompt panjang yang ditulis dengan kalimat biasa. Untuk 4 langkah, pilih berkas LoRA turbo (misalnya Lightning dari LightX2V) di baris di bawah model; penyiapannya hanya beberapa detik dan disimpan di cache kecil (sekitar 16 MB). Encoder teks, ViT, transformer, dan VAE semuanya berjalan di NPU; butuh sekitar 14 GB penyimpanan dan disarankan ponsel dengan RAM 12 GB. Hanya untuk penggunaan nonkomersial (Qwen Research License).
+369	Ruang tidak cukup untuk salinan berkas
+370	Menyalin berkas…
+371	Berkas tidak cocok: %s
+372	Biasa (20 langkah, CFG dan prompt negatif; LoRA Turbo dapat ditambahkan sebagai berkas)
+373	Turbo yang sudah didistilasi (4 langkah, tanpa CFG)
+374	Berkas BF16 / FP16 / FP32, blok: %d (%s). Butuh ruang kosong %.1f GB, sekitar satu menit.
+375	Apa yang dipilih.\n• Biasa (base): checkpoint tanpa akselerasi, seperti yang dirilis penulisnya (di Civitai: base, v1.x, dan sebagainya). Berjalan dengan 20–30 langkah dan CFG 3–5 untuk kualitas terbaik; untuk mempercepat, tambahkan berkas LoRA Turbo di pengaturan gambar.\n• Turbo: nama atau deskripsi penulis menyebut turbo, 4 step, atau distilled, artinya akselerasi sudah menyatu dalam bobot. Berjalan dengan 4 langkah tanpa CFG dan paling cepat.\nTidak yakin? Pilih Biasa: checkpoint Turbo juga berfungsi di sana, hanya saja akan muncul kolom tambahan (CFG, prompt negatif).
+376	Checkpoint Anima sendiri
+377	Konversi
+378	Berkas dasar diperlukan
+379	Setiap model Anima membutuhkan berkas umum: encoder teks dan VAE (sekitar %.1f GB). Unduh sekarang dan lanjutkan?
+380	Berkas dasar Anima
+381	Model dengan nama ini sudah ada: hapus atau gunakan nama lain
+382	Ruang kosong tidak cukup
+383	Mengonversi…
+384	Blok %s dari %s
+385	Selesai: model ditambahkan
+386	Gagal: %s
+387	Sampler
+388	bawaan
+389	Scheduler
+390	＋ Checkpoint Anima sendiri (BF16/FP16)
+391	Tidak ada · 6 langkah
+392	33B · 6 langkah · gambar mulai 1 MP, beberapa menit per gambar
+393	Pembuatan gagal: %s (log files/h3/h3.log)
+394	Dalam antrean: %d
+395	Masukkan angka
+396	＋ Checkpoint Anima sendiri (.safetensors, BF16/FP16)
+397	Model sendiri: belum ada. Tombol “＋ Checkpoint Anima sendiri” di atas mengonversi berkas .safetensors langsung di ponsel.
+398	Model sendiri (%d)  %s
+399	%s · %d blok · %s GB di ponsel\nid: %s
+400	biasa
+401	Hapus “%s”? Berkas model dihapus dari ponsel (checkpoint asli tidak disentuh).
+402	Lebar dan tinggi harus kelipatan 32
+403	Jumlah token (%d) harus habis dibagi 32, misalnya 512×512, 768×1024, 1024×1024
+404	Terlalu besar: maksimal 4096 token (2048×2048)
+245	Prompt terlalu panjang untuk ditingkatkan
+252	✨ Tingkatkan
+263	↶ Urungkan
+264	Peningkatan prompt
+265	Model Qwen3-4B untuk meningkatkan prompt belum terpasang (folder files/llm: te/, tok_*.txt).
+266	Meningkatkan prompt…
+267	Meningkatkan prompt… (hingga satu menit)
+268	Peningkatan: %s
+269	Prompt tidak dapat ditingkatkan (log files/llm/llm.log)
+270	Prompt ditingkatkan
+277	Tingkatkan prompt di NPU (lebih lambat)
+278	Secara bawaan Qwen3-4B berjalan di CPU: sekitar 5 token per detik. Di NPU sekitar 1,3 token per detik, tetapi CPU tetap bebas.
+285	Pilih berkas .safetensors milik Anda yang dibuat untuk Anima (format kohya, diffusers/PEFT, LoKr, dan LoHa; 28 atau 40 blok). Berkas diperiksa begitu dipilih. Kekuatan 1.00 adalah pengaturan penulis. LoRA digabungkan ke bobot model saat model dimuat, sehingga gambar pertama dengan LoRA baru (atau kekuatan baru) memakan waktu 10–15 detik lebih lama; bobot yang sudah digabung disimpan sebagai blok 8-bit (sekitar 2 GB penyimpanan untuk LoRA terakhir). Bagian encoder teks pada LoRA tidak diterapkan.
+405	＋ Tambah
+406	Hapus
+407	Hapus “%s” dari daftar?
+408	Berkas .safetensors Anda sendiri untuk Anima (kohya, diffusers/PEFT, LoKr, LoHa): tambahkan sebanyak yang dibutuhkan, masing-masing dengan sakelar dan kekuatannya sendiri. Berkas digabungkan ke model saat dimuat, sehingga gambar pertama dengan set baru lebih lama 10–15 detik.
+409	Aktif: %d dari %d. Set atau kekuatan baru membuat gambar pertama lebih lambat 10–15 detik.
+410	Ganti nama
+411	Nama LoRA
+412	Simpan metadata di gambar
+413	Prompt, seed, dan model ditulis ke dalam PNG agar pengaturan dapat dipulihkan darinya. Nonaktif: berkas tetap bersih (berguna sebelum dibagikan); detailnya tetap tersimpan di galeri aplikasi.
+414	  ·  negatif: %d / %d
+415	Preset ▾
+416	hingga 0,5 MP
+417	≈ 1 MP
+418	≈ 2 MP
+419	3+ MP
+420	Semua ukuran
+421	Tidak ada ukuran yang cocok dengan filter ini
+422	MP
+423	＋ Checkpoint Anima sendiri (BF16/FP16/FP32)
+424	＋ Checkpoint Anima sendiri (.safetensors, BF16/FP16/FP32)
+425	Nama model
+426	Atur ulang
+427	Pembaruan file bersama
+428	Text encoder dan VAE di katalog berubah (%s GB). Pembaruan ini memperbaiki, misalnya, noise pada gambar kedua dengan prompt panjang. Model tidak berubah.
+429	Perbarui  %s GB
+430	Dibatalkan: bisa dilanjutkan
+431	File bersama diperbarui
+432	Berapa langkah penghilangan noise yang dilakukan model. Lebih banyak langkah: detail lebih halus tetapi gambar lebih lambat, dan hanya sampai batas tertentu. Gunakan angka yang direkomendasikan untuk model: model dasar Anima biasanya butuh 20–30, model Turbo dan Lightning 4–8. Angka oranye berarti Anda mengubah nilai yang direkomendasikan.
+433	Seberapa ketat gambar mengikuti prompt. Lebih tinggi: lebih dekat ke deskripsi tetapi kontras lebih keras dan lebih banyak artefak; lebih rendah: lebih bebas dan lembut. Model dasar bekerja baik di sekitar 3–5, model Turbo memakai 1. Nilai di atas 1 memperlambat setiap langkah karena model menghitung dua kali (dengan dan tanpa prompt), dan hanya saat itu prompt negatif dipakai.
+434	Algoritma yang dipakai model untuk bergerak dari noise ke gambar. Sampler berbeda memberi tampilan dan kecepatan yang sedikit berbeda. euler adalah default yang aman, euler_a dan varian dpm++ menambah variasi, lcm untuk model yang dibuat dengan sangat sedikit langkah.
+435	Bagaimana langkah disebar pada tingkat noise. “Default” memakai apa yang biasanya dipakai sampler. karras dan exponential memberi lebih banyak langkah untuk detail halus, simple dan sgm_uniform menyebar merata. Jika ragu, biarkan default.
+436	Angka yang menentukan noise acak tempat gambar dimulai. Seed yang sama dengan prompt dan pengaturan yang sama menghasilkan gambar yang sama. −1 memilih yang acak baru setiap kali; ketik angka untuk mengulang atau menyempurnakan hasil.
+437	Berapa langkah penghilangan noise yang dilakukan model. Lebih banyak langkah: detail lebih halus tetapi gambar lebih lambat, dan hanya sampai batas tertentu. Gunakan angka yang direkomendasikan untuk model: model cepat (Turbo, Lightning) butuh sekitar 4–8 langkah, model biasa 20–30. Angka oranye berarti Anda mengubah nilai yang direkomendasikan.
+438	Seberapa ketat gambar mengikuti prompt. Lebih tinggi: lebih dekat ke deskripsi tetapi kontras lebih keras dan lebih banyak artefak; lebih rendah: lebih bebas dan lembut. Model biasa bekerja baik di sekitar 3–5, model cepat (Turbo) memakai 1. Nilai di atas 1 memperlambat setiap langkah karena model menghitung dua kali (dengan dan tanpa prompt), dan hanya saat itu prompt negatif dipakai.
+439	LoRA adalah file .safetensors kecil yang mengubah gaya model atau mengajarinya karakter, objek, atau tampilan. Hanya file yang dilatih untuk model yang sama yang cocok (LoRA untuk model lain tidak akan berfungsi). Tambahkan sebanyak yang Anda perlukan: masing-masing punya sakelar dan kekuatan sendiri (1.00 adalah pengaturan pembuatnya, lebih rendah lebih lemah, lebih tinggi lebih kuat). LoRA digabungkan ke model saat dimuat, jadi gambar pertama dengan set atau kekuatan baru butuh waktu sedikit lebih lama. Penggunaan LoRA tunduk pada lisensi pembuatnya.
+440	Templat prompt
+441	Templat prompt negatif
+442	Simpan prompt negatif saat ini
+443	Hapus semua
+444	Hapus riwayat prompt? Gambar di galeri tetap ada.
+445	Kemas semua
+446	Tidak ada yang dikemas
+447	Mengemas %d dari %d…
+448	Arsip disimpan di Unduhan: %d gambar, %.1f MB
+449	Nama arsip
+450	Disimpan di: %s (.zip)
+451	Kemas
+452	Arsip disimpan: %d gambar, %.1f MB
+453	Unduhan
+454	Penyimpanan internal
+455	Tempat menyimpan arsip
+456	Pilih folder…
+457	Tidak bisa membuka gambar: %s
+458	Wallpaper
+459	Sendiri
+460	Pilih gambar…
+461	Hapus wallpaper
+462	Transparansi blok
+463	Peredupan wallpaper
+464	Cubit untuk memperbesar, geser untuk memindahkan
+465	Posisi dan skala
+466	Dimuat
+467	Tidak dimuat
+468	Model ini didistribusikan di bawah MiniMax-H3-Image Community License Agreement (teks lisensi diunduh bersama file). Tidak boleh digunakan di Amerika Serikat, Uni Eropa, Inggris, atau Korea Selatan, dan hasilnya tidak boleh dipakai untuk meningkatkan model AI lain. Ukuran: %s GB. Unduh?
+469	Terima dan unduh
+470	Token per bingkai (%d) harus habis dibagi 32, mis. 512×512, 1024×576, 768×768
+471	Video terlalu besar: kurangi ukuran atau jumlah bingkai
+472	Jumlah patch (%d) harus habis dibagi 32, mis. 512×512, 768×1024, 1024×1024
+473	Gambar terlalu besar untuk diperbesar
+474	Terlalu besar untuk ×4: pilih ×2
+475	Jumlah token (%d) harus habis dibagi 32, mis. 512×384, 384×512, 512×512
+476	Video tidak dapat diputar
+477	Pembesaran sedang berjalan
+478	×4 · foto
+479	×4 · anime
+480	×2 · foto
+481	×2 · anime
+482	Perbesar (Real-ESRGAN, NPU)
+483	Perlu unduhan
+484	Jaringan pembesar (%s, %d MB) diunduh sekali dari Hugging Face. Lisensi Real-ESRGAN: BSD-3.
+485	anime
+486	foto
+487	Mengunduh…
+488	Unduhan gagal: %s
+489	Memperbesar…
+490	Pembesaran gagal: %s
+491	Selesai: gambar baru di galeri
+492	%d fps
+493	%d bingkai (%.1f dtk pada %d fps)
+494	Laju bingkai
+495	Bingkai
+496	Berapa langkah penghilangan derau yang dilakukan model. Lebih banyak langkah: detail lebih halus, tetapi gambar lebih lambat, dan hanya sampai batas tertentu. Gunakan jumlah yang disarankan untuk model: model cepat (Turbo, Lightning) butuh sekitar 4–8 langkah, model biasa 20–30.
+497	Panjang klip (daftar bergantung pada model: LTX 17–97 bingkai, Ref2VA 22–90). Klip yang lebih panjang membuat setiap langkah lebih lambat (atensi tumbuh seiring jumlah bingkai) dan dekode lebih lama, serta membatasi ukuran gambar yang muat di memori.
+498	Bingkai per detik pada MP4 jadi. Ini hanya mengubah kecepatan putar: model dilatih pada 24 fps, jadi 24–25 terlihat paling alami dan nilai lebih rendah memberi gerakan lambat.
+499	Foto adalah referensi: orang, hewan, atau benda di dalamnya muncul di video; tulis di deskripsi apa yang terjadi dan bagaimana kamera bergerak. Latarnya diambil dari deskripsi.
+500	Pilih foto referensi (opsional): subjek foto muncul di video. Tanpa foto, video dibuat hanya dari deskripsi.
+501	Foto menjadi bingkai pertama video; tulis di deskripsi apa yang terjadi dan bagaimana kamera bergerak.
+502	Pilih foto untuk dihidupkan (gambar ke video). Tanpa foto, video dibuat hanya dari deskripsi.
+503	33B · 4 langkah · video dari deskripsi dan foto referensi, tanpa suara
+504	22B · 8 langkah · video 17 bingkai, tanpa suara
+505	5.6B · 16 langkah · fotorealisme, teks dalam gambar
+506	Buat video  ·  ~%d dtk
+507	Pembuatan gagal: %s (log files/klein/klein.log)
+508	Mendekode video…
+509	Berkas encoder gambar (files/ltx/vae/etile.bin) tidak ada: gambar ke video tidak tersedia
+510	Menyimpan video…
+511	Pembuatan gagal: %s (log files/ltx/ltx.log)
+512	Mendekode video %d/%d…
+513	Berkas encoder gambar (files/r2v/enc/henc.bin) tidak ada: foto referensi tidak tersedia
+514	Pembuatan gagal: %s (log files/r2v/r2v.log)
+515	Pembesar
+516	Memperbesar gambar yang sudah jadi di NPU. Tombolnya ada di penampil gambar. BSD-3  ·  Xintao Wang et al.
+517	Anime
+518	%s / %s GB
+519	Model ini didistribusikan di bawah FLUX Kommunity License (Black Forest Labs; teks lisensi diunduh bersama berkas). Penggunaannya nonkomersial (komersial hanya sesuai ketentuan lisensi) dan hasilnya tidak boleh dipakai untuk melatih atau meningkatkan model AI lain. Ukuran: %s GB. Unduh?
+520	Model ini didistribusikan di bawah LTX-2 Community License Agreement (Lightricks; teks lisensi diunduh bersama berkas): gratis untuk organisasi dengan pendapatan tahunan di bawah 10 juta USD, dan batasan penggunaan dalam lisensi berlaku. Encoder teks Gemma (Google) dipakai berdasarkan ketentuan Gemma. Ukuran: %s GB. Unduh?
+521	Pemberitahuan FLUX.3 Klein (perubahan yang dibuat)
+522	Pemberitahuan LTX-2.5 (perubahan yang dibuat)
+523	LTX-2.5 Video
+525	MiniMax H3 Ref2VA Video
+526	MiniMax-H3 Ref2VA (33B) membuat video dari deskripsi dan, secara opsional, foto referensi: orang, hewan, atau benda di foto muncul di video, sedangkan latar dan gerakan berasal dari deskripsi. 22–90 bingkai, 4 langkah (LoRA turbo hasil distilasi, tanpa CFG), tanpa suara. Berkasnya (files/r2v) dipasang manual, encoder teks dipakai bersama MiniMax-H3-Image (files/h3/te). Lisensi MiniMax H3 Community: tidak untuk AS, UE, Inggris, dan Korea.
+527	Ukuran Ref2VA
+528	Kedua sisi kelipatan 32, minimal 256; token per bingkai (lebar/32 × tinggi/32) harus habis dibagi 32, mis. 512×512, 768×512, 1024×576, 768×768, 1024×1024. Paling banyak 16000 token total (bingkai laten × token per bingkai): 1024×576 menghasilkan 56 bingkai dalam ~20 menit, 512×512 menghasilkan 22 bingkai dalam ~5 menit. Panjang dan ukuran klip mengubah waktu hampir secara kuadratik.
+529	Ukuran LTX
+530	Kedua sisi kelipatan 32, minimal 256; jumlah token 3 × (lebar/32) × (tinggi/32) harus habis dibagi 32, misalnya 512×384, 384×512, 512×512, 768×512, 768×768. Tulis deskripsi secara rinci dan dalam bahasa Inggris: siapa, apa yang dilakukan, cahaya, kamera.
+531	FLUX.3 Image Klein
+533	Ukuran Klein
+534	Kedua sisi kelipatan 16, jumlah patch (lebar/16 × tinggi/16) habis dibagi 32 dan paling banyak 6144 (misalnya 1536×1024), minimal 256 per sisi. Tulis deskripsi secara rinci, sebagai satu paragraf yang utuh.
+535	LTX-2.5 (Lightricks, 22B, hasil distilasi) membuat video pendek dari deskripsi: 17–97 bingkai (bawaan 17), laju bingkai MP4 sesuai pilihan Anda, tanpa suara. Encoder teks Gemma, 48 blok DiT (8 langkah, tanpa CFG), dan VAE berjalan di NPU; satu klip utuh memerlukan sekitar satu setengah menit. Model ini ada di katalog unduhan (sekitar 31 GB; LTX-2 Community License). Hasilnya berupa MP4 di samping bingkai pratinjau di riwayat (tombol ▶).
+536	FLUX.3 Image Klein (Black Forest Labs, 5.6B) adalah model fotorealistis yang mengikuti deskripsi panjang yang ditulis dengan kalimat biasa dan dapat menggambar teks. 16 langkah, tanpa CFG: sekitar satu menit untuk 512×512, 3–4 menit untuk 1024×1024. Encoder teks, transformer, dan dekoder berjalan di NPU. Model ini ada di katalog unduhan (sekitar 9 GB). Lisensi FLUX Kommunity: hanya untuk penggunaan nonkomersial.
+537	Terlalu besar: maksimal %d patch beserta gambarnya
+538	Mage-Flow-Edit-Turbo (Microsoft, 4B, lisensi MIT) menggambar dan mengedit foto lewat prompt dalam 4 langkah, sekitar 12 detik per gambar. Encoder teks, ViT, transformer, dan VAE semuanya berjalan di NPU; unduhannya sekitar 8,7 GB. Untuk mengedit foto, pilih di blok "Edit foto" dan jelaskan apa yang diubah; Anda dapat menambahkan hingga dua gambar referensi lagi dan merujuknya di prompt ("gambar 1", "gambar 2").
+539	Kedua sisi kelipatan 16 dan jumlah patch (lebar/16 × tinggi/16) habis dibagi 32. Model bekerja dalam jendela, jadi tidak ada batas ukuran yang kaku: satu gambar, atau suntingan beserta gambar-gambarnya (setiap gambar memakai patch sebanyak hasilnya), boleh sampai 24576 patch secara total, misalnya 2048×2048 (sekitar 3,5 menit) atau 1024×768 dengan tiga gambar. Makin besar ukurannya, makin lama: waktunya naik kira-kira sebanding kuadrat jumlah patch.
+524	LTX-2.5 (Lightricks, 22B, distilasi) membuat video pendek dari sebuah prompt: 17–97 frame (bawaan 17), frame rate MP4 sesuai pilihan Anda, tanpa suara. Encoder teks Gemma, 48 blok DiT (8 langkah, tanpa CFG), dan VAE berjalan di NPU; satu klip utuh memakan waktu sekitar satu setengah menit. File model (sekitar 27 GB) diletakkan manual di files/ltx; model tidak ada di katalog unduhan (LTX-2 Community License). Hasilnya berupa MP4 di samping frame pratinjau di riwayat (tombol ▶).
+532	FLUX.3 Image Klein (Black Forest Labs, 5,6B) adalah model fotorealistis yang mengikuti prompt panjang berupa kalimat biasa dan bisa menggambar teks. 16 langkah, tanpa CFG: sekitar satu menit untuk 512×512, 3–4 menit untuk 1024×1024. Encoder teks, transformer, dan decoder berjalan di NPU. Lisensi FLUX Kommunity (hanya untuk penggunaan non-komersial), jadi model dipasang manual untuk sementara dan tidak ada di katalog.
+541	Simpan ke galeri
+542	Hapus dari favorit
+543	Tambah ke favorit
+544	Pakai lagi (prompt dan seed)
+545	Perbesar…
+546	×2 · SeedVR2 (difusi, kualitas terbaik)
+547	Perbesar (NPU)
+548	Model SeedVR2 (sekitar 3,6 GB) belum terpasang: file harus ada di files/seedvr2 (pack/, vae/). Unduhan dari katalog akan hadir nanti.
+549	Menyiapkan…
+550	Lagi (seed baru)
+551	Tag dari gambar
+552	Perbesar
+553	Format untuk model ini
+554	Templat
+555	Contoh 
+556	Model WD EVA02 Tagger v3 (SmilingWolf, Apache-2.0, %d MB, dikonversi untuk NPU) diunduh sekali saja. Model ini menemukan tag Danbooru dari sebuah gambar: pakai tag itu di prompt untuk Anima. Butuh sekitar 3 detik.
+557	Mencari tag…
+558	Sekitar 5 detik
+559	tag tidak ditemukan
+560	Tag gambar
+561	Pakai
+562	Tambah
+563	Prompt negatif untuk Turbo (NAG, eksperimen)
+564	Bekerja di Turbo tanpa CFG: atensi teks dijalankan sekali lagi untuk prompt negatif (kolomnya muncul di bawah prompt), tanpa lintasan kedua model. Kekuatan: seberapa jauh menjauh dari yang negatif. Batas (tau): membatasi kelebihan kontras. Campuran (alpha): bagian hasil NAG. Untuk saat ini sekitar dua kali lebih lambat dari Turbo biasa. Untuk Anima 2B, 3 / 1,75 / 0,2 berfungsi.
+565	Batas tau
+566	Campuran alpha
+567	Gambar
+568	Video
+569	Gambar
+570	Belum dipilih
+571	Pilih dari ponsel…
+572	Pilih dari galeri aplikasi
+573	Metode
+574	foto (cepat)
+575	anime (cepat)
+576	difusi, kualitas terbaik
+577	Skala
+578	Hasil: %d×%d
+579	Gambar tidak bisa dibuka
+580	%d×%d
+581	gambar sendiri
+582	Tidak bisa membuka: %s
+583	Pilih gambar dulu
+584	%d×%d → %d×%d
+585	Galeri kosong
+586	sebelum
+587	sesudah
+588	Video · lebih banyak frame per detik (RIFE)
+589	NPU menggambar frame baru di antara setiap pasangan: gerakan lebih halus. Suara tetap dipertahankan.
+590	Belum ada video yang dipilih
+591	Pilih video…
+592	Pilih video dari galeri aplikasi
+593	Pengali frame rate
+594	Tambah frame
+595	Video tidak bisa dibuka: %s
+597	%d×%d, %d → %d fps, %d dtk video · sekitar %d mnt
+598	Pilih video dulu
+599	Video terlalu besar
+600	Sesuatu sedang berjalan
+601	Tidak bisa menjangkau daftar file (tanpa jaringan?)
+602	Jaringan RIFE v4.6 untuk %d×%d (%d MB, MIT) diunduh sekali dari Hugging Face.
+603	Frame %d dari ~%d · %d dtk
+604	Frame %d · %d dtk
+605	Selesai: video baru di galeri
+606	Tag Danbooru dipisahkan koma, bahasa Inggris, huruf kecil, dengan spasi (long hair). Urutan: jumlah subjek, rambut, mata, pakaian, pose, latar, pencahayaan. Tag kualitas ditambahkan sendiri oleh aplikasi.
+607	Satu paragraf rinci berisi kalimat biasa bahasa Inggris (60–90 kata): siapa dan bagaimana rupanya, pakaian, pose dan aksi, latar, cahaya dan warna, suasana, gaya. Beri tanda kutip pada teks yang harus digambar.
+608	Penyuntingan: satu instruksi pendek dalam bahasa Inggris tentang apa yang diubah dan apa yang dipertahankan. Sebut gambar tambahan sebagai "picture 1", "picture 2".
+609	Satu paragraf dalam bentuk sekarang, 4–8 kalimat bahasa Inggris: bidikan, adegan dan cahaya, aksi (satu kata kerja di setiap kalimat), karakter, gerakan kamera, audio. Beri tanda kutip pada ucapan.
+610	Tiga kolom berurutan, dalam bahasa Inggris: integrated_multimodal_description (bidikan [Shot 1], [Shot 2] At 00:03.500…, kamera, ucapan sebagai <d>[English] …</d> dengan pembicara (S1)), overall_soundscape (hanya suara sekitar), non_diegetic_music.
+611	Dengan foto referensi: enam bagian berurutan (subject_definitions, summary, retention_analysis, detailed_description, overall_soundscape, non_diegetic_music); fotonya adalah <Picture 1>. Tanpa foto: tiga kolom H3 (lihat contoh 1).
+612	Gambar terlalu besar untuk SeedVR2: hasil dibatasi sekitar 4 megapiksel (2048×2048)
+613	Mengenkode %s/%s
+614	Memulihkan (DiT)…
+615	Mendekode %s/%s
+616	Lebih banyak frame dalam video (Perbesar → Video)
+618	Tag dari gambar (tombol foto)
+619	Tombol gambar di atas kolom prompt memilih foto dan menemukan tag Danbooru-nya dengan model WD EVA02 Tagger v3 (SmilingWolf, Apache-2.0): tag menggantikan prompt atau ditambahkan ke prompt (untuk Anima). Model berjalan di NPU, sekitar 3 detik, dan diunduh sekali (674 MB). Ambang batas: tag biasa mulai 0,35, karakter mulai 0,85. Peringkat usia tidak disertakan.
+620	Video lebih besar dari 1280x768 (720p): tidak didukung
+621	%d×%d: lebih besar dari 1280x768 (720p), tidak didukung
+622	Di menu → Perbesar → Video, jaringan RIFE v4.6 (hzwer, MIT) menggambar frame baru di antara setiap pasangan frame klip Anda: x2 atau x4, sehingga gerakan lebih halus (12 → 24 atau 48 frame per detik). Berjalan di NPU, suara dipertahankan, dan hasilnya masuk ke galeri. Video hingga 1280x768 (720p) berfungsi; untuk setiap ukuran diunduh jaringan kecil (12–40 MB). Sekitar satu setengah menit untuk 3 detik video HD pada x4, beberapa kali lebih cepat untuk ukuran kecil. Pemotongan tajam tidak diinterpolasi. Ukuran gambar tidak berubah: hanya kehalusan yang membaik.
+623	SeedVR2 perlu diunduh: model (sekitar 3,6 GB, Apache 2.0, dikonversi untuk NPU) diunduh sekali dari Hugging Face. Lebih baik lewat Wi-Fi.
+624	Ruang kosong tidak cukup: dibutuhkan sekitar %.1f GB
+625	SeedVR2: %.1f dari %.1f GB
+626	Pasang MiniMax-H3-Image dulu: model video memakai encoder teksnya.
+627	Model ini didistribusikan di bawah MiniMax-H3 Community License Agreement (teks lisensi diunduh bersama file). Tidak boleh dipakai di Amerika Serikat, Uni Eropa, Inggris, atau Korea Selatan, dan hasilnya tidak boleh dipakai untuk meningkatkan model AI lain. Ukuran: %s GB. Unduh?
+628	MiniMax-H3 Ref2VA (33B) membuat video dari prompt dan, secara opsional, foto referensi: orang, hewan, atau objek di foto muncul di video, sedangkan latar dan gerakan berasal dari prompt. 22–90 frame, 4 langkah (LoRA turbo hasil distilasi, tanpa CFG), tanpa suara. Diunduh di layar «Model» setelah MiniMax-H3-Image: keduanya berbagi encoder teks. Lisensi MiniMax H3 Community: bukan untuk AS, UE, Inggris, dan Korea.
+629	Perbesaran berbasis difusi: kualitas terbaik, lebih lambat. Pilih di layar Perbesar. Apache 2.0  ·  ByteDance Seed
+540	Video lebih besar dari 1920x1088: tidak didukung
+596	%d×%d: lebih besar dari 1920x1088, tidak didukung
+617	Di menu → Perbesar → Video, jaringan RIFE v4.6 (hzwer, MIT) menggambar bingkai baru di antara setiap pasang bingkai klipmu: x2 atau x4, gerakan jadi lebih mulus (12 → 24 atau 48 bingkai per detik). Berjalan di NPU, suara dipertahankan dan hasilnya masuk ke galeri. Video hingga 1920x1088 bisa diproses; jaringan kecil (12–40 MB) diunduh untuk tiap ukuran. Sekitar satu setengah menit untuk 3 detik video HD pada x4, jauh lebih cepat untuk ukuran kecil. Pemotongan tajam tidak diinterpolasi. Ukuran gambar tidak berubah: hanya kemulusan yang meningkat.
+630	Model gagal dimuat
+631	Chip %s. Mungkin tidak didukung.\n\n%s
+632	Tidak ada internet: katalog tersimpan ditampilkan. Unduhan tidak tersedia, model bisa dihapus.
+633	Ukuran sudah termasuk encoder teks MiniMax-H3 (%s GB) yang diunduh bersama model video: seluruh MiniMax-H3-Image tidak diperlukan.
+634	Entri katalog MiniMax-H3-Image tidak tersedia
+635	Hentikan pembuatan? Kemajuan hilang dan model dibongkar.
+636	Lanjutkan
+637	Tag dari gambar (WD Tagger)
+638	Menemukan tag Danbooru untuk prompt dari sebuah gambar di NPU, sekitar 3 detik. Tombolnya ada di samping kolom prompt. Apache 2.0  ·  SmilingWolf, WD EVA02-Large Tagger v3
+639	Hapus “%s”? File harus diunduh ulang.
+640	Impor model dari folder (dibuat oleh Ekspor)
+641	Dibatalkan
+642	Ekspor: %s
+643	Model disimpan ke folder yang dipilih
+644	Mengimpor model
+645	Diimpor: %s
+646	Ekspor
+647	Model tidak punya file
+648	Tidak bisa membuat folder
+649	Tidak bisa membuat file 
+650	Tidak bisa menulis deskripsi model
+651	Tidak bisa membuat folder 
+652	Folder ini tidak memiliki hexanima-model.json: pilih folder yang dibuat oleh ekspor
+653	Format ekspor tidak dikenal
+654	Folder tidak memiliki file 
+655	File rusak: 
+656	Video lebih mulus (RIFE ×2 / ×4)
+657	Menggambar bingkai baru di antara bingkai klipmu di NPU: gerakan jadi lebih mulus. Menu → Perbesar → Video. Setiap ukuran video punya jaringan kecilnya sendiri (12–40 MB); di sini semuanya bisa diunduh sekaligus. MIT  ·  hzwer, Practical-RIFE v4.6
+658	Jaringan: %d dari %d
+659	Unduh semua
+660	Galeri ponsel (Pictures/Anima)
+661	Tempat menyimpan gambar
+662	Tersimpan: %s
+663	Simpan langsung setelah selesai
+664	Setiap gambar dan video yang selesai disalin otomatis ke tempat yang dipilih di atas, tanpa menekan «Unduh». Keduanya tetap ada di galeri aplikasi.
+665	Berlaku untuk pembuatan berikutnya: %d
+666	Kalibrasi waktu
+667	Tidak ada ukuran yang cocok untuk model ini
+668	Model “%s”: %d pembuatan singkat (%s), sekitar %d dtk. Gambar muncul di riwayat. Setelah itu waktu di tombol «Buat» lebih akurat untuk ponsel ini.
+669	Mulai
+670	Kalibrasi selesai: waktu di tombol kini lebih akurat
+671	Kalibrasi dihentikan
+672	  (teks %.1f · DiT %.1f · dekode %.1f dtk)

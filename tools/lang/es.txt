@@ -1,0 +1,673 @@
+0	Seleccionar
+1	Historial
+2	Seleccionar todo
+3	Hecho
+4	Seleccionadas: %d
+5	Restaurar
+6	Eliminar para siempre
+7	¿Eliminar %d para siempre?
+8	Guardadas en la galería: %d
+9	¿Mover %d a la papelera?
+10	Sí
+11	Cancelar
+12	Todas
+13	★ Favoritas
+14	Papelera
+15	Se conservan 30 días
+16	Vaciar
+17	¿Vaciar la papelera definitivamente?
+18	Aún no hay nada.\nLas imágenes aparecen aquí y solo llegan a la galería del teléfono tras pulsar «Descargar».
+19	No hay favoritas.\nMarca una imagen con una estrella para guardarla aquí.
+20	La papelera está vacía.
+21	  ·  %.1f s
+22	¿Eliminar para siempre?
+23	Descargar
+24	Guardada en la galería: Pictures/Anima
+25	Compartir
+26	Favorita
+27	Usar estos ajustes
+28	Mover a la papelera
+29	Cargar
+30	Comprobando…
+31	Tu imagen aparecerá aquí
+32	DESCRIPCIÓN
+33	Borrar
+34	TAMAÑO
+35	Personalizado
+36	ancho
+37	alto
+38	SEED  ·  -1 = aleatoria
+39	RAM  total %.1f  ·  usada %.1f  ·  libre %.1f GB
+40	Modelos
+41	Info
+42	Idioma: %s
+43	Espera a que termine la generación
+44	Idioma
+45	sin modelo
+46	Catálogo de modelos…
+47	Modelo
+48	Tamaño: mínimo 256 por lado
+49	El ancho y el alto deben ser múltiplos de 16
+50	El número de parches (%d) debe ser divisible por 32, p. ej. 640×640, 1024×1024, 704×832
+51	Demasiado grande: máximo 6144 parches (p. ej. 1536×960)
+52	Obtener un modelo
+53	Generar  ·  ~%d s
+54	El modelo está cargado en la NPU; la generación empieza al instante
+55	El modelo está descargado: se cargará solo al generar (~5 s)
+56	Descargar de memoria
+57	Generando…
+58	No se puede iniciar el shell: %s
+59	Cambiando de modelo…
+60	Cargando el modelo…
+61	Descargando el modelo de la memoria…
+62	Escribe una descripción
+63	Iniciando…
+64	Guardando…
+65	Decodificando…
+66	Paso %d/%d
+67	Codificando el texto…
+68	Error de generación (registro: files/anima/animad.log)
+69	Listo en %.1f s
+70	%s  ·  %.0f s
+71	Origen
+72	URL del catálogo (…/resolve/main/)
+73	Chip %s · compatible (Hexagon V69)
+74	Chip %s · probado solo en Snapdragon 8 Gen 1 / 8+ Gen 1
+75	Libre %.1f GB
+76	Cargando catálogo…
+77	Catálogo no disponible: %s
+78	~%d s a 512×768
+79	%s GB
+80	Por %s
+81	Eliminar
+82	Descargar  %s GB
+83	El catálogo está vacío
+84	El primer modelo también descarga los archivos compartidos (%s GB): codificador de texto y VAE, una sola vez.
+85	No hay espacio suficiente: se necesitan %s GB
+86	Conectando…
+87	%s / %s GB  ·  %s
+88	Cancelado: los archivos se conservan, puedes reanudar
+89	Error: %s
+90	Descargas de modelos
+91	Descargando archivos del modelo…
+92	Por qué siempre 4 pasos
+93	Los modelos están destilados (turbo) para exactamente 4 pasos y el calendario de ruido está integrado en el motor. Con menos pasos la imagen sale borrosa y con más no mejora, solo tarda más, por eso no hay ajuste de pasos.
+94	Qué tamaños funcionan
+95	El ancho y el alto son múltiplos de 16, el número de parches (ancho/16 × alto/16) es divisible por 32 y como máximo 6144. Ejemplos: 512×768, 640×640, 1024×1024, 960×1536. El botón ⇄ cambia entre vertical y horizontal. Los tamaños grandes tardan más y se decodifican por teselas.
+96	Seed
+97	-1 es aleatoria cada vez. Un número repite la misma imagen con la misma descripción, tamaño y modelo. La seed usada aparece bajo la imagen y en el historial.
+98	Por qué los primeros pasos son más rápidos
+99	Los dos primeros pasos se ejecutan a resolución reducida (composición general) y los dos últimos a resolución completa, así se conservan los detalles. En algunos tamaños poco habituales se desactiva automáticamente.
+100	Cargar y descargar de memoria
+101	Un modelo cargado ocupa varios gigabytes de RAM. Si el teléfono va lento o has terminado, pulsa «Descargar de memoria». Se carga solo al generar (~5 s).
+102	Dónde se guardan las imágenes
+103	Solo dentro de la app. Una imagen llega a la galería del teléfono (Pictures/Anima) tras pulsar «Descargar». Las imágenes eliminadas van a la papelera y permanecen 30 días.
+104	Teléfonos compatibles
+105	Probado en Snapdragon 8 Gen 1 / 8+ Gen 1 (Hexagon V69). No requiere root. Los demás chips no son compatibles.
+106	Licencias
+107	Los modelos MiaoMiao (de MIAOKA, Civitai) están basados en Anima de CircleStone Labs y NVIDIA Cosmos. Solo uso no comercial. El autor de un modelo puede pedir que se retire del catálogo.
+108	Rápido, estilo render 3D
+109	Rápido, piel realista
+110	Mayor calidad y detalle
+111	Mayor calidad, piel realista
+112	Vertical
+113	Horizontal
+114	Cuadrado
+115	Chip %s: compatible (Hexagon V69)
+116	Chip %s: no compatible, se necesita un Snapdragon 8 Gen 1 / 8+ Gen 1
+117	RAM %.1f GB: suficiente
+118	RAM %.1f GB: poca, se necesitan 8 GB o más
+119	Espacio libre %.1f GB: suficiente
+120	Espacio libre %.1f GB: poco, un modelo necesita hasta 5,4 GB
+121	Plantillas
+122	El chip %s no es compatible
+123	El teléfono está caliente: velocidad reducida
+124	El ahorro de batería ralentiza la NPU
+125	Batería baja (%d%%)
+126	Este archivo no tiene ajustes de generación
+127	Ajustes cargados desde el archivo
+128	Cargar ajustes desde un PNG
+129	Ajustes
+130	Guardar la descripción actual
+131	Guardadas
+132	Recientes
+133	Generar ×%d  ·  ~%d s
+134	Deteniendo…
+135	Detener
+136	El teléfono está muy caliente: la generación será lenta
+137	Detenido
+138	Imágenes terminadas
+139	Listo: %d imágenes
+140	La imagen está lista
+141	Seguir el sistema
+142	Claro
+143	Oscuro
+144	Tema
+145	Cargar el modelo al iniciar
+146	La primera imagen es más rápida, pero el modelo ocupa RAM
+147	Nunca
+148	%d min
+149	Descargar de memoria al estar inactivo
+150	Libera RAM cuando llevas un rato sin generar nada
+151	Mantener la pantalla encendida al generar
+152	Etiquetas de calidad antes de la descripción
+153	Restablecer valores
+154	Bienvenido
+155	Genera imágenes en tu teléfono, sin internet y sin root: la red neuronal funciona en la NPU del Snapdragon.
+156	Tu teléfono
+157	Conviene saber
+158	Más tarde
+159	Descargar en un chip no compatible es bajo tu propio riesgo: lo más probable es que la app no funcione.
+160	El chip %s no es compatible: los modelos están hechos para Snapdragon 8 Gen 1 / 8+ Gen 1. ¿Descargar de todos modos?
+161	Generación
+162	Generando una imagen…
+163	Por qué no hay prompt negativo
+164	Los modelos turbo funcionan sin CFG (scale 1), así que un prompt negativo no cambiaría nada y por eso no hay campo. Simplemente no escribas en la descripción lo que no quieras.
+165	Etiquetas de calidad y sugerencias
+166	Las etiquetas de calidad se añaden antes de tu descripción automáticamente (cámbialas en Ajustes). Mientras escribes aparecen sugerencias de etiquetas de Danbooru, y el botón Plantillas guarda descripciones guardadas y recientes.
+167	Velocidad: unos 7 segundos por imagen de 512×768 (modelo 2B) y 12 segundos (2.9B).
+168	Siempre 4 pasos y sin prompt negativo: así funcionan los modelos turbo.
+169	Las imágenes se quedan dentro de la app y llegan a la galería solo tras «Descargar».
+170	Acerca de
+171	Chip %s · Android %s
+172	Enviar el registro
+173	Autores y enlaces
+174	Licencias de los componentes
+175	, experimental
+176	Chip %s: compatible (%s)
+177	Demasiado grande: máximo 6144 parches (p. ej. 1536×1024)
+178	Compatible: rango %d, %d de 42 bloques
+179	Rango alto: al fusionarlo con el adaptador turbo se pueden perder detalles finos
+180	La parte del codificador de texto no se aplica
+181	Se omiten algunos tensores adicionales
+182	Este LoRA es para otro modelo (FLUX, SDXL o similar). No sirve para MOSS-Image.
+183	Este archivo no parece un LoRA de MOSS-Image: faltan las capas esperadas (layers.N.proj.*).
+184	El archivo solo tiene pesos LoRA del codificador de texto. Aún no son compatibles.
+185	Los tamaños de capa no coinciden con MOSS-Image (%s). Probablemente es un LoRA para otra versión del modelo.
+186	El rango es demasiado grande (%s). Admitido: de 1 a 128.
+187	El LoRA tiene bloques que MOSS-Image no tiene (%s).
+188	Formato de pesos no admitido: se necesita F32, F16 o BF16.
+189	No se puede leer el archivo (%s). Se necesita un archivo .safetensors.
+190	Error de comprobación: %s %s
+191	Demasiado grande: máximo 4608 parches (p. ej. 1152×1024)
+192	LORA  ·  opcional
+193	ninguno
+194	Elegir
+195	Intensidad
+196	EDITAR UNA FOTO  ·  opcional
+197	Foto %d×%d. El prompt indica qué cambiar, p. ej. «haz el cielo un atardecer».
+198	Elige una foto para cambiarla con el prompt. Sin foto, el modelo simplemente dibuja una imagen.
+199	No se puede abrir la foto: %s
+200	Un archivo .safetensors para MOSS-Image: se comprueba en cuanto lo eliges
+201	Comprobando el archivo…
+202	el archivo pesa más de 1 GB
+203	No se puede leer el archivo: %s
+204	El LoRA «%s» no sirve
+205	Qwen-Image: el codificador de texto, el DiT y el VAE se ejecutan en la NPU; los pesos se leen del almacenamiento para cada imagen
+206	MOSS-Image: el codificador de texto, el DiT y el VAE se ejecutan en la NPU; los pesos se leen del almacenamiento para cada imagen
+207	Tokenizando…
+208	Preparando el LoRA… %d/%d
+209	No se pudo preparar el LoRA: %s
+210	Preparando el texto…
+211	Codificando el texto en la NPU…
+212	Error de generación: %s (registro files/moss/moss.log)
+213	Preparando la foto…
+214	La foto y el resultado juntos son demasiado grandes: elige un tamaño menor
+215	Paso 1/4 (leyendo la foto)
+216	Analizando la foto en la NPU…
+217	Error de generación: %s (registro files/qwen/qwen.log)
+218	Etiquetas de calidad antes del prompt (modelos Anima)
+219	Chip %s · compatible (%s)
+220	Este teléfono tiene %.1f GB de RAM: se recomiendan 12 GB para este modelo. ¿Descargar de todos modos?
+221	Avisos de QNN (componentes de terceros)
+222	Avisos de Qwen-Image (cambios realizados)
+223	Avisos de MOSS-Image (cambios realizados)
+224	Cerrar
+225	Etiquetas de calidad: solo Anima
+226	Las etiquetas de calidad de Ajustes se añaden solo a los prompts de modelos Anima. MOSS-Image no las recibe, y el ajuste se oculta mientras MOSS-Image está seleccionado.
+227	MOSS-Image
+228	MOSS-Image 5B (Apache-2.0) es un segundo modelo, más grande: describe las imágenes con frases normales, no con etiquetas. El codificador de texto, el transformer y el decodificador se ejecutan en la NPU. Necesita unos 14 GB de almacenamiento y se probó en un teléfono con 12 GB de RAM. Sus pesos se leen del almacenamiento para cada imagen: unos 30 s para 512×768, unos 80 s para 1 Mpx. No hay nada que precargar.
+229	Tamaños de MOSS-Image
+230	Vale cualquier tamaño: ambos lados son múltiplos de 16, de al menos 256, con un máximo de 6144 parches (ancho/16 × alto/16), por ejemplo 1536×1024. El adaptador de 4 pasos se entrenó con unos 1 Mpx (1024×1024, 832×1216…), pero los tamaños menores también funcionan. Los tamaños sin decodificador listo se decodifican por teselas, así que el tono puede variar ligeramente.
+231	LoRA para MOSS-Image
+232	Elige tu propio archivo .safetensors hecho para MOSS-Image (los LoRA de FLUX, SDXL y otros modelos no sirven). Se comprueba en cuanto lo eliges y, si no encaja, la app dice por qué. Intensidad 1,00 es el ajuste del autor: menos es más débil, más es más fuerte. La primera imagen con un LoRA o intensidad nuevos tarda unos 15 s en prepararlo (archivos temporales de unos 300 MB). El uso de un LoRA está sujeto a la licencia de su autor.
+233	Qwen-Image 2.1
+234	Qwen-Image 2.1 Turbo (equipo Qwen) con el adaptador Lightning de 4 pasos (LightX2V): dibuja texto legible en las imágenes y sigue prompts largos escritos como frases normales. El codificador de texto, el ViT, el transformer y el VAE se ejecutan en la NPU; necesita unos 14 GB de almacenamiento y se recomienda un teléfono con 12 GB de RAM. Solo uso no comercial (Qwen Research License).
+235	Edición de fotos
+236	Elige una foto en el bloque Editar una foto y escribe qué cambiar: «haz el cielo un atardecer», «quita a la persona de la derecha». El resultado se crea a partir de tu foto y el prompt; el tamaño de salida sigue la forma de la foto y la foto se reduce a unos 0,4 Mpx. Si el primer intento no es lo que querías, prueba otra semilla. Sin foto, el modelo dibuja desde cero. Editar tarda aproximadamente 1,3 veces lo que generar sin más.
+237	Tamaños de Qwen-Image
+238	Ambos lados son múltiplos de 16, el número de parches (ancho/16 × alto/16) es divisible entre 32 y de como máximo 4608, por ejemplo 1024×1024 o 768×1152. Al editar, la foto y el resultado juntos deben quedar dentro de unos 6800 parches.
+239	Licencias de MOSS-Image
+240	MOSS-Image (OpenMOSS), Qwen3.5-9B (equipo Qwen), el adaptador rapid-moss (darask0, lodestones), el decodificador pequeño de FLUX.2 (Black Forest Labs) y las cuantizaciones de Unsloth están todos bajo la Apache License 2.0. Los archivos son copias convertidas para la NPU; los cambios figuran en los avisos de abajo. Los textos de las licencias están al final, en Licencias de los componentes.
+241	Modo de poca memoria (más lento)
+242	Los pesos del modelo se leen del almacenamiento para cada imagen en lugar de quedarse en la RAM. Hace falta en teléfonos con 8 GB de RAM, no en los de 12 GB.
+243	  ·  app %.1f GB
+244	Demasiado grande: máximo 6144 parches (1536×1024)
+246	Compatible: rango %d, %d de %d bloques
+247	Esta LoRA es para otro modelo (FLUX, SDXL o similar). No sirve para Anima.
+248	Este archivo no parece una LoRA de Anima: faltan las capas esperadas (blocks.N.*).
+249	Los tamaños de las capas no coinciden con Anima (%s). Probablemente es una LoRA para otra versión del modelo.
+250	La LoRA tiene bloques que Anima no tiene (%s).
+251	Todos los modelos
+253	Temperatura  batería %.1f °C
+254	  ·  margen antes de la limitación %d%%
+255	Imagen %d  ·  %d×%d
+256	+ Otra imagen (%d de %d)
+257	Imágenes: %d. Refiérete a ellas en el prompt: «imagen 1», «imagen 2», p. ej. «el personaje de la imagen 1 está en la escena de la imagen 2».
+258	Un archivo .safetensors para Anima: se comprueba en cuanto lo eliges
+259	Mage-Flow-Edit: el codificador de texto, el DiT y el VAE funcionan en la NPU; los pesos se leen del almacenamiento para cada imagen
+260	Sin memoria
+261	Al teléfono se le acabó la memoria, así que la generación se detuvo para que no se cierre la app. Cierra otras apps o elige un tamaño menor (y una foto más pequeña para editar) e inténtalo de nuevo.
+262	⏹ Detener
+271	Poca memoria libre (%d MB): cierra otras apps o la generación puede detenerse
+272	Detenido: sin memoria
+273	Cargando la LoRA…
+274	Para editar, el tamaño es como máximo 1024×768
+275	El prompt es demasiado largo para este tamaño: acórtalo o elige un tamaño menor
+276	Error de generación: %s (registro files/mage/mage.log)
+279	Modelo base (sin turbo)
+280	Dos pasadas de red por paso (CFG): una imagen tarda de 10 a 15 veces más que con los modelos turbo.
+281	Pasos
+282	Prompt negativo
+283	Avisos de Mage-Flow (cambios realizados)
+284	LoRA para Anima
+286	Mage-Flow-Edit
+287	Mage-Flow-Edit-Turbo (Microsoft, 4B, licencia MIT) dibuja imágenes y edita fotos con un prompt en 4 pasos, unos 12 segundos por imagen. El codificador de texto, el ViT, el transformer y el VAE funcionan todos en la NPU; la descarga es de unos 8,7 GB. Para editar una foto, elígela en el bloque «Editar una foto» y describe qué cambiar.
+288	Tamaños de Mage-Flow
+289	Ambos lados son múltiplos de 16 y el número de parches (ancho/16 × alto/16) es divisible por 32. Para una imagen: máximo 6144 parches, por ejemplo 1536×1024. Para editar: máximo 3200 parches, por ejemplo 1024×768, porque la foto también participa en el cálculo.
+290	Hoy
+291	Ayer
+292	Menú
+293	Prompt
+294	Imágenes para editar
+295	Tamaño
+296	Intercambiar
+297	Aleatorio
+298	Seed  (−1 = aleatorio)
+299	Imágenes por ejecución
+300	Fuerza de la LoRA turbo
+301	Imagen 1  ·  %d×%d
+302	Foto  ·  %d×%d
+303	Imagen 1
+304	Foto
+305	Reemplazar
+306	Imagen %d
+307	Refiérete a las imágenes en el prompt: «imagen 1», «imagen 2», p. ej. «el personaje de la imagen 1 está en la escena de la imagen 2».
+308	El prompt dice qué cambiar, p. ej. «pon el cielo al atardecer».
+309	el archivo pesa más de 2 GB
+310	¿Para qué sampler está hecha esta LoRA?
+311	4 pasos (como rapid-moss)
+312	8 pasos (como DMD, necesita 8 step)
+313	8 pasos necesitan el complemento MOSS 8 step
+314	4 pasos (como Lightning)
+315	8 pasos (como Turbo simple)
+316	Pasos (%d–%d, por defecto %d)
+317	Introduce un número de %d a %d
+318	Valor personalizado…
+319	Introduce un número de 1 a 20
+320	Catálogo de modelos
+321	Ninguna
+322	Elegir un archivo…
+323	LoRA turbo
+324	~%d s
+325	4 pasos · sin CFG · una imagen en segundos
+326	20–30 pasos · CFG y prompt negativo
+327	descripciones en frases normales, texto en las imágenes
+328	edición de fotos, hasta 3 imágenes
+329	4 pasos · edición de fotos
+330	Demasiado grande: máximo 65536 parches (p. ej. 4096×4096)
+331	Tokens: %d / %d
+332	  ·  negativo: %d
+333	  ·  demasiado largo
+334	Cargado en la NPU, la generación empieza al instante
+335	Descargado · se carga solo al generar (~5 s)
+336	Prompt demasiado largo: %d tokens, el límite es %d. Acórtalo.
+337	Preparando la LoRA… (una vez para este conjunto)
+338	Preparando la LoRA turbo…
+339	Negro (AMOLED)
+340	Color de acento del sistema
+341	Tomado del fondo de pantalla (Android 12 y posterior)
+342	Compatible: rango %d, %d de 32 bloques, %d capas del host
+343	Esta LoRA es para otro modelo. No sirve para Qwen-Image.
+344	Este archivo no parece una LoRA de Qwen-Image: faltan las capas esperadas (transformer_blocks).
+345	Los tamaños de las capas no coinciden con Qwen-Image (%s).
+346	El rango es demasiado grande (%s). Se admite hasta 128.
+347	Las capas gate/proj admiten un rango de hasta 64 (%s).
+348	La LoRA tiene bloques que Qwen-Image no tiene (%s).
+349	Buscar por nombre o autor…
+350	Instalados
+351	Cabe en este teléfono
+352	Modelos en el teléfono: %s GB  ·  libres %.1f GB
+353	Versión antigua
+354	%d de %d instalados
+355	No se encontró nada
+356	El primer modelo Anima también descarga los archivos comunes (%s GB): codificador de texto y VAE, una sola vez.
+357	parcial
+358	GB
+359	Instala primero MOSS-Image
+360	Pasos y la LoRA turbo
+361	Solo se descargan modelos base. La velocidad viene de una LoRA turbo aparte: elige su archivo (.safetensors) en la fila bajo el modelo; sirve cualquier LoRA hecha para ese modelo, por ejemplo Lightning para Qwen, DMD de 8 pasos para MOSS-Image, Turbo v1.1 para Anima. El número de pasos se fija a mano en el bloque «Pasos»: usa el que la LoRA espera (normalmente 4 u 8). Sin LoRA turbo hacen falta más pasos (en Anima además se usa CFG). Menos pasos de los que espera la LoRA dan una imagen borrosa; más solo cuestan tiempo. La fuerza de la LoRA turbo tiene un control deslizante.
+362	El campo de prompt negativo se muestra en los modelos base de Anima sin LoRA turbo, donde se usa CFG. Con una LoRA turbo el CFG está apagado (escala 1), un prompt negativo no cambiaría nada y el campo se oculta. Simplemente no escribas en el prompt lo que no quieres.
+363	MOSS-Image 5B (Apache-2.0) es un segundo modelo, más grande: describe las imágenes con frases normales, no con etiquetas. El codificador de texto, el transformer y el decodificador funcionan todos en la NPU. Necesita unos 14 GB de almacenamiento y se probó en un teléfono con 12 GB de RAM. Los pesos se leen del almacenamiento para cada imagen: unos 30 s para 512×768, unos 80 s para 1 Mpx. No hay nada que precargar. Para 4 u 8 pasos elige un archivo de LoRA turbo (rapid-moss: 4 pasos, el DMD de 8 pasos de lodestones: 8 pasos) y pon el mismo número de pasos.
+364	Sirve cualquier tamaño: ambos lados son múltiplos de 16, como mínimo 256, como máximo 6144 parches (ancho/16 × alto/16), por ejemplo 1536×1024. Los adaptadores turbo se entrenaron con unos 1 Mpx (1024×1024, 832×1216…), pero también funcionan tamaños menores. Los tamaños sin decodificador preparado se decodifican por teselas, así que el tono puede variar un poco.
+365	Elige tu propio archivo .safetensors hecho para Anima (formatos kohya, diffusers/PEFT, LoKr y LoHa; 28 o 40 bloques). Se comprueba en cuanto lo eliges. La fuerza 1,00 es el ajuste del autor. Se pueden usar a la vez una LoRA turbo y una normal: se integran en los pesos en una sola pasada. Esto ocurre al cargar: la primera imagen con un conjunto nuevo (o una fuerza nueva) espera unos 12–13 s, con el estado «Preparando la LoRA…». Los pesos integrados se guardan como bloques de 8 bits (unos 2 GB de almacenamiento) solo para el último conjunto: volver a un conjunto anterior cuesta esos segundos otra vez. La parte de codificador de texto de una LoRA no se aplica.
+366	Elige tu propio archivo .safetensors hecho para MOSS-Image (las LoRA para FLUX, SDXL y otros modelos no sirven). Se comprueba en cuanto lo eliges y, si no sirve, la app dice por qué. La fuerza 1,00 es el ajuste del autor: menos es más débil, más es más fuerte. La primera imagen con una LoRA o fuerza nueva tarda unos 15 s en prepararla (archivos temporales de unos 300 MB). Las ranuras admiten una LoRA de rango hasta 128; una LoRA sustituye la ranura turbo. El uso de una LoRA está sujeto a la licencia de su autor.
+367	Qwen-Image-2.1-Turbo
+368	Qwen-Image 2.1 Turbo (equipo Qwen) dibuja texto legible en las imágenes y sigue prompts largos escritos en frases normales. Para 4 pasos elige un archivo de LoRA turbo (por ejemplo Lightning de LightX2V) en la fila bajo el modelo; prepararla lleva segundos y se guarda en una caché pequeña (unos 16 MB). El codificador de texto, el ViT, el transformer y el VAE funcionan todos en la NPU; necesita unos 14 GB de almacenamiento y se recomienda un teléfono con 12 GB de RAM. Solo para uso no comercial (Qwen Research License).
+369	No hay espacio suficiente para una copia del archivo
+370	Copiando el archivo…
+371	El archivo no sirve: %s
+372	Normal (20 pasos, CFG y prompt negativo; se puede añadir una LoRA Turbo como archivo)
+373	Turbo ya destilado (4 pasos, sin CFG)
+374	Un archivo BF16 / FP16 / FP32, bloques: %d (%s). Necesita %.1f GB libres, alrededor de un minuto.
+375	Qué elegir.\n• Normal (base): un checkpoint sin aceleración, tal como lo publicó el autor (en Civitai: base, v1.x, etc.). Funciona con 20–30 pasos y CFG 3–5 para la mejor calidad; para acelerarlo, añade un archivo LoRA Turbo en los ajustes de la imagen.\n• Turbo: el nombre o la descripción del autor dice turbo, 4 step o distilled, es decir, la aceleración ya está fusionada en los pesos. Funciona con 4 pasos sin CFG y es el más rápido.\n¿No estás seguro? Elige Normal: un checkpoint Turbo también funciona ahí, solo verás campos adicionales (CFG, prompt negativo).
+376	Checkpoint propio de Anima
+377	Convertir
+378	Se necesitan los archivos base
+379	Todos los modelos Anima necesitan los archivos comunes: el codificador de texto y el VAE (unos %.1f GB). ¿Descargarlos ahora y continuar?
+380	Archivos base de Anima
+381	Ya existe un modelo con este nombre: bórralo o usa otro nombre
+382	No hay suficiente espacio libre
+383	Convirtiendo…
+384	Bloque %s de %s
+385	Listo: el modelo se ha añadido
+386	Error: %s
+387	Sampler
+388	por defecto
+389	Scheduler
+390	＋ Checkpoint propio de Anima (BF16/FP16)
+391	Ninguna · 6 pasos
+392	33B · 6 pasos · imágenes desde 1 MP, minutos por imagen
+393	Falló la generación: %s (registro files/h3/h3.log)
+394	En la cola: %d
+395	Introduce un número
+396	＋ Checkpoint propio de Anima (.safetensors, BF16/FP16)
+397	Modelos propios: todavía ninguno. El botón «＋ Checkpoint propio de Anima» de arriba convierte un archivo .safetensors directamente en el teléfono.
+398	Modelos propios (%d)  %s
+399	%s · %d bloques · %s GB en el teléfono\nid: %s
+400	normal
+401	¿Eliminar «%s»? Los archivos del modelo se borran del teléfono (el checkpoint original no se toca).
+402	El ancho y el alto deben ser múltiplos de 32
+403	El número de tokens (%d) debe ser divisible por 32, por ejemplo 512×512, 768×1024, 1024×1024
+404	Demasiado grande: 4096 tokens como máximo (2048×2048)
+245	El prompt es demasiado largo para mejorarlo
+252	✨ Mejorar
+263	↶ Deshacer
+264	Mejora del prompt
+265	El modelo Qwen3-4B para mejorar prompts no está instalado (carpeta files/llm: te/, tok_*.txt).
+266	Mejorando el prompt…
+267	Mejorando el prompt… (hasta un minuto)
+268	Mejorando: %s
+269	No se pudo mejorar el prompt (registro files/llm/llm.log)
+270	Prompt mejorado
+277	Mejorar prompts en la NPU (más lento)
+278	De forma predeterminada Qwen3-4B se ejecuta en la CPU: unos 5 tokens por segundo. En la NPU son unos 1,3 tokens por segundo, pero la CPU queda libre.
+285	Elige tu propio archivo .safetensors hecho para Anima (formatos kohya, diffusers/PEFT, LoKr y LoHa; 28 o 40 bloques). Se comprueba en cuanto lo eliges. La fuerza 1.00 es el ajuste del autor. La LoRA se fusiona con los pesos del modelo al cargarlo, así que la primera imagen con una LoRA nueva (o una fuerza nueva) tarda de 10 a 15 segundos más; los pesos fusionados se guardan como bloques de 8 bits (unos 2 GB de almacenamiento para la última LoRA). La parte del codificador de texto de una LoRA no se aplica.
+405	＋ Añadir
+406	Quitar
+407	¿Quitar «%s» de la lista?
+408	Tus propios archivos .safetensors para Anima (kohya, diffusers/PEFT, LoKr, LoHa): añade tantos como necesites, cada uno con su interruptor y su fuerza. Se fusionan con el modelo al cargarlo, así que la primera imagen con un conjunto nuevo tarda de 10 a 15 segundos más.
+409	Activas: %d de %d. Un conjunto o una fuerza nuevos hacen la primera imagen de 10 a 15 segundos más lenta.
+410	Renombrar
+411	Nombre de la LoRA
+412	Guardar metadatos en la imagen
+413	El prompt, la semilla y el modelo se escriben en el PNG para poder restaurar los ajustes a partir de él. Desactivado: el archivo queda limpio (útil antes de compartir); los detalles se conservan en la galería de la aplicación.
+414	  ·  negativo: %d / %d
+415	Tamaños ▾
+416	hasta 0,5 MP
+417	≈ 1 MP
+418	≈ 2 MP
+419	3+ MP
+420	Cualquier tamaño
+421	Ningún tamaño coincide con estos filtros
+422	MP
+423	＋ Checkpoint propio de Anima (BF16/FP16/FP32)
+424	＋ Checkpoint propio de Anima (.safetensors, BF16/FP16/FP32)
+425	Nombre del modelo
+426	Restablecer
+427	Actualización de los archivos compartidos
+428	El codificador de texto y el VAE del catálogo han cambiado (%s GB). La actualización corrige, por ejemplo, el ruido en la segunda imagen con un prompt largo. Los modelos no cambian.
+429	Actualizar  %s GB
+430	Cancelado: puedes reanudar
+431	Archivos compartidos actualizados
+432	Cuántos pasos de eliminación de ruido da el modelo. Más pasos: más detalle pero una imagen más lenta, y solo hasta cierto punto. Usa el número recomendado para el modelo: los modelos base de Anima suelen necesitar 20–30, los Turbo y Lightning 4–8. Un número naranja indica que cambiaste el valor recomendado.
+433	Qué tan estrictamente sigue la imagen al prompt. Más alto: más cerca de la descripción pero con más contraste y artefactos; más bajo: más libre y suave. Los modelos base funcionan bien con 3–5 aproximadamente; los Turbo usan 1. Un valor superior a 1 ralentiza cada paso porque el modelo calcula dos veces (con y sin prompt), y solo entonces se usa el prompt negativo.
+434	El algoritmo con el que el modelo va del ruido a la imagen. Distintos samplers dan un aspecto y una velocidad ligeramente distintos. euler es la opción segura por defecto, euler_a y las variantes dpm++ añaden más variación, lcm es para modelos hechos para muy pocos pasos.
+435	Cómo se reparten los pasos entre los niveles de ruido. «Por defecto» usa lo que el sampler suele tomar. karras y exponential dedican más pasos a los detalles finos, simple y sgm_uniform los reparten por igual. Si dudas, déjalo por defecto.
+436	El número que fija el ruido aleatorio del que parte la imagen. La misma semilla con el mismo prompt y ajustes da la misma imagen. −1 elige una nueva al azar cada vez; escribe un número para repetir o afinar un resultado.
+437	Cuántos pasos de eliminación de ruido da el modelo. Más pasos: más detalle pero una imagen más lenta, y solo hasta cierto punto. Usa el número recomendado para el modelo: los modelos rápidos (Turbo, Lightning) necesitan unos 4–8 pasos, los normales 20–30. Un número naranja indica que cambiaste el valor recomendado.
+438	Qué tan estrictamente sigue la imagen al prompt. Más alto: más cerca de la descripción pero con más contraste y artefactos; más bajo: más libre y suave. Los modelos normales funcionan bien con 3–5 aproximadamente; los rápidos (Turbo) usan 1. Un valor superior a 1 ralentiza cada paso porque el modelo calcula dos veces (con y sin prompt), y solo entonces se usa el prompt negativo.
+439	Un LoRA es un archivo .safetensors pequeño que cambia el estilo de un modelo o le enseña un personaje, un objeto o un aspecto. Solo sirven archivos entrenados para el mismo modelo (un LoRA hecho para otro modelo no funcionará). Añade los que necesites: cada uno tiene su propio interruptor e intensidad (1.00 es el ajuste del autor, más bajo es más débil, más alto más fuerte). Un LoRA se fusiona con el modelo al cargarlo, así que la primera imagen con un conjunto o intensidad nuevos tarda un poco más. El uso de un LoRA está sujeto a la licencia de su autor.
+440	Plantillas de prompt
+441	Plantillas de prompt negativo
+442	Guardar el prompt negativo actual
+443	Borrar todo
+444	¿Borrar el historial de prompts? Las imágenes de la galería se conservan.
+445	Empaquetar todo
+446	Nada que empaquetar
+447	Empaquetando %d de %d…
+448	El archivo se guardó en Descargas: %d imágenes, %.1f MB
+449	Nombre del archivo
+450	Se guardará en: %s (.zip)
+451	Empaquetar
+452	El archivo se guardó: %d imágenes, %.1f MB
+453	Descargas
+454	Almacenamiento interno
+455	Dónde guardar los archivos
+456	Elegir una carpeta…
+457	No se pudo abrir la imagen: %s
+458	Fondo de pantalla
+459	Propio
+460	Elegir una imagen…
+461	Quitar el fondo
+462	Transparencia de los bloques
+463	Oscurecimiento del fondo
+464	Pellizca para ampliar, arrastra para mover
+465	Posición y escala
+466	Cargado
+467	Descargado
+468	El modelo se distribuye bajo la MiniMax-H3-Image Community License Agreement (el texto de la licencia se descarga con los archivos). No debe usarse en Estados Unidos, la Unión Europea, el Reino Unido ni Corea del Sur, y sus resultados no deben usarse para mejorar otros modelos de IA. Tamaño: %s GB. ¿Descargar?
+469	Aceptar y descargar
+470	Los tokens por fotograma (%d) deben ser divisibles entre 32, p. ej. 512×512, 1024×576, 768×768
+471	Vídeo demasiado grande: reduce el tamaño o el número de fotogramas
+472	El número de parches (%d) debe ser divisible entre 32, p. ej. 512×512, 768×1024, 1024×1024
+473	La imagen es demasiado grande para ampliarla
+474	Demasiado grande para ×4: elige ×2
+475	El número de tokens (%d) debe ser divisible entre 32, p. ej. 512×384, 384×512, 512×512
+476	No se puede reproducir el vídeo
+477	Ya hay una ampliación en curso
+478	×4 · foto
+479	×4 · anime
+480	×2 · foto
+481	×2 · anime
+482	Ampliar (Real-ESRGAN, NPU)
+483	Se necesita una descarga
+484	La red de ampliación (%s, %d MB) se descarga una vez desde Hugging Face. Licencia de Real-ESRGAN: BSD-3.
+485	anime
+486	foto
+487	Descargando…
+488	Error de descarga: %s
+489	Ampliando…
+490	Error al ampliar: %s
+491	Listo: una imagen nueva en la galería
+492	%d fps
+493	%d fotogramas (%.1f s a %d fps)
+494	Velocidad de fotogramas
+495	Fotogramas
+496	Cuántos pasos de eliminación de ruido da el modelo. Más pasos: más detalle, pero una imagen más lenta, y solo hasta cierto punto. Usa el número recomendado para el modelo: los modelos rápidos (Turbo, Lightning) necesitan unos 4–8 pasos, los normales 20–30.
+497	Duración del clip (la lista depende del modelo: LTX 17–97 fotogramas, Ref2VA 22–90). Los clips más largos hacen cada paso más lento (la atención crece con el número de fotogramas) y la decodificación más larga, y limitan el tamaño de imagen que cabe en memoria.
+498	Fotogramas por segundo del MP4 final. Solo cambia la velocidad de reproducción: el modelo se entrenó a 24 fps, así que 24–25 se ve lo más natural y los valores menores dan cámara lenta.
+499	La foto es una referencia: la persona, el animal o el objeto que aparece en ella aparece en el vídeo; di en la descripción qué ocurre y cómo se mueve la cámara. El entorno sale de la descripción.
+500	Elige una foto de referencia (opcional): el sujeto de la foto aparece en el vídeo. Sin ella el vídeo se crea solo a partir de la descripción.
+501	La foto se convierte en el primer fotograma del vídeo; di en la descripción qué ocurre y cómo se mueve la cámara.
+502	Elige una foto para darle vida (imagen a vídeo). Sin foto el vídeo se crea solo a partir de la descripción.
+503	33B · 4 pasos · vídeo a partir de una descripción y una foto de referencia, sin sonido
+504	22B · 8 pasos · vídeo de 17 fotogramas, sin sonido
+505	5.6B · 16 pasos · fotorrealismo, texto en las imágenes
+506	Crear vídeo  ·  ~%d s
+507	Error de generación: %s (registro files/klein/klein.log)
+508	Decodificando el vídeo…
+509	Falta el archivo del codificador de imágenes (files/ltx/vae/etile.bin): imagen a vídeo no está disponible
+510	Guardando el vídeo…
+511	Error de generación: %s (registro files/ltx/ltx.log)
+512	Decodificando el vídeo %d/%d…
+513	Falta el archivo del codificador de imágenes (files/r2v/enc/henc.bin): la foto de referencia no está disponible
+514	Error de generación: %s (registro files/r2v/r2v.log)
+515	Ampliador
+516	Amplía una imagen terminada en la NPU. El botón está en el visor de imágenes. BSD-3  ·  Xintao Wang et al.
+517	Anime
+518	%s / %s GB
+519	El modelo se distribuye bajo la FLUX Kommunity License (Black Forest Labs; el texto de la licencia se descarga con los archivos). El uso es no comercial (el uso comercial solo según los términos de la licencia) y sus resultados no deben usarse para entrenar ni mejorar otros modelos de IA. Tamaño: %s GB. ¿Descargar?
+520	El modelo se distribuye bajo la LTX-2 Community License Agreement (Lightricks; el texto de la licencia se descarga con los archivos): gratis para organizaciones con ingresos anuales inferiores a 10 millones de USD, y se aplican las restricciones de uso de la licencia. El codificador de texto Gemma (Google) se usa bajo los términos de Gemma. Tamaño: %s GB. ¿Descargar?
+521	Avisos de FLUX.3 Klein (cambios realizados)
+522	Avisos de LTX-2.5 (cambios realizados)
+523	LTX-2.5 Video
+525	MiniMax H3 Ref2VA Video
+526	MiniMax-H3 Ref2VA (33B) crea un vídeo a partir de una descripción y, opcionalmente, una foto de referencia: la persona, el animal o el objeto de la foto aparece en el vídeo, mientras que el entorno y el movimiento salen de la descripción. 22–90 fotogramas, 4 pasos (LoRA turbo destilada, sin CFG), sin sonido. Los archivos (files/r2v) se colocan a mano, el codificador de texto se comparte con MiniMax-H3-Image (files/h3/te). Licencia MiniMax H3 Community: no para EE. UU., la UE, el Reino Unido ni Corea.
+527	Tamaños de Ref2VA
+528	Ambos lados son múltiplos de 32, al menos 256; los tokens por fotograma (ancho/32 × alto/32) deben ser divisibles entre 32, p. ej. 512×512, 768×512, 1024×576, 768×768, 1024×1024. Como máximo 16000 tokens en total (fotogramas latentes × tokens por fotograma): 1024×576 da 56 fotogramas en ~20 minutos, 512×512 da 22 fotogramas en ~5 minutos. La duración y el tamaño del clip cambian el tiempo casi de forma cuadrática.
+529	Tamaños de LTX
+530	Ambos lados son múltiplos de 32, al menos 256; el número de tokens 3 × (ancho/32) × (alto/32) debe ser divisible entre 32, por ejemplo 512×384, 384×512, 512×512, 768×512, 768×768. Escribe la descripción con detalle y en inglés: quién, qué hace, la luz, la cámara.
+531	FLUX.3 Image Klein
+533	Tamaños de Klein
+534	Ambos lados son múltiplos de 16, el número de parches (ancho/16 × alto/16) es divisible entre 32 y como máximo 6144 (por ejemplo 1536×1024), al menos 256 por lado. Escribe la descripción con detalle, como un párrafo continuo.
+535	LTX-2.5 (Lightricks, 22B, destilado) crea un vídeo corto a partir de una descripción: 17–97 fotogramas (17 por defecto), la velocidad de fotogramas del MP4 a tu elección, sin sonido. El codificador de texto Gemma, los 48 bloques DiT (8 pasos, sin CFG) y el VAE se ejecutan en la NPU; un clip completo tarda alrededor de minuto y medio. El modelo está en el catálogo de descargas (unos 31 GB; LTX-2 Community License). El resultado es un MP4 junto a un fotograma de vista previa en el historial (el botón ▶).
+536	FLUX.3 Image Klein (Black Forest Labs, 5.6B) es un modelo fotorrealista que sigue descripciones largas escritas en frases normales y dibuja texto. 16 pasos, sin CFG: alrededor de un minuto para 512×512, 3–4 minutos para 1024×1024. El codificador de texto, el transformador y el decodificador se ejecutan en la NPU. El modelo está en el catálogo de descargas (unos 9 GB). Licencia FLUX Kommunity: solo uso no comercial.
+537	Demasiado grande: como máximo %d parches junto con las imágenes
+538	Mage-Flow-Edit-Turbo (Microsoft, 4B, licencia MIT) dibuja imágenes y edita fotos con un prompt en 4 pasos, unos 12 segundos por imagen. El codificador de texto, el ViT, el transformer y el VAE funcionan todos en la NPU; la descarga es de unos 8,7 GB. Para editar una foto, elígela en el bloque «Editar una foto» y describe qué cambiar; puedes añadir hasta dos imágenes de referencia más y referirte a ellas en la descripción («imagen 1», «imagen 2»).
+539	Ambos lados son múltiplos de 16 y el número de parches (ancho/16 × alto/16) es divisible entre 32. El modelo trabaja por ventanas, así que no hay un límite estricto de tamaño: una imagen, o una edición con sus imágenes (cada imagen ocupa tantos parches como el resultado), puede tener hasta 24576 parches en total, por ejemplo 2048×2048 (unos 3,5 minutos) o 1024×768 con tres imágenes. Cuanto mayor es el tamaño, más tarda: el tiempo crece aproximadamente con el cuadrado del número de parches.
+524	LTX-2.5 (Lightricks, 22B, destilado) crea un vídeo corto a partir de un prompt: 17–97 fotogramas (17 por defecto), la tasa de fotogramas del MP4 a tu elección, sin sonido. El codificador de texto Gemma, los 48 bloques DiT (8 pasos, sin CFG) y el VAE se ejecutan en la NPU; un clip completo tarda aproximadamente un minuto y medio. Los archivos del modelo (unos 27 GB) se colocan a mano en files/ltx; el modelo no está en el catálogo de descargas (LTX-2 Community License). El resultado es un MP4 junto a un fotograma de vista previa en el historial (botón ▶).
+532	FLUX.3 Image Klein (Black Forest Labs, 5,6B) es un modelo fotorrealista que sigue prompts largos escritos en frases normales y dibuja texto. 16 pasos, sin CFG: aproximadamente un minuto para 512×512, 3–4 minutos para 1024×1024. El codificador de texto, el transformer y el decodificador se ejecutan en la NPU. Licencia FLUX Kommunity (solo uso no comercial), por eso el modelo se instala a mano por ahora y no está en el catálogo.
+541	Guardar en la galería
+542	Quitar de favoritos
+543	Añadir a favoritos
+544	Reutilizar (prompt y semilla)
+545	Ampliar…
+546	×2 · SeedVR2 (difusión, mejor calidad)
+547	Ampliar (NPU)
+548	El modelo SeedVR2 (unos 3,6 GB) aún no está instalado: los archivos deben estar en files/seedvr2 (pack/, vae/). La descarga desde el catálogo llegará más adelante.
+549	Preparando…
+550	Otra vez (nueva semilla)
+551	Etiquetas de una imagen
+552	Ampliar
+553	Formato para este modelo
+554	Plantilla
+555	Ejemplo 
+556	El modelo WD EVA02 Tagger v3 (SmilingWolf, Apache-2.0, %d MB, convertido para la NPU) se descarga una sola vez. Encuentra las etiquetas de Danbooru de una imagen: úsalas en el prompt para Anima. Tarda unos 3 segundos.
+557	Buscando las etiquetas…
+558	Unos 5 segundos
+559	no se encontraron etiquetas
+560	Etiquetas de la imagen
+561	Usar
+562	Añadir
+563	Prompt negativo para Turbo (NAG, experimento)
+564	Funciona con Turbo sin CFG: la atención de texto se ejecuta una vez más para el prompt negativo (su campo aparece bajo el prompt), sin una segunda pasada del modelo. Intensidad: cuánto se aleja de lo negativo. Límite (tau): evita el exceso de contraste. Mezcla (alpha): proporción del resultado NAG. Por ahora es unas dos veces más lento que Turbo normal. Para Anima 2B funciona 3 / 1,75 / 0,2.
+565	Límite tau
+566	Mezcla alpha
+567	Imagen
+568	Vídeo
+569	Imagen
+570	No elegida
+571	Elegir en el teléfono…
+572	Elegir de la galería de la app
+573	Método
+574	foto (rápido)
+575	anime (rápido)
+576	difusión, mejor calidad
+577	Escala
+578	Resultado: %d×%d
+579	No se puede abrir la imagen
+580	%d×%d
+581	imagen propia
+582	No se puede abrir: %s
+583	Elige primero una imagen
+584	%d×%d → %d×%d
+585	La galería está vacía
+586	antes
+587	después
+588	Vídeo · más fotogramas por segundo (RIFE)
+589	La NPU dibuja fotogramas nuevos entre cada par: movimiento más fluido. El sonido se conserva.
+590	Ningún vídeo elegido
+591	Elegir un vídeo…
+592	Elegir un vídeo de la galería de la app
+593	Multiplicador de fotogramas
+594	Añadir fotogramas
+595	No se puede abrir el vídeo: %s
+597	%d×%d, %d → %d fps, %d s de vídeo · unos %d min
+598	Elige primero un vídeo
+599	El vídeo es demasiado grande
+600	Ya hay algo en ejecución
+601	No se puede acceder a la lista de archivos (¿sin red?)
+602	La red RIFE v4.6 para %d×%d (%d MB, MIT) se descarga una sola vez desde Hugging Face.
+603	Fotograma %d de ~%d · %d s
+604	Fotograma %d · %d s
+605	Listo: un vídeo nuevo en la galería
+606	Etiquetas de Danbooru separadas por comas, en inglés, en minúsculas, con espacios (long hair). Orden: número de sujetos, pelo, ojos, ropa, pose, entorno, iluminación. La app añade ella misma las etiquetas de calidad.
+607	Un párrafo detallado de frases normales en inglés (60–90 palabras): quién es y cómo se ve, ropa, pose y acción, entorno, luz y color, ambiente, estilo. Pon entre comillas el texto que se debe dibujar.
+608	Edición: una instrucción corta en inglés que diga qué cambiar y qué conservar. Llama a las imágenes adicionales «picture 1», «picture 2».
+609	Un párrafo en presente, 4–8 frases en inglés: el plano, la escena y la luz, la acción (un verbo en cada frase), el personaje, el movimiento de cámara, el audio. Pon el diálogo entre comillas.
+610	Tres campos en orden, en inglés: integrated_multimodal_description (planos [Shot 1], [Shot 2] At 00:03.500…, cámara, diálogo como <d>[English] …</d> con un hablante (S1)), overall_soundscape (solo sonidos ambientales), non_diegetic_music.
+611	Con foto de referencia: seis secciones en orden (subject_definitions, summary, retention_analysis, detailed_description, overall_soundscape, non_diegetic_music); la foto es <Picture 1>. Sin foto: los tres campos de H3 (véase el ejemplo 1).
+612	La imagen es demasiado grande para SeedVR2: el resultado se limita a unos 4 megapíxeles (2048×2048)
+613	Codificando %s/%s
+614	Restaurando (DiT)…
+615	Decodificando %s/%s
+616	Más fotogramas en un vídeo (Ampliar → Vídeo)
+618	Etiquetas de una imagen (botón de foto)
+619	El botón de imagen sobre el campo del prompt elige una foto y encuentra sus etiquetas de Danbooru con el modelo WD EVA02 Tagger v3 (SmilingWolf, Apache-2.0): sustituyen al prompt o se añaden a él (para Anima). El modelo se ejecuta en la NPU, unos 3 segundos, y se descarga una sola vez (674 MB). Umbrales: etiquetas normales desde 0,35, personajes desde 0,85. No incluye clasificaciones de edad.
+620	El vídeo es mayor que 1280x768 (720p): no es compatible
+621	%d×%d: mayor que 1280x768 (720p), no es compatible
+622	En el menú → Ampliar → Vídeo la red RIFE v4.6 (hzwer, MIT) dibuja fotogramas nuevos entre cada par de fotogramas de tu clip: x2 o x4, para que el movimiento sea más fluido (de 12 a 24 o 48 fotogramas por segundo). Se ejecuta en la NPU, el sonido se conserva y el resultado va a la galería. Funcionan vídeos de hasta 1280x768 (720p); para cada tamaño se descarga una red pequeña (12–40 MB). Aproximadamente un minuto y medio para 3 segundos de vídeo HD a x4, varias veces más rápido en tamaños pequeños. Los cortes bruscos no se interpolan. El tamaño de la imagen no cambia: solo mejora la fluidez.
+623	SeedVR2 necesita una descarga: el modelo (unos 3,6 GB, Apache 2.0, convertido para la NPU) se descarga una sola vez desde Hugging Face. Mejor con Wi-Fi.
+624	No hay suficiente espacio libre: se necesitan unos %.1f GB
+625	SeedVR2: %.1f de %.1f GB
+626	Instala primero MiniMax-H3-Image: el modelo de vídeo usa su codificador de texto.
+627	El modelo se distribuye bajo la MiniMax-H3 Community License Agreement (el texto de la licencia se descarga con los archivos). No se puede usar en Estados Unidos, la Unión Europea, el Reino Unido ni Corea del Sur, y sus resultados no se pueden usar para mejorar otros modelos de IA. Tamaño: %s GB. ¿Descargar?
+628	MiniMax-H3 Ref2VA (33B) crea un vídeo a partir de un prompt y, opcionalmente, una foto de referencia: la persona, el animal o el objeto de la foto aparece en el vídeo, mientras que el entorno y el movimiento vienen del prompt. 22–90 fotogramas, 4 pasos (LoRA turbo destilada, sin CFG), sin sonido. Se descarga en la pantalla «Modelos» después de MiniMax-H3-Image: comparten el codificador de texto. Licencia MiniMax H3 Community: no para EE. UU., la UE, el Reino Unido y Corea.
+629	Un ampliador por difusión: la mejor calidad, más lento. Elígelo en la pantalla «Ampliar». Apache 2.0  ·  ByteDance Seed
+540	El vídeo es mayor que 1920x1088: no compatible
+596	%d×%d: mayor que 1920x1088, no compatible
+617	En el menú → Ampliar → Vídeo la red RIFE v4.6 (hzwer, MIT) dibuja fotogramas nuevos entre cada par de fotogramas de tu clip: x2 o x4, y el movimiento es más fluido (12 → 24 o 48 fotogramas por segundo). Funciona en la NPU, el sonido se conserva y el resultado va a la galería. Funcionan vídeos de hasta 1920x1088; para cada tamaño se descarga una red pequeña (12–40 MB). Alrededor de un minuto y medio para 3 segundos de vídeo HD a x4, mucho más rápido en tamaños pequeños. Los cortes bruscos no se interpolan. El tamaño de la imagen no cambia: solo mejora la fluidez.
+630	El modelo no se cargó
+631	Chip %s. Puede que no sea compatible.\n\n%s
+632	Sin conexión a internet: se muestra el catálogo guardado. No se puede descargar, pero sí eliminar modelos.
+633	El tamaño incluye el codificador de texto de MiniMax-H3 (%s GB), que se descarga con el modelo de vídeo: no hace falta todo MiniMax-H3-Image.
+634	La entrada del catálogo de MiniMax-H3-Image no está disponible
+635	¿Detener la generación? Se perderá el progreso y el modelo se descargará.
+636	Continuar
+637	Etiquetas desde una imagen (WD Tagger)
+638	Encuentra en la NPU etiquetas Danbooru para un prompt a partir de una imagen, unos 3 segundos. El botón está junto al campo del prompt. Apache 2.0  ·  SmilingWolf, WD EVA02-Large Tagger v3
+639	¿Eliminar «%s»? Habrá que volver a descargar los archivos.
+640	Importar un modelo desde una carpeta (creada por Exportar)
+641	Cancelado
+642	Exportar: %s
+643	El modelo se guardó en la carpeta elegida
+644	Importando un modelo
+645	Importado: %s
+646	Exportar
+647	El modelo no tiene archivos
+648	No se pudo crear la carpeta
+649	No se pudo crear el archivo 
+650	No se pudo escribir la descripción del modelo
+651	No se pudo crear la carpeta 
+652	Esta carpeta no tiene hexanima-model.json: elige la carpeta que creó una exportación
+653	Formato de exportación desconocido
+654	La carpeta no tiene el archivo 
+655	El archivo está dañado: 
+656	Vídeo más fluido (RIFE ×2 / ×4)
+657	Dibuja en la NPU fotogramas nuevos entre los de tu clip: el movimiento es más fluido. Menú → Ampliar → Vídeo. Cada tamaño de vídeo tiene su propia red pequeña (12–40 MB); aquí se pueden descargar todas a la vez. MIT  ·  hzwer, Practical-RIFE v4.6
+658	Redes: %d de %d
+659	Descargar todo
+660	Galería del teléfono (Pictures/Anima)
+661	Dónde guardar las imágenes
+662	Guardado: %s
+663	Guardar justo después de generar
+664	Cada imagen y vídeo terminado se copia solo al lugar elegido arriba, sin pulsar «Descargar». En la galería de la app permanecen en cualquier caso.
+665	Se aplicará a la próxima generación: %d
+666	Calibración de tiempo
+667	No hay tamaños adecuados para este modelo
+668	Modelo «%s»: %d ejecuciones cortas (%s), unos %d s. Las imágenes aparecen en el historial. Después, el tiempo del botón «Generar» será más exacto para este teléfono.
+669	Iniciar
+670	Calibración lista: el tiempo del botón ahora es más exacto
+671	Calibración detenida
+672	  (texto %.1f · DiT %.1f · decod. %.1f s)

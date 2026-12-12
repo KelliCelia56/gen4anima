@@ -1,0 +1,673 @@
+Select	चुनें
+History	इतिहास
+Select all	सभी चुनें
+Done	हो गया
+Selected: %d	चयनित: %d
+Restore	पुनर्स्थापित करें
+Delete forever	हमेशा के लिए हटाएँ
+Delete %d forever?	%d को हमेशा के लिए हटाएँ?
+Saved to gallery: %d	गैलरी में सहेजा गया: %d
+Move %d to trash?	%d को ट्रैश में ले जाएँ?
+Yes	हाँ
+Cancel	रद्द करें
+All	सभी
+★ Favourites	★ पसंदीदा
+Trash	ट्रैश
+Kept for 30 days	30 दिन तक रखा जाता है
+Empty	खाली करें
+Empty the trash for good?	ट्रैश हमेशा के लिए खाली करें?
+Nothing here yet.\nPictures appear here; they reach the phone gallery only after Download.	अभी यहाँ कुछ नहीं है।\nचित्र यहाँ दिखते हैं और फ़ोन की गैलरी में केवल «डाउनलोड» दबाने के बाद जाते हैं।
+No favourites.\nStar a picture to keep it here.	कोई पसंदीदा नहीं।\nचित्र पर तारा लगाएँ, वह यहाँ रहेगा।
+Trash is empty.	ट्रैश खाली है।
+  ·  %.1f s	  ·  %.1f सेकंड
+Delete forever?	हमेशा के लिए हटाएँ?
+Download	डाउनलोड
+Saved to gallery: Pictures/Anima	गैलरी में सहेजा गया: Pictures/Anima
+Share	साझा करें
+Favourite	पसंदीदा
+Reuse settings	ये सेटिंग्स दोबारा उपयोग करें
+Move to trash	ट्रैश में ले जाएँ
+Load	लोड करें
+Checking…	जाँच हो रही है…
+Your picture will appear here	आपका चित्र यहाँ दिखेगा
+PROMPT	विवरण
+Clear	साफ़ करें
+SIZE	आकार
+Custom	कस्टम
+width	चौड़ाई
+height	ऊँचाई
+SEED  ·  -1 = random	SEED  ·  -1 = रैंडम
+RAM  total %.1f  ·  used %.1f  ·  free %.1f GB	RAM  कुल %.1f  ·  उपयोग में %.1f  ·  खाली %.1f GB
+Models	मॉडल
+Info	जानकारी
+Language: %s	भाषा: %s
+Wait for the generation to finish	जनरेशन पूरा होने तक प्रतीक्षा करें
+Language	भाषा
+no model	कोई मॉडल नहीं
+Model catalog…	मॉडल सूची…
+Model	मॉडल
+Size: at least 256 on each side	आकार: प्रत्येक ओर कम से कम 256
+Width and height must be multiples of 16	चौड़ाई और ऊँचाई 16 के गुणज होने चाहिए
+Patch count (%d) must be divisible by 32, e.g. 640×640, 1024×1024, 704×832	पैच संख्या (%d) 32 से विभाज्य होनी चाहिए, जैसे 640×640, 1024×1024, 704×832
+Too large: at most 6144 patches (e.g. 1536×960)	बहुत बड़ा: अधिकतम 6144 पैच (जैसे 1536×960)
+Get a model	मॉडल लें
+Generate  ·  ~%d s	बनाएँ  ·  ~%d सेकंड
+Model is loaded on the NPU, generation starts at once	मॉडल NPU में लोड है, जनरेशन तुरंत शुरू होता है
+Model is unloaded: it loads itself when you generate (~5 s)	मॉडल अनलोड है: जनरेट करते समय अपने आप लोड हो जाएगा (~5 सेकंड)
+Unload	अनलोड करें
+Generating…	बन रहा है…
+Shell does not start: %s	शेल शुरू नहीं हो पा रहा: %s
+Switching model…	मॉडल बदला जा रहा है…
+Loading the model…	मॉडल लोड हो रहा है…
+Unloading the model…	मॉडल अनलोड हो रहा है…
+Enter a prompt	विवरण लिखें
+Starting…	शुरू हो रहा है…
+Saving…	सहेजा जा रहा है…
+Decoding…	डिकोड हो रहा है…
+Step %d/%d	चरण %d/%d
+Encoding the text…	टेक्स्ट एन्कोड हो रहा है…
+Generation failed (log: files/anima/animad.log)	जनरेशन विफल (लॉग: files/anima/animad.log)
+Done in %.1f s	%.1f सेकंड में पूरा
+%s  ·  %.0f s	%s  ·  %.0f सेकंड
+Source	स्रोत
+Catalog URL (…/resolve/main/)	कैटलॉग का पता (…/resolve/main/)
+Chip %s · supported (Hexagon V69)	चिप %s · समर्थित (Hexagon V69)
+Chip %s · tested only on Snapdragon 8 Gen 1 / 8+ Gen 1	चिप %s · केवल Snapdragon 8 Gen 1 / 8+ Gen 1 पर परखा गया
+Free %.1f GB	खाली जगह %.1f GB
+Loading catalog…	कैटलॉग लोड हो रहा है…
+Catalog unavailable: %s	कैटलॉग उपलब्ध नहीं: %s
+~%d s at 512×768	512×768 पर ~%d सेकंड
+%s GB	%s GB
+By %s	रचयिता: %s
+Delete	हटाएँ
+Download  %s GB	डाउनलोड  %s GB
+The catalog is empty	कैटलॉग खाली है
+The first model also fetches the shared files (%s GB): text encoder and VAE, once.	पहला मॉडल साझा फ़ाइलें (%s GB) भी डाउनलोड करता है: टेक्स्ट एन्कोडर और VAE, केवल एक बार।
+Not enough space: need %s GB	जगह पर्याप्त नहीं: %s GB चाहिए
+Connecting…	कनेक्ट हो रहा है…
+%s / %s GB  ·  %s	%s / %s GB  ·  %s
+Cancelled: the files are kept, you can resume	रद्द किया गया: फ़ाइलें सुरक्षित हैं, आप दोबारा जारी रख सकते हैं
+Error: %s	त्रुटि: %s
+Model downloads	मॉडल डाउनलोड
+Downloading model files…	मॉडल फ़ाइलें डाउनलोड हो रही हैं…
+Why always 4 steps	हमेशा 4 चरण क्यों
+The models are distilled (turbo) for exactly 4 steps and the noise schedule is built into the engine. Fewer steps look blurry, more steps do not help and only cost time, so there is no steps setting.	मॉडल ठीक 4 चरणों के लिए डिस्टिल (turbo) किए गए हैं और नॉइज़ शेड्यूल इंजन में बना हुआ है। कम चरणों में चित्र धुँधला आता है, ज़्यादा चरण बेहतर नहीं करते बल्कि केवल समय बढ़ाते हैं, इसलिए चरणों की सेटिंग नहीं है।
+Which sizes work	कौन-से आकार चलते हैं
+Width and height are multiples of 16, the patch count (width/16 × height/16) is divisible by 32 and at most 6144. Examples: 512×768, 640×640, 1024×1024, 960×1536. The ⇄ button swaps portrait and landscape. Larger sizes take longer and are decoded in tiles.	चौड़ाई और ऊँचाई 16 के गुणज हैं, पैच संख्या (चौड़ाई/16 × ऊँचाई/16) 32 से विभाज्य और अधिकतम 6144 है। उदाहरण: 512×768, 640×640, 1024×1024, 960×1536। ⇄ बटन पोर्ट्रेट और लैंडस्केप बदलता है। बड़े आकार में ज़्यादा समय लगता है और उन्हें टाइलों में डिकोड किया जाता है।
+Seed	सीड
+-1 is random every time. A number repeats the same picture with the same prompt, size and model. The seed used is shown under the picture and in the history.	-1 का अर्थ हर बार रैंडम। कोई संख्या देने पर वही विवरण, आकार और मॉडल वही चित्र दोहराते हैं। उपयोग किया गया सीड चित्र के नीचे और इतिहास में दिखता है।
+Why the first steps are faster	शुरुआती चरण तेज़ क्यों हैं
+The first two steps run at reduced resolution (overall composition), the last two at full resolution, so details are kept. On some unusual sizes this switches off automatically.	पहले दो चरण कम रिज़ॉल्यूशन (समग्र संरचना) पर और आख़िरी दो पूरे रिज़ॉल्यूशन पर चलते हैं, इसलिए बारीकियाँ बनी रहती हैं। कुछ असामान्य आकारों पर यह अपने आप बंद हो जाता है।
+Loading and unloading	लोड और अनलोड
+A loaded model holds several gigabytes of RAM. If the phone slows down or you are done, tap Unload. It loads itself when you generate (~5 s).	लोड किया हुआ मॉडल कई गीगाबाइट RAM घेरता है। फ़ोन धीमा हो या काम पूरा हो जाए तो «अनलोड करें» दबाएँ। जनरेट करते समय यह अपने आप लोड हो जाता है (~5 सेकंड)।
+Where pictures are stored	चित्र कहाँ सहेजे जाते हैं
+Only inside the app. A picture goes to the phone gallery (Pictures/Anima) after Download. Deleted pictures go to the trash and stay there for 30 days.	केवल ऐप के अंदर। «डाउनलोड» के बाद चित्र फ़ोन की गैलरी (Pictures/Anima) में जाता है। हटाए गए चित्र ट्रैश में 30 दिन रहते हैं।
+Supported phones	समर्थित फ़ोन
+Tested on Snapdragon 8 Gen 1 / 8+ Gen 1 (Hexagon V69). No root needed. Other chips are not supported.	Snapdragon 8 Gen 1 / 8+ Gen 1 (Hexagon V69) पर परखा गया है। रूट की ज़रूरत नहीं। अन्य चिप समर्थित नहीं हैं।
+Licenses	लाइसेंस
+MiaoMiao models (by MIAOKA, Civitai) are built on Anima by CircleStone Labs and NVIDIA Cosmos. Non-commercial use only. A model author can ask for removal from the catalog.	MiaoMiao मॉडल (रचयिता MIAOKA, Civitai) CircleStone Labs के Anima और NVIDIA Cosmos पर आधारित हैं। केवल गैर-व्यावसायिक उपयोग। मॉडल का रचयिता उसे कैटलॉग से हटवाने के लिए कह सकता है।
+Fast, 3D-render style	तेज़, 3D रेंडर शैली
+Fast, realistic skin	तेज़, यथार्थवादी त्वचा
+Higher quality and detail	बेहतर गुणवत्ता और बारीकियाँ
+Higher quality, realistic skin	बेहतर गुणवत्ता, यथार्थवादी त्वचा
+Portrait	पोर्ट्रेट
+Landscape	लैंडस्केप
+Square	वर्ग
+Chip %s: supported (Hexagon V69)	चिप %s: समर्थित (Hexagon V69)
+Chip %s: not supported, a Snapdragon 8 Gen 1 / 8+ Gen 1 is required	चिप %s: असमर्थित, Snapdragon 8 Gen 1 / 8+ Gen 1 चाहिए
+RAM %.1f GB: enough	RAM %.1f GB: पर्याप्त
+RAM %.1f GB: low, 8 GB or more is needed	RAM %.1f GB: कम, 8 GB या अधिक चाहिए
+Free space %.1f GB: enough	खाली जगह %.1f GB: पर्याप्त
+Free space %.1f GB: low, a model needs up to 5.4 GB	खाली जगह %.1f GB: कम, एक मॉडल को 5.4 GB तक चाहिए
+Templates	टेम्पलेट
+Chip %s is not supported	चिप %s समर्थित नहीं है
+The phone is hot: speed is reduced	फ़ोन गर्म है: गति घटा दी गई है
+Battery saver slows the NPU	बैटरी सेवर NPU को धीमा करता है
+Low battery (%d%%)	बैटरी कम है (%d%%)
+This file has no generation settings	इस फ़ाइल में जनरेशन सेटिंग्स नहीं हैं
+Settings loaded from the file	फ़ाइल से सेटिंग्स लोड हुईं
+Load settings from a PNG	PNG से सेटिंग्स लोड करें
+Settings	सेटिंग्स
+Save the current prompt	मौजूदा विवरण सहेजें
+Saved	सहेजे गए
+Recent	हाल के
+Generate ×%d  ·  ~%d s	बनाएँ ×%d  ·  ~%d सेकंड
+Stopping…	रोका जा रहा है…
+Stop	रोकें
+The phone is very hot: generation will be slow	फ़ोन बहुत गर्म है: जनरेशन धीमा होगा
+Stopped	रोका गया
+Finished pictures	तैयार चित्र
+Done: %d pictures	पूरा: %d चित्र
+Picture is ready	चित्र तैयार है
+Follow system	सिस्टम के अनुसार
+Light	लाइट
+Dark	डार्क
+Theme	थीम
+Load the model at start	शुरू होने पर मॉडल लोड करें
+The first picture is faster, but the model holds RAM	पहला चित्र तेज़ बनता है, पर मॉडल RAM घेरता है
+Never	कभी नहीं
+%d min	%d मिनट
+Unload when idle	निष्क्रिय होने पर अनलोड करें
+Frees RAM when you have not generated anything for a while	काफ़ी देर कुछ न बनाने पर RAM खाली करता है
+Keep the screen on while generating	जनरेट करते समय स्क्रीन चालू रखें
+Quality tags before the prompt	विवरण से पहले गुणवत्ता टैग
+Reset to default	डिफ़ॉल्ट पर लौटाएँ
+Welcome	स्वागत है
+Image generation right on your phone, offline and without root: the network runs on the Snapdragon NPU.	इंटरनेट और रूट के बिना सीधे फ़ोन पर चित्र बनाएँ: नेटवर्क Snapdragon NPU पर चलता है।
+Your phone	आपका फ़ोन
+Good to know	जानने लायक़
+Later	बाद में
+Downloading on an unsupported chip is at your own risk: the app will most likely not work.	असमर्थित चिप पर डाउनलोड अपने जोखिम पर है: ऐप के चलने की संभावना कम है।
+Chip %s is not supported: the models are built for Snapdragon 8 Gen 1 / 8+ Gen 1. Download anyway?	चिप %s समर्थित नहीं है: मॉडल Snapdragon 8 Gen 1 / 8+ Gen 1 के लिए बने हैं। फिर भी डाउनलोड करें?
+Generation	जनरेशन
+Generating a picture…	चित्र बन रहा है…
+Why there is no negative prompt	नेगेटिव प्रॉम्प्ट क्यों नहीं है
+Turbo models run without CFG (scale 1), so a negative prompt would change nothing and there is no field for it. Simply leave unwanted things out of the prompt.	Turbo मॉडल CFG (scale 1) के बिना चलते हैं, इसलिए नेगेटिव प्रॉम्प्ट कुछ नहीं बदलता और उसका कोई फ़ील्ड नहीं है। जो नहीं चाहिए उसे विवरण में बस न लिखें।
+Quality tags and suggestions	गुणवत्ता टैग और सुझाव
+Quality tags are added before your prompt automatically (change them in Settings). While you type, Danbooru tag suggestions appear, and the Templates button keeps saved and recent prompts.	गुणवत्ता टैग आपके विवरण से पहले अपने आप जुड़ते हैं (सेटिंग्स में बदलें)। टाइप करते समय Danbooru टैग के सुझाव दिखते हैं, और टेम्पलेट बटन सहेजे और हाल के विवरण रखता है।
+Speed: about 7 seconds per 512×768 picture (2B model) and 12 seconds (2.9B).	गति: 512×768 चित्र के लिए लगभग 7 सेकंड (2B मॉडल) और 12 सेकंड (2.9B)।
+Always 4 steps and no negative prompt: that is how turbo models work.	हमेशा 4 चरण और कोई नेगेटिव प्रॉम्प्ट नहीं: turbo मॉडल ऐसे ही काम करते हैं।
+Pictures stay inside the app and reach the gallery only after Download.	चित्र केवल ऐप के अंदर रहते हैं और «डाउनलोड» के बाद गैलरी में जाते हैं।
+About	ऐप के बारे में
+Chip %s · Android %s	चिप %s · Android %s
+Send the log	लॉग भेजें
+Authors and links	रचयिता और लिंक
+Component licenses	घटकों के लाइसेंस
+, experimental	, प्रयोगात्मक
+Chip %s: supported (%s)	चिप %s: समर्थित (%s)
+Too large: at most 6144 patches (e.g. 1536×1024)	बहुत बड़ा: अधिकतम 6144 पैच (जैसे 1536×1024)
+Compatible: rank %d, %d of 42 blocks	संगत: रैंक %d, 42 में से %d ब्लॉक
+High rank: some fine detail may be lost when it is merged with the turbo adapter	ऊँची रैंक: टर्बो एडाप्टर के साथ मर्ज करने पर कुछ बारीक डिटेल खो सकती है
+The text-encoder part is not applied	टेक्स्ट-एनकोडर वाला हिस्सा लागू नहीं होता
+Some extra tensors are skipped	कुछ अतिरिक्त टेन्सर छोड़ दिए जाते हैं
+This LoRA is for another model (FLUX, SDXL or similar). It does not fit MOSS-Image.	यह LoRA किसी दूसरे मॉडल (FLUX, SDXL या ऐसे ही) के लिए है। यह MOSS-Image पर फिट नहीं बैठता।
+This file does not look like a MOSS-Image LoRA: the expected layers (layers.N.proj.*) are missing.	यह फ़ाइल MOSS-Image LoRA जैसी नहीं दिखती: अपेक्षित लेयर (layers.N.proj.*) नहीं हैं।
+The file only has text-encoder LoRA weights. Those are not supported yet.	फ़ाइल में सिर्फ़ टेक्स्ट-एनकोडर के LoRA वज़न हैं। उनका समर्थन अभी नहीं है।
+Layer sizes do not match MOSS-Image (%s). It is probably a LoRA for another version of the model.	लेयर के आकार MOSS-Image से मेल नहीं खाते (%s)। शायद यह मॉडल के किसी दूसरे संस्करण का LoRA है।
+The rank is too large (%s). Supported: 1 to 128.	रैंक बहुत बड़ी है (%s)। समर्थित: 1 से 128।
+The LoRA has blocks that MOSS-Image does not have (%s).	LoRA में ऐसे ब्लॉक हैं जो MOSS-Image में नहीं हैं (%s)।
+Unsupported weight format: F32, F16 or BF16 are needed.	वज़न का फ़ॉर्मैट समर्थित नहीं है: F32, F16 या BF16 चाहिए।
+Cannot read the file (%s). A .safetensors file is needed.	फ़ाइल पढ़ी नहीं जा सकती (%s)। .safetensors फ़ाइल चाहिए।
+Check failed: %s %s	जाँच विफल: %s %s
+Too large: at most 4608 patches (e.g. 1152×1024)	बहुत बड़ा: अधिकतम 4608 पैच (जैसे 1152×1024)
+LORA  ·  optional	LORA  ·  वैकल्पिक
+none	कोई नहीं
+Choose	चुनें
+Strength	ताकत
+EDIT A PHOTO  ·  optional	फ़ोटो एडिट करें  ·  वैकल्पिक
+Photo %d×%d. The prompt says what to change, e.g. "make the sky a sunset".	फ़ोटो %d×%d। प्रॉम्प्ट बताता है कि क्या बदलना है, जैसे "आसमान को सूर्यास्त जैसा बनाओ"।
+Pick a photo to change it by the prompt. Without one the model just draws a picture.	प्रॉम्प्ट से बदलने के लिए एक फ़ोटो चुनें। फ़ोटो के बिना मॉडल बस एक तस्वीर बनाता है।
+Cannot open the photo: %s	फ़ोटो खोली नहीं जा सकती: %s
+A .safetensors file for MOSS-Image: it is checked as soon as you pick it	MOSS-Image के लिए .safetensors फ़ाइल: चुनते ही उसकी जाँच होती है
+Checking the file…	फ़ाइल की जाँच हो रही है…
+the file is larger than 1 GB	फ़ाइल 1 GB से बड़ी है
+Cannot read the file: %s	फ़ाइल पढ़ी नहीं जा सकती: %s
+LoRA "%s" does not fit	LoRA "%s" फ़िट नहीं बैठता
+Qwen-Image: text encoder, DiT and VAE run on the NPU; the weights are streamed from storage for every picture	Qwen-Image: टेक्स्ट एनकोडर, DiT और VAE NPU पर चलते हैं; हर तस्वीर के लिए वज़न स्टोरेज से स्ट्रीम किए जाते हैं
+MOSS-Image: text encoder, DiT and VAE run on the NPU; the weights are streamed from storage for every picture	MOSS-Image: टेक्स्ट एनकोडर, DiT और VAE NPU पर चलते हैं; हर तस्वीर के लिए वज़न स्टोरेज से स्ट्रीम किए जाते हैं
+Tokenising…	टोकन बनाए जा रहे हैं…
+Preparing the LoRA… %d/%d	LoRA तैयार हो रहा है… %d/%d
+Could not prepare the LoRA: %s	LoRA तैयार नहीं हो सका: %s
+Preparing the text…	टेक्स्ट तैयार हो रहा है…
+Encoding the text on the NPU…	NPU पर टेक्स्ट एनकोड हो रहा है…
+Generation failed: %s (log files/moss/moss.log)	जनरेशन विफल: %s (लॉग files/moss/moss.log)
+Preparing the photo…	फ़ोटो तैयार हो रही है…
+The photo and the result together are too large: pick a smaller size	फ़ोटो और नतीजा मिलाकर बहुत बड़े हैं: छोटा आकार चुनें
+Step 1/4 (reading the photo)	चरण 1/4 (फ़ोटो पढ़ी जा रही है)
+Analysing the photo on the NPU…	NPU पर फ़ोटो का विश्लेषण हो रहा है…
+Generation failed: %s (log files/qwen/qwen.log)	जनरेशन विफल: %s (लॉग files/qwen/qwen.log)
+Quality tags before the prompt (Anima models)	प्रॉम्प्ट से पहले क्वालिटी टैग (Anima मॉडल)
+Chip %s · supported (%s)	चिप %s · समर्थित (%s)
+This phone has %.1f GB of RAM: 12 GB is recommended for this model. Download anyway?	इस फ़ोन में %.1f GB RAM है: इस मॉडल के लिए 12 GB सुझाई जाती है। फिर भी डाउनलोड करें?
+QNN notices (third-party components)	QNN सूचनाएँ (थर्ड-पार्टी कॉम्पोनेंट)
+Qwen-Image notices (changes made)	Qwen-Image सूचनाएँ (किए गए बदलाव)
+MOSS-Image notices (changes made)	MOSS-Image सूचनाएँ (किए गए बदलाव)
+Close	बंद करें
+Quality tags: Anima only	क्वालिटी टैग: सिर्फ़ Anima
+The quality tags from Settings are added only to prompts for Anima models. MOSS-Image does not get them, and the setting is hidden while MOSS-Image is selected.	सेटिंग्स के क्वालिटी टैग सिर्फ़ Anima मॉडल के प्रॉम्प्ट में जोड़े जाते हैं। MOSS-Image को ये नहीं मिलते, और MOSS-Image चुने होने पर यह सेटिंग छिपी रहती है।
+MOSS-Image	MOSS-Image
+MOSS-Image 5B (Apache-2.0) is a second, larger model: describe pictures in plain sentences, not tags. The text encoder, the transformer and the decoder all run on the NPU. It needs about 14 GB of storage and was tested on a phone with 12 GB of RAM. Its weights are streamed from storage for every picture: about 30 s for 512×768, about 80 s for 1 Mpx. There is nothing to preload.	MOSS-Image 5B (Apache-2.0) दूसरा, बड़ा मॉडल है: तस्वीरों को टैग से नहीं, सामान्य वाक्यों में बताइए। टेक्स्ट एनकोडर, ट्रांसफ़ॉर्मर और डिकोडर तीनों NPU पर चलते हैं। इसे लगभग 14 GB स्टोरेज चाहिए और इसे 12 GB RAM वाले फ़ोन पर टेस्ट किया गया है। वज़न हर तस्वीर के लिए स्टोरेज से स्ट्रीम होते हैं: 512×768 के लिए लगभग 30 सेकंड, 1 Mpx के लिए लगभग 80 सेकंड। पहले से लोड करने को कुछ नहीं है।
+MOSS-Image sizes	MOSS-Image के आकार
+Any size works: both sides are multiples of 16, at least 256, at most 6144 patches (width/16 × height/16), for example 1536×1024. The 4-step adapter was trained at about 1 Mpx (1024×1024, 832×1216…), but smaller sizes also work. Sizes without a ready decoder are decoded in tiles, so the tone can shift slightly.	कोई भी आकार चलता है: दोनों भुजाएँ 16 के गुणज हों, कम से कम 256, और पैच (चौड़ाई/16 × ऊँचाई/16) अधिकतम 6144, जैसे 1536×1024। 4-चरण वाला एडाप्टर लगभग 1 Mpx (1024×1024, 832×1216…) पर ट्रेन हुआ था, पर छोटे आकार भी चलते हैं। जिन आकारों के लिए तैयार डिकोडर नहीं है उन्हें टाइलों में डिकोड किया जाता है, इसलिए टोन थोड़ा बदल सकता है।
+LoRA for MOSS-Image	MOSS-Image के लिए LoRA
+Pick your own .safetensors file made for MOSS-Image (LoRAs for FLUX, SDXL and other models do not fit). It is checked as soon as you pick it, and if it does not fit the app says why. Strength 1.00 is the author's setting: lower is weaker, higher is stronger. The first picture with a new LoRA or strength spends about 15 s preparing it (temporary files of about 300 MB). Using a LoRA is subject to its author's license.	MOSS-Image के लिए बनी अपनी .safetensors फ़ाइल चुनें (FLUX, SDXL और दूसरे मॉडल के LoRA फ़िट नहीं बैठते)। चुनते ही उसकी जाँच होती है, और फ़िट न हो तो ऐप कारण बताता है। ताकत 1.00 लेखक की सेटिंग है: कम मतलब कमज़ोर, ज़्यादा मतलब मज़बूत। नए LoRA या ताकत के साथ पहली तस्वीर में तैयारी पर लगभग 15 सेकंड लगते हैं (लगभग 300 MB की अस्थायी फ़ाइलें)। LoRA का उपयोग उसके लेखक के लाइसेंस के अधीन है।
+Qwen-Image 2.1	Qwen-Image 2.1
+Qwen-Image 2.1 Turbo (Qwen team) with the 4-step Lightning adapter (LightX2V): draws legible text in pictures and follows long prompts written as plain sentences. The text encoder, the ViT, the transformer and the VAE all run on the NPU; it needs about 14 GB of storage and a phone with 12 GB of RAM is recommended. Non-commercial use only (Qwen Research License).	Qwen-Image 2.1 Turbo (Qwen टीम) 4-चरण वाले Lightning एडाप्टर (LightX2V) के साथ: तस्वीरों में पढ़ने लायक़ टेक्स्ट बनाता है और सामान्य वाक्यों में लिखे लंबे प्रॉम्प्ट का पालन करता है। टेक्स्ट एनकोडर, ViT, ट्रांसफ़ॉर्मर और VAE सब NPU पर चलते हैं; इसे लगभग 14 GB स्टोरेज चाहिए और 12 GB RAM वाला फ़ोन सुझाया जाता है। सिर्फ़ गैर-व्यावसायिक उपयोग (Qwen Research License)।
+Editing photos	फ़ोटो एडिट करना
+Pick a photo in the Edit a photo block and write what to change: "make the sky a sunset", "remove the person on the right". The result is built from your photo and the prompt; the output size follows the photo's shape and the photo itself is reduced to about 0.4 Mpx. If the first try is not what you wanted, try another seed. Without a photo the model draws from scratch. Editing takes about 1.3 times as long as plain generation.	फ़ोटो एडिट करें ब्लॉक में एक फ़ोटो चुनें और लिखें कि क्या बदलना है: "आसमान को सूर्यास्त जैसा बनाओ", "दाईं ओर वाले व्यक्ति को हटाओ"। नतीजा आपकी फ़ोटो और प्रॉम्प्ट से बनता है; आउटपुट का आकार फ़ोटो के अनुपात के अनुसार होता है और फ़ोटो को लगभग 0.4 Mpx तक घटाया जाता है। पहली कोशिश मनचाही न हो तो दूसरा सीड आज़माएँ। फ़ोटो के बिना मॉडल शुरू से बनाता है। एडिटिंग में सामान्य जनरेशन से लगभग 1.3 गुना समय लगता है।
+Qwen-Image sizes	Qwen-Image के आकार
+Both sides are multiples of 16, the patch count (width/16 × height/16) is divisible by 32 and at most 4608, for example 1024×1024 or 768×1152. When editing, the photo and the result together must stay within about 6800 patches.	दोनों भुजाएँ 16 के गुणज हों, पैच की संख्या (चौड़ाई/16 × ऊँचाई/16) 32 से विभाज्य और अधिकतम 4608 हो, जैसे 1024×1024 या 768×1152। एडिट करते समय फ़ोटो और नतीजा मिलाकर लगभग 6800 पैच के भीतर रहने चाहिए।
+MOSS-Image licenses	MOSS-Image के लाइसेंस
+MOSS-Image (OpenMOSS), Qwen3.5-9B (Qwen team), the rapid-moss adapter (darask0, lodestones), the FLUX.2 small decoder (Black Forest Labs) and the Unsloth quantisations are all under the Apache License 2.0. The files are converted copies made for the NPU; the changes are listed in the notices below. License texts are at the bottom, under Component licenses.	MOSS-Image (OpenMOSS), Qwen3.5-9B (Qwen टीम), rapid-moss एडाप्टर (darask0, lodestones), FLUX.2 small डिकोडर (Black Forest Labs) और Unsloth क्वांटाइज़ेशन सब Apache License 2.0 के तहत हैं। फ़ाइलें NPU के लिए बदली हुई प्रतियाँ हैं; बदलाव नीचे की सूचनाओं में दिए गए हैं। लाइसेंस के पाठ सबसे नीचे, कॉम्पोनेंट लाइसेंस में हैं।
+Low-memory mode (slower)	कम मेमोरी मोड (धीमा)
+The model's weights are read from storage for every picture instead of staying in RAM. Needed on phones with 8 GB of RAM, not on 12 GB.	मॉडल के वज़न RAM में रखने के बजाय हर तस्वीर के लिए स्टोरेज से पढ़े जाते हैं। 8 GB RAM वाले फ़ोन पर ज़रूरी है, 12 GB पर नहीं।
+  ·  app %.1f GB	  ·  ऐप %.1f GB
+Too large: at most 6144 patches (1536×1024)	बहुत बड़ा: अधिकतम 6144 पैच (1536×1024)
+The prompt is too long to enhance	प्रॉम्प्ट सुधारने के लिए बहुत लंबा है
+Compatible: rank %d, %d of %d blocks	संगत: रैंक %d, %d में से %d ब्लॉक
+This LoRA is for another model (FLUX, SDXL or similar). It does not fit Anima.	यह LoRA किसी दूसरे मॉडल (FLUX, SDXL या उसी तरह के) के लिए है। यह Anima के साथ नहीं चलेगी।
+This file does not look like an Anima LoRA: the expected layers (blocks.N.*) are missing.	यह फ़ाइल Anima की LoRA जैसी नहीं लगती: अपेक्षित लेयर (blocks.N.*) नहीं हैं।
+Layer sizes do not match Anima (%s). It is probably a LoRA for another version of the model.	लेयर के आकार Anima से मेल नहीं खाते (%s)। संभवतः यह मॉडल के किसी दूसरे संस्करण की LoRA है।
+The LoRA has blocks that Anima does not have (%s).	इस LoRA में ऐसे ब्लॉक हैं जो Anima में नहीं हैं (%s)।
+All models	सभी मॉडल
+✨ Enhance	✨ सुधारें
+Temperature  battery %.1f °C	तापमान  बैटरी %.1f °C
+  ·  margin before throttling %d%%	  ·  थ्रॉटलिंग से पहले का अंतर %d%%
+Picture %d  ·  %d×%d	तस्वीर %d  ·  %d×%d
++ Another picture (%d of %d)	+ एक और तस्वीर (%d में से %d)
+Pictures: %d. Refer to them in the prompt: "picture 1", "picture 2", e.g. "the character from picture 1 stands in the scene of picture 2".	तस्वीरें: %d। प्रॉम्प्ट में उनका हवाला दें: "तस्वीर 1", "तस्वीर 2", जैसे "तस्वीर 1 का किरदार तस्वीर 2 के दृश्य में खड़ा है"।
+A .safetensors file for Anima: it is checked as soon as you pick it	Anima के लिए .safetensors फ़ाइल: चुनते ही उसकी जाँच हो जाती है
+Mage-Flow-Edit: text encoder, DiT and VAE run on the NPU; the weights are streamed from storage for every picture	Mage-Flow-Edit: टेक्स्ट एनकोडर, DiT और VAE NPU पर चलते हैं; हर तस्वीर के लिए वज़न स्टोरेज से पढ़े जाते हैं
+Out of memory	मेमोरी खत्म
+The phone ran out of memory, so the generation was stopped to keep the app from being closed. Close other apps, or pick a smaller size (and a smaller photo for editing), and try again.	फ़ोन की मेमोरी खत्म हो गई, इसलिए ऐप बंद न हो जाए, इस वजह से जनरेशन रोक दिया गया। दूसरे ऐप बंद करें या छोटा आकार (और संपादन के लिए छोटी फ़ोटो) चुनकर फिर कोशिश करें।
+⏹ Stop	⏹ रोकें
+↶ Undo	↶ पूर्ववत करें
+Prompt enhancement	प्रॉम्प्ट सुधार
+The Qwen3-4B model for enhancing prompts is not installed (folder files/llm: te/, tok_*.txt).	प्रॉम्प्ट सुधारने वाला Qwen3-4B मॉडल इंस्टॉल नहीं है (फ़ोल्डर files/llm: te/, tok_*.txt)।
+Enhancing the prompt…	प्रॉम्प्ट सुधारा जा रहा है…
+Enhancing the prompt… (up to a minute)	प्रॉम्प्ट सुधारा जा रहा है… (एक मिनट तक)
+Enhancing: %s	सुधार: %s
+Could not enhance the prompt (log files/llm/llm.log)	प्रॉम्प्ट सुधारा नहीं जा सका (लॉग files/llm/llm.log)
+Prompt enhanced	प्रॉम्प्ट सुधार दिया गया
+Little free memory (%d MB): close other apps, or the generation may stop	खाली मेमोरी कम है (%d MB): दूसरे ऐप बंद करें, वरना जनरेशन रुक सकता है
+Stopped: out of memory	रोका गया: मेमोरी खत्म
+Loading the LoRA…	LoRA लोड हो रही है…
+For editing the size is at most 1024×768	संपादन के लिए आकार अधिकतम 1024×768 है
+The prompt is too long for this size: shorten it or pick a smaller size	इस आकार के लिए प्रॉम्प्ट बहुत लंबा है: उसे छोटा करें या छोटा आकार चुनें
+Generation failed: %s (log files/mage/mage.log)	जनरेशन विफल: %s (लॉग files/mage/mage.log)
+Enhance prompts on the NPU (slower)	NPU पर प्रॉम्प्ट सुधारें (धीमा)
+By default Qwen3-4B runs on the CPU: about 5 tokens per second. On the NPU it is about 1.3 tokens per second, but the CPU stays free.	डिफ़ॉल्ट रूप से Qwen3-4B CPU पर चलता है: लगभग 5 टोकन प्रति सेकंड। NPU पर यह लगभग 1.3 टोकन प्रति सेकंड है, पर CPU खाली रहता है।
+Base model (no turbo)	बेस मॉडल (टर्बो के बिना)
+Two network passes per step (CFG): a picture takes 10-15 times longer than with the turbo models.	हर स्टेप में नेटवर्क के दो पास (CFG): एक तस्वीर टर्बो मॉडलों से 10–15 गुना ज़्यादा समय लेती है।
+Steps	स्टेप
+Negative prompt	नेगेटिव प्रॉम्प्ट
+Mage-Flow notices (changes made)	Mage-Flow सूचनाएँ (किए गए बदलाव)
+LoRA for Anima	Anima के लिए LoRA
+Pick your own .safetensors file made for Anima (kohya, diffusers/PEFT, LoKr and LoHa formats; 28 or 40 blocks). It is checked as soon as you pick it. Strength 1.00 is the author's setting. The LoRA is folded into the model weights when the model loads, so the first picture with a new LoRA (or a new strength) takes 10-15 seconds longer; the folded weights are kept as 8-bit blocks (about 2 GB of storage for the last LoRA). The text-encoder part of a LoRA is not applied.	Anima के लिए बनी अपनी .safetensors फ़ाइल चुनें (kohya, diffusers/PEFT, LoKr और LoHa फ़ॉर्मैट; 28 या 40 ब्लॉक)। चुनते ही उसकी जाँच हो जाती है। 1.00 की ताक़त लेखक की सेटिंग है। LoRA मॉडल लोड होते समय उसके वज़न में मिला दिया जाता है, इसलिए नए LoRA (या नई ताक़त) के साथ पहला चित्र 10–15 सेकंड ज़्यादा लेता है; मिलाए गए वज़न 8-बिट ब्लॉक के रूप में रखे जाते हैं (आख़िरी LoRA के लिए लगभग 2 GB जगह)। LoRA का टेक्स्ट-एनकोडर वाला हिस्सा लागू नहीं होता।
+Mage-Flow-Edit	Mage-Flow-Edit
+Mage-Flow-Edit-Turbo (Microsoft, 4B, MIT license) draws pictures and edits photos by a prompt in 4 steps, about 12 seconds a picture. The text encoder, the ViT, the transformer and the VAE all run on the NPU; the download is about 8.7 GB. To edit a photo, pick it in the Edit a photo block and describe what to change.	Mage-Flow-Edit-Turbo (Microsoft, 4B, MIT लाइसेंस) प्रॉम्प्ट से तस्वीरें बनाता है और फ़ोटो संपादित करता है, 4 स्टेप में, प्रति तस्वीर लगभग 12 सेकंड। टेक्स्ट एनकोडर, ViT, ट्रांसफ़ॉर्मर और VAE सब NPU पर चलते हैं; डाउनलोड लगभग 8.7 GB का है। फ़ोटो संपादित करने के लिए "फ़ोटो संपादित करें" ब्लॉक में उसे चुनें और बताएँ कि क्या बदलना है।
+Mage-Flow sizes	Mage-Flow के आकार
+Both sides are multiples of 16 and the patch count (width/16 × height/16) is divisible by 32. For a picture: at most 6144 patches, for example 1536×1024. For editing: at most 3200 patches, for example 1024×768, because the photo is part of the computation too.	दोनों भुजाएँ 16 के गुणज हों और पैच की संख्या (चौड़ाई/16 × ऊँचाई/16) 32 से विभाज्य हो। तस्वीर के लिए: अधिकतम 6144 पैच, जैसे 1536×1024। संपादन के लिए: अधिकतम 3200 पैच, जैसे 1024×768, क्योंकि फ़ोटो भी गणना में शामिल होती है।
+Today	आज
+Yesterday	कल
+Menu	मेनू
+Prompt	प्रॉम्प्ट
+Pictures to edit	संपादित करने की तस्वीरें
+Size	आकार
+Swap	अदला-बदली
+Random	रैंडम
+Seed  (−1 = random)	Seed  (−1 = रैंडम)
+Pictures per run	हर बार कितनी तस्वीरें
+Turbo LoRA strength	टर्बो LoRA की ताकत
+Picture 1  ·  %d×%d	तस्वीर 1  ·  %d×%d
+Photo  ·  %d×%d	फ़ोटो  ·  %d×%d
+Picture 1	तस्वीर 1
+Photo	फ़ोटो
+Replace	बदलें
+Picture %d	तस्वीर %d
+Refer to the pictures in the prompt: "picture 1", "picture 2", e.g. "the character from picture 1 stands in the scene of picture 2".	प्रॉम्प्ट में तस्वीरों का हवाला दें: "तस्वीर 1", "तस्वीर 2", जैसे "तस्वीर 1 का किरदार तस्वीर 2 के दृश्य में खड़ा है"।
+The prompt says what to change, e.g. "make the sky a sunset".	प्रॉम्प्ट में बताएँ कि क्या बदलना है, जैसे "आसमान को सूर्यास्त जैसा कर दो"।
+the file is larger than 2 GB	फ़ाइल 2 GB से बड़ी है
+Which sampler is this LoRA made for?	यह LoRA किस सैंपलर के लिए बनी है?
+4 steps (like rapid-moss)	4 स्टेप (rapid-moss की तरह)
+8 steps (like DMD, needs 8 step)	8 स्टेप (DMD की तरह, 8 step चाहिए)
+8 steps need the MOSS 8 step add-on	8 स्टेप के लिए MOSS 8 step ऐड-ऑन चाहिए
+4 steps (like Lightning)	4 स्टेप (Lightning की तरह)
+8 steps (like plain Turbo)	8 स्टेप (सादे Turbo की तरह)
+Steps (%d–%d, default %d)	स्टेप (%d–%d, डिफ़ॉल्ट %d)
+Enter a number from %d to %d	%d से %d के बीच की संख्या दर्ज करें
+Custom value…	अपना मान…
+Enter a number from 1 to 20	1 से 20 के बीच की संख्या दर्ज करें
+Model catalog	मॉडल सूची
+None	कोई नहीं
+Pick a file…	फ़ाइल चुनें…
+Turbo LoRA	टर्बो LoRA
+~%d s	~%d सेकंड
+4 steps · no CFG · a picture in seconds	4 स्टेप · CFG नहीं · सेकंडों में एक तस्वीर
+20–30 steps · CFG and negative prompt	20–30 स्टेप · CFG और नेगेटिव प्रॉम्प्ट
+plain-sentence prompts, text in pictures	सामान्य वाक्यों में विवरण, तस्वीर में लिखावट
+photo editing, up to 3 pictures	फ़ोटो संपादन, अधिकतम 3 तस्वीरें
+4 steps · photo editing	4 स्टेप · फ़ोटो संपादन
+Too large: at most 65536 patches (e.g. 4096×4096)	बहुत बड़ा: अधिकतम 65536 पैच (जैसे 4096×4096)
+Tokens: %d / %d	टोकन: %d / %d
+  ·  negative: %d	  ·  नेगेटिव: %d
+  ·  too long	  ·  बहुत लंबा
+Loaded on the NPU, generation starts at once	NPU पर लोड है, जनरेशन तुरंत शुरू होगा
+Unloaded · loads itself when you generate (~5 s)	अनलोड · जनरेट करने पर अपने-आप लोड होगा (~5 सेकंड)
+Prompt too long: %d tokens, the limit is %d. Shorten it.	प्रॉम्प्ट बहुत लंबा है: %d टोकन, सीमा %d है। उसे छोटा करें।
+Preparing the LoRA… (once for this set)	LoRA तैयार हो रही है… (इस सेट के लिए एक बार)
+Preparing the turbo LoRA…	टर्बो LoRA तैयार हो रही है…
+Black (AMOLED)	काला (AMOLED)
+Accent colour from the system	सिस्टम से एक्सेंट रंग
+Taken from the wallpaper (Android 12 and newer)	वॉलपेपर से लिया गया (Android 12 और नया)
+Compatible: rank %d, %d of 32 blocks, %d host layers	संगत: रैंक %d, 32 में से %d ब्लॉक, %d होस्ट लेयर
+This LoRA is for another model. It does not fit Qwen-Image.	यह LoRA किसी दूसरे मॉडल के लिए है। यह Qwen-Image के साथ नहीं चलेगी।
+This file does not look like a Qwen-Image LoRA: the expected layers (transformer_blocks) are missing.	यह फ़ाइल Qwen-Image की LoRA जैसी नहीं लगती: अपेक्षित लेयर (transformer_blocks) नहीं हैं।
+Layer sizes do not match Qwen-Image (%s).	लेयर के आकार Qwen-Image से मेल नहीं खाते (%s)।
+The rank is too large (%s). Up to 128 is supported.	रैंक बहुत बड़ी है (%s)। 128 तक समर्थित है।
+The gate/proj layers take rank up to 64 (%s).	gate/proj लेयर अधिकतम रैंक 64 लेती हैं (%s)।
+The LoRA has blocks that Qwen-Image does not have (%s).	इस LoRA में ऐसे ब्लॉक हैं जो Qwen-Image में नहीं हैं (%s)।
+Search by name or author…	नाम या रचनाकार से खोजें…
+Installed	इंस्टॉल किए गए
+Fits this phone	इस फ़ोन के लिए उपयुक्त
+Models on the phone: %s GB  ·  free %.1f GB	फ़ोन पर मॉडल: %s GB  ·  खाली %.1f GB
+Old version	पुराना संस्करण
+%d of %d installed	%d में से %d इंस्टॉल
+Nothing found	कुछ नहीं मिला
+The first Anima model also fetches the shared files (%s GB): text encoder and VAE, once.	पहला Anima मॉडल साझा फ़ाइलें (%s GB) भी डाउनलोड करता है: टेक्स्ट एनकोडर और VAE, सिर्फ़ एक बार।
+partly	आंशिक
+GB	GB
+Install MOSS-Image first	पहले MOSS-Image इंस्टॉल करें
+Steps and the Turbo LoRA	स्टेप और टर्बो LoRA
+Only base models are downloaded. Speed comes from a separate Turbo LoRA: pick its file (.safetensors) in the row under the model; any LoRA made for that model works, for example Lightning for Qwen, 8-step DMD for MOSS-Image, Turbo v1.1 for Anima. The number of steps is set by hand in the Steps block: use what the LoRA was made for (usually 4 or 8). Without a Turbo LoRA more steps are needed (Anima also uses CFG). Fewer steps than the LoRA expects look blurry, more only cost time. The Turbo LoRA strength has a slider.	सिर्फ़ बेस मॉडल डाउनलोड होते हैं। गति एक अलग टर्बो LoRA से आती है: मॉडल के नीचे वाली पंक्ति में उसकी फ़ाइल (.safetensors) चुनें; उस मॉडल के लिए बनी कोई भी LoRA चलती है, जैसे Qwen के लिए Lightning, MOSS-Image के लिए 8-स्टेप DMD, Anima के लिए Turbo v1.1। स्टेप की संख्या "स्टेप" ब्लॉक में हाथ से तय होती है: वही रखें जिसके लिए LoRA बनी है (आमतौर पर 4 या 8)। टर्बो LoRA के बिना ज़्यादा स्टेप चाहिए (Anima में CFG भी लगता है)। LoRA की अपेक्षा से कम स्टेप धुँधली तस्वीर देते हैं, ज़्यादा सिर्फ़ समय खाते हैं। टर्बो LoRA की ताकत के लिए स्लाइडर है।
+The negative prompt field is shown for base Anima models without a Turbo LoRA, where CFG is used. With a Turbo LoRA CFG is off (scale 1), a negative prompt would change nothing and the field is hidden. Simply leave unwanted things out of the prompt.	नेगेटिव प्रॉम्प्ट का फ़ील्ड बिना टर्बो LoRA वाले Anima बेस मॉडलों में दिखता है, जहाँ CFG इस्तेमाल होता है। टर्बो LoRA के साथ CFG बंद रहता है (स्केल 1), नेगेटिव प्रॉम्प्ट कुछ नहीं बदलता और फ़ील्ड छिपा रहता है। जो नहीं चाहिए, उसे बस प्रॉम्प्ट में न लिखें।
+MOSS-Image 5B (Apache-2.0) is a second, larger model: describe pictures in plain sentences, not tags. The text encoder, the transformer and the decoder all run on the NPU. It needs about 14 GB of storage and was tested on a phone with 12 GB of RAM. Its weights are streamed from storage for every picture: about 30 s for 512×768, about 80 s for 1 Mpx. There is nothing to preload. For 4 or 8 steps pick a Turbo LoRA file (rapid-moss: 4 steps, the 8-step DMD by lodestones: 8 steps) and set the same number of steps.	MOSS-Image 5B (Apache-2.0) एक दूसरा, बड़ा मॉडल है: तस्वीरों का वर्णन टैग से नहीं, सामान्य वाक्यों में करें। टेक्स्ट एनकोडर, ट्रांसफ़ॉर्मर और डिकोडर सब NPU पर चलते हैं। इसे लगभग 14 GB स्टोरेज चाहिए और इसे 12 GB RAM वाले फ़ोन पर आज़माया गया है। हर तस्वीर के लिए वज़न स्टोरेज से पढ़े जाते हैं: 512×768 के लिए लगभग 30 सेकंड, 1 Mpx के लिए लगभग 80 सेकंड। पहले से कुछ लोड करने की ज़रूरत नहीं। 4 या 8 स्टेप के लिए टर्बो LoRA फ़ाइल चुनें (rapid-moss: 4 स्टेप, lodestones का 8-स्टेप DMD: 8 स्टेप) और उतने ही स्टेप रखें।
+Any size works: both sides are multiples of 16, at least 256, at most 6144 patches (width/16 × height/16), for example 1536×1024. The turbo adapters were trained at about 1 Mpx (1024×1024, 832×1216…), but smaller sizes also work. Sizes without a ready decoder are decoded in tiles, so the tone can shift slightly.	कोई भी आकार चलता है: दोनों भुजाएँ 16 के गुणज, कम से कम 256, अधिकतम 6144 पैच (चौड़ाई/16 × ऊँचाई/16), जैसे 1536×1024। टर्बो अडैप्टर लगभग 1 Mpx (1024×1024, 832×1216…) पर प्रशिक्षित हुए, पर छोटे आकार भी चलते हैं। जिन आकारों के लिए तैयार डिकोडर नहीं है, उन्हें टाइलों में डिकोड किया जाता है, इसलिए रंगत थोड़ी खिसक सकती है।
+Pick your own .safetensors file made for Anima (kohya, diffusers/PEFT, LoKr and LoHa formats; 28 or 40 blocks). It is checked as soon as you pick it. Strength 1.00 is the author's setting. A Turbo LoRA and a regular LoRA can be used together: they are folded into the weights in one pass. Folding happens on load: the first picture with a new set (or a new strength) waits about 12-13 s, with the status "Preparing the LoRA…". The folded weights are kept as 8-bit blocks (about 2 GB of storage) for the last set only: going back to an earlier set takes those seconds again. The text-encoder part of a LoRA is not applied.	Anima के लिए बनी अपनी .safetensors फ़ाइल चुनें (kohya, diffusers/PEFT, LoKr और LoHa फ़ॉर्मैट; 28 या 40 ब्लॉक)। चुनते ही उसकी जाँच होती है। ताकत 1.00 रचनाकार की सेटिंग है। टर्बो LoRA और सामान्य LoRA साथ इस्तेमाल हो सकती हैं: वे एक ही बार में वज़न में मिला दी जाती हैं। यह लोड होते समय होता है: नए सेट (या नई ताकत) की पहली तस्वीर को लगभग 12–13 सेकंड ज़्यादा लगते हैं, स्थिति में "LoRA तैयार हो रही है…" दिखता है। मिलाए हुए वज़न सिर्फ़ आख़िरी सेट के लिए 8-बिट ब्लॉक के रूप में (लगभग 2 GB स्टोरेज) रखे जाते हैं: पिछले सेट पर लौटने में ये सेकंड फिर लगते हैं। LoRA का टेक्स्ट-एनकोडर वाला हिस्सा लागू नहीं होता।
+Pick your own .safetensors file made for MOSS-Image (LoRAs for FLUX, SDXL and other models do not fit). It is checked as soon as you pick it, and if it does not fit the app says why. Strength 1.00 is the author's setting: lower is weaker, higher is stronger. The first picture with a new LoRA or strength spends about 15 s preparing it (temporary files of about 300 MB). The slots take a LoRA of rank up to 128; one LoRA replaces the Turbo slot. Using a LoRA is subject to its author's license.	MOSS-Image के लिए बनी अपनी .safetensors फ़ाइल चुनें (FLUX, SDXL और दूसरे मॉडलों की LoRA नहीं चलतीं)। चुनते ही उसकी जाँच होती है, और मेल न खाने पर ऐप वजह बताता है। ताकत 1.00 रचनाकार की सेटिंग है: कम करने पर कमज़ोर, बढ़ाने पर ज़्यादा असर। नई LoRA या नई ताकत की पहली तस्वीर तैयारी में लगभग 15 सेकंड लेती है (लगभग 300 MB की अस्थायी फ़ाइलें)। स्लॉट रैंक 128 तक की LoRA लेते हैं; एक LoRA टर्बो स्लॉट की जगह ले लेती है। LoRA का उपयोग उसके रचनाकार के लाइसेंस के अधीन है।
+Qwen-Image-2.1-Turbo	Qwen-Image-2.1-Turbo
+Qwen-Image 2.1 Turbo (Qwen team) draws legible text in pictures and follows long prompts written as plain sentences. For 4 steps pick a Turbo LoRA file (for example Lightning by LightX2V) in the row under the model; preparing it takes seconds and is kept in a small cache (about 16 MB). The text encoder, the ViT, the transformer and the VAE all run on the NPU; it needs about 14 GB of storage and a phone with 12 GB of RAM is recommended. Non-commercial use only (Qwen Research License).	Qwen-Image 2.1 Turbo (Qwen टीम) तस्वीरों में पढ़ने लायक लिखावट बनाता है और सामान्य वाक्यों में लिखे लंबे प्रॉम्प्ट का पालन करता है। 4 स्टेप के लिए मॉडल के नीचे वाली पंक्ति में टर्बो LoRA फ़ाइल चुनें (जैसे LightX2V की Lightning); तैयारी में कुछ सेकंड लगते हैं और वह छोटे कैश (लगभग 16 MB) में रखी जाती है। टेक्स्ट एनकोडर, ViT, ट्रांसफ़ॉर्मर और VAE सब NPU पर चलते हैं; लगभग 14 GB स्टोरेज चाहिए और 12 GB RAM वाला फ़ोन सुझाया जाता है। केवल गैर-व्यावसायिक उपयोग (Qwen Research License)।
+Not enough space for a copy of the file	फ़ाइल की प्रति के लिए पर्याप्त जगह नहीं है
+Copying the file…	फ़ाइल कॉपी हो रही है…
+The file does not fit: %s	फ़ाइल उपयुक्त नहीं है: %s
+Regular (20 steps, CFG and negative prompt; a Turbo LoRA can be added as a file)	सामान्य (20 चरण, CFG और नेगेटिव प्रॉम्प्ट; Turbo LoRA को फ़ाइल के रूप में जोड़ा जा सकता है)
+Already distilled Turbo (4 steps, no CFG)	पहले से डिस्टिल्ड Turbo (4 चरण, CFG नहीं)
+A BF16 / FP16 / FP32 file, blocks: %d (%s). Needs %.1f GB of free space, about a minute.	BF16 / FP16 / FP32 फ़ाइल, ब्लॉक: %d (%s)। %.1f GB खाली जगह चाहिए, लगभग एक मिनट लगेगा।
+What to pick.\n• Regular (base): a checkpoint without acceleration, as the author published it (on Civitai: base, v1.x and so on). It runs at 20-30 steps with CFG 3-5 for the best quality; add a Turbo LoRA file in the picture settings to speed it up.\n• Turbo: the author's name or description says turbo, 4 step or distilled, so the acceleration is already merged into the weights. It runs at 4 steps without CFG and is the fastest.\nNot sure? Pick Regular: a Turbo checkpoint works there too, you will just see extra fields (CFG, negative prompt).	क्या चुनें।\n• सामान्य (base): बिना गति-वृद्धि वाला चेकपॉइंट, जैसा लेखक ने प्रकाशित किया (Civitai पर: base, v1.x आदि)। सर्वोत्तम गुणवत्ता के लिए 20–30 चरण और CFG 3–5 पर चलता है; तेज़ करने के लिए चित्र सेटिंग में Turbo LoRA फ़ाइल जोड़ें।\n• Turbo: लेखक के नाम या विवरण में turbo, 4 step या distilled लिखा हो, यानी गति-वृद्धि पहले से वज़न में मिली हुई है। CFG के बिना 4 चरणों में चलता है और सबसे तेज़ है।\nसुनिश्चित नहीं हैं? सामान्य चुनें: Turbo चेकपॉइंट भी उसमें चलता है, बस कुछ अतिरिक्त फ़ील्ड (CFG, नेगेटिव प्रॉम्प्ट) दिखेंगे।
+Own Anima checkpoint	अपना Anima चेकपॉइंट
+Convert	कन्वर्ट करें
+Base files are needed	बेस फ़ाइलें चाहिए
+Every Anima model needs the common files: the text encoder and the VAE (about %.1f GB). Download them now and go on?	हर Anima मॉडल को साझा फ़ाइलें चाहिए: टेक्स्ट एनकोडर और VAE (लगभग %.1f GB)। अभी डाउनलोड करके आगे बढ़ें?
+Anima base files	Anima की बेस फ़ाइलें
+A model with this name exists: delete it or use another name	इस नाम का मॉडल पहले से है: उसे हटाएँ या दूसरा नाम रखें
+Not enough free space	पर्याप्त खाली जगह नहीं है
+Converting…	कन्वर्ट हो रहा है…
+Block %s of %s	ब्लॉक %s / %s
+Done: the model is added	हो गया: मॉडल जोड़ दिया गया
+Failed: %s	विफल: %s
+Sampler	सैम्पलर
+default	डिफ़ॉल्ट
+Scheduler	शेड्यूलर
+＋ Own Anima checkpoint (BF16/FP16)	＋ अपना Anima चेकपॉइंट (BF16/FP16)
+None · 6 steps	कोई नहीं · 6 चरण
+33B · 6 steps · pictures from 1 MP, minutes per picture	33B · 6 चरण · 1 MP से चित्र, प्रति चित्र कई मिनट
+Generation failed: %s (log files/h3/h3.log)	जनरेशन विफल: %s (लॉग files/h3/h3.log)
+In the queue: %d	कतार में: %d
+Enter a number	कोई संख्या दर्ज करें
+＋ Own Anima checkpoint (.safetensors, BF16/FP16)	＋ अपना Anima चेकपॉइंट (.safetensors, BF16/FP16)
+Own models: none yet. The “＋ Own Anima checkpoint” button above converts a .safetensors file on the phone.	अपने मॉडल: अभी कोई नहीं। ऊपर का “＋ अपना Anima चेकपॉइंट” बटन .safetensors फ़ाइल को सीधे फ़ोन पर कन्वर्ट करता है।
+Own models (%d)  %s	अपने मॉडल (%d)  %s
+%s · %d blocks · %s GB on the phone\nid: %s	%s · %d ब्लॉक · फ़ोन पर %s GB\nid: %s
+regular	सामान्य
+Delete "%s"? The model files are removed from the phone (the original checkpoint is not touched).	“%s” हटाएँ? मॉडल की फ़ाइलें फ़ोन से मिट जाएँगी (मूल चेकपॉइंट को छुआ नहीं जाएगा)।
+Width and height must be multiples of 32	चौड़ाई और ऊँचाई 32 के गुणज होने चाहिए
+Token count (%d) must be divisible by 32, e.g. 512×512, 768×1024, 1024×1024	टोकन की संख्या (%d) 32 से विभाज्य होनी चाहिए, जैसे 512×512, 768×1024, 1024×1024
+Too large: at most 4096 tokens (2048×2048)	बहुत बड़ा: अधिकतम 4096 टोकन (2048×2048)
+＋ Add	＋ जोड़ें
+Remove	हटाएँ
+Remove "%s" from the list?	“%s” को सूची से हटाएँ?
+Own .safetensors files for Anima (kohya, diffusers/PEFT, LoKr, LoHa): add as many as you need, each with its own switch and strength. They are folded into the model when it loads, so the first picture with a new set takes 10-15 seconds longer.	Anima के लिए अपनी .safetensors फ़ाइलें (kohya, diffusers/PEFT, LoKr, LoHa): जितनी चाहें जोड़ें, हर एक का अपना स्विच और अपनी ताक़त होती है। वे मॉडल लोड होते समय उसमें मिला दी जाती हैं, इसलिए नए सेट के साथ पहला चित्र 10–15 सेकंड ज़्यादा लेता है।
+Active: %d of %d. A new set or strength makes the first picture 10-15 seconds slower.	चालू: %d / %d। नया सेट या नई ताक़त पहले चित्र को 10–15 सेकंड धीमा कर देती है।
+Rename	नाम बदलें
+LoRA name	LoRA का नाम
+Keep metadata in the picture	चित्र में मेटाडेटा रखें
+The prompt, seed and model are written into the PNG so the settings can be restored from it. Off: the file stays clean (handy before sharing); the details are still kept in the app's gallery.	प्रॉम्प्ट, सीड और मॉडल PNG में लिखे जाते हैं ताकि उनसे सेटिंग वापस पाई जा सकें। बंद करने पर फ़ाइल साफ़ रहती है (शेयर करने से पहले उपयोगी); ब्योरा ऐप की गैलरी में बना रहता है।
+  ·  negative: %d / %d	  ·  नेगेटिव: %d / %d
+Presets ▾	तैयार ▾
+up to 0.5 MP	0.5 MP तक
+≈ 1 MP	≈ 1 MP
+≈ 2 MP	≈ 2 MP
+3+ MP	3+ MP
+Any size	कोई भी आकार
+No sizes match these filters	इन फ़िल्टर से कोई आकार नहीं मिला
+MP	MP
+＋ Own Anima checkpoint (BF16/FP16/FP32)	＋ अपना Anima चेकपॉइंट (BF16/FP16/FP32)
+＋ Own Anima checkpoint (.safetensors, BF16/FP16/FP32)	＋ अपना Anima चेकपॉइंट (.safetensors, BF16/FP16/FP32)
+Model name	मॉडल का नाम
+Reset	रीसेट करें
+Update for the shared files	साझा फ़ाइलों का अपडेट
+The text encoder / VAE changed in the catalog (%s GB). The update fixes, for example, noise on the second picture with a long prompt. The models stay as they are.	कैटलॉग में टेक्स्ट एन्कोडर और VAE बदल गए हैं (%s GB)। अपडेट से, जैसे, लंबे प्रॉम्प्ट वाली दूसरी तस्वीर में आने वाला शोर ठीक होता है। मॉडल जस के तस रहते हैं।
+Update  %s GB	अपडेट करें  %s GB
+Cancelled: you can resume	रद्द: आप फिर शुरू कर सकते हैं
+Shared files updated	साझा फ़ाइलें अपडेट हो गईं
+How many denoising steps the model takes. More steps: finer detail but a slower picture, and only up to a point. Use the number recommended for the model: base Anima usually wants 20–30, Turbo and Lightning models 4–8. An orange number means you changed the recommended value.	मॉडल कितने डीनॉइज़िंग चरण करता है। ज़्यादा चरण: बारीक डिटेल, पर तस्वीर धीमी बनती है, और वह भी एक सीमा तक। मॉडल के लिए सुझाई गई संख्या रखें: Anima बेस मॉडल को आमतौर पर 20–30, Turbo और Lightning को 4–8 चाहिए। नारंगी संख्या का मतलब है कि आपने सुझाया गया मान बदला है।
+How strictly the picture follows the prompt. Higher: closer to the description but harsher contrast and more artifacts; lower: freer and softer. Base models work well at about 3–5, Turbo models use 1. A value above 1 slows every step because the model runs twice (with and without the prompt), and only then is the negative prompt used.	तस्वीर प्रॉम्प्ट का कितना सख़्ती से पालन करती है। ज़्यादा: विवरण के करीब, पर कंट्रास्ट कड़ा और आर्टिफ़ैक्ट ज़्यादा; कम: ज़्यादा खुली और मुलायम। बेस मॉडल लगभग 3–5 पर अच्छा चलते हैं, Turbo मॉडल 1 इस्तेमाल करते हैं। 1 से ऊपर का मान हर चरण को धीमा करता है, क्योंकि मॉडल दो बार गणना करता है (प्रॉम्प्ट के साथ और बिना), और तभी नेगेटिव प्रॉम्प्ट काम करता है।
+The algorithm the model uses to walk from noise to the picture. Different samplers give a slightly different look and speed. euler is the safe default, euler_a and the dpm++ variants add more variation, lcm is for models made for very few steps.	वह एल्गोरिद्म जिससे मॉडल शोर से तस्वीर तक पहुँचता है। अलग सैम्प्लर थोड़ा अलग रूप और गति देते हैं। euler सुरक्षित डिफ़ॉल्ट है, euler_a और dpm++ रूप ज़्यादा विविधता लाते हैं, lcm बहुत कम चरणों वाले मॉडल के लिए है।
+How the steps are spread over the noise levels. “default” uses what the sampler normally takes. karras and exponential spend more steps on fine detail, simple and sgm_uniform spread them evenly. If unsure, leave it at default.	चरण शोर के स्तरों पर कैसे बँटे हैं। “डिफ़ॉल्ट” वही लेता है जो सैम्प्लर आमतौर पर लेता है। karras और exponential बारीक डिटेल पर ज़्यादा चरण लगाते हैं, simple और sgm_uniform बराबर बाँटते हैं। पक्का न हो तो डिफ़ॉल्ट रहने दें।
+The number that fixes the random noise the picture starts from. The same seed with the same prompt and settings gives the same picture. −1 picks a new random one every time; type a number to repeat or fine-tune a result.	वह संख्या जो उस यादृच्छिक शोर को तय करती है जिससे तस्वीर शुरू होती है। वही सीड, वही प्रॉम्प्ट और सेटिंग हों तो वही तस्वीर बनती है। −1 हर बार नया यादृच्छिक चुनता है; नतीजा दोहराने या सुधारने के लिए संख्या डालें।
+How many denoising steps the model takes. More steps: finer detail but a slower picture, and only up to a point. Use the number recommended for the model: fast models (Turbo, Lightning) need about 4–8 steps, regular ones 20–30. An orange number means you changed the recommended value.	मॉडल कितने डीनॉइज़िंग चरण करता है। ज़्यादा चरण: बारीक डिटेल, पर तस्वीर धीमी बनती है, और वह भी एक सीमा तक। मॉडल के लिए सुझाई गई संख्या रखें: तेज़ मॉडल (Turbo, Lightning) को लगभग 4–8 चरण चाहिए, सामान्य को 20–30। नारंगी संख्या का मतलब है कि आपने सुझाया गया मान बदला है।
+How strictly the picture follows the prompt. Higher: closer to the description but harsher contrast and more artifacts; lower: freer and softer. Regular models work well at about 3–5, fast (Turbo) models use 1. A value above 1 slows every step because the model runs twice (with and without the prompt), and only then is the negative prompt used.	तस्वीर प्रॉम्प्ट का कितना सख़्ती से पालन करती है। ज़्यादा: विवरण के करीब, पर कंट्रास्ट कड़ा और आर्टिफ़ैक्ट ज़्यादा; कम: ज़्यादा खुली और मुलायम। सामान्य मॉडल लगभग 3–5 पर अच्छा चलते हैं, तेज़ (Turbo) मॉडल 1 इस्तेमाल करते हैं। 1 से ऊपर का मान हर चरण को धीमा करता है, क्योंकि मॉडल दो बार गणना करता है (प्रॉम्प्ट के साथ और बिना), और तभी नेगेटिव प्रॉम्प्ट काम करता है।
+A LoRA is a small .safetensors file that changes a model's style or teaches it a character, object or look. Only files trained for the same model fit (a LoRA made for another model will not work). Add as many as you need: each has its own switch and strength (1.00 is the author's setting, lower is weaker, higher is stronger). A LoRA is merged into the model while it loads, so the first picture with a new set or strength takes a little longer. Using a LoRA is subject to its author's license.	LoRA एक छोटी .safetensors फ़ाइल है जो मॉडल की शैली बदलती है या उसे कोई किरदार, वस्तु या लुक सिखाती है। सिर्फ़ उसी मॉडल के लिए प्रशिक्षित फ़ाइलें चलती हैं (दूसरे मॉडल की LoRA काम नहीं करेगी)। जितनी चाहें जोड़ें: हर एक का अपना स्विच और ताकत है (1.00 लेखक की सेटिंग है, कम मतलब कमज़ोर, ज़्यादा मतलब मज़बूत)। LoRA मॉडल लोड होते समय उसमें मिला दी जाती है, इसलिए नए सेट या नई ताकत के साथ पहली तस्वीर थोड़ी देर से बनती है। LoRA का उपयोग उसके लेखक के लाइसेंस के अधीन है।
+Prompt templates	प्रॉम्प्ट टेम्पलेट
+Negative prompt templates	नेगेटिव प्रॉम्प्ट टेम्पलेट
+Save the current negative prompt	मौजूदा नेगेटिव प्रॉम्प्ट सहेजें
+Clear all	सब साफ़ करें
+Clear the prompt history? Pictures in the gallery stay.	प्रॉम्प्ट इतिहास साफ़ करें? गैलरी की तस्वीरें बनी रहेंगी।
+Pack all	सब पैक करें
+Nothing to pack	पैक करने को कुछ नहीं
+Packing %d of %d…	%d में से %d पैक हो रहा है…
+The archive is saved in Downloads: %d pictures, %.1f MB	आर्काइव डाउनलोड में सहेजा गया: %d तस्वीरें, %.1f MB
+Archive name	आर्काइव का नाम
+Saved to: %s (.zip)	यहाँ सहेजा जाएगा: %s (.zip)
+Pack	पैक करें
+The archive is saved: %d pictures, %.1f MB	आर्काइव सहेजा गया: %d तस्वीरें, %.1f MB
+Downloads	डाउनलोड
+Internal storage	इंटरनल स्टोरेज
+Where to save archives	आर्काइव कहाँ सहेजें
+Choose a folder…	फ़ोल्डर चुनें…
+Could not open the picture: %s	तस्वीर नहीं खुल सकी: %s
+Wallpaper	वॉलपेपर
+Own	अपना
+Choose a picture…	तस्वीर चुनें…
+Remove the wallpaper	वॉलपेपर हटाएँ
+Block transparency	ब्लॉक की पारदर्शिता
+Wallpaper dimming	वॉलपेपर का धुंधलापन
+Pinch to zoom, drag to move	ज़ूम के लिए दो उँगलियाँ, हिलाने के लिए एक उँगली
+Position and scale	स्थिति और स्केल
+Loaded	लोड है
+Unloaded	अनलोड है
+The model is distributed under the MiniMax-H3-Image Community License Agreement (the licence text downloads with the files). It must not be used in the United States, the European Union, the United Kingdom or South Korea, and its outputs must not be used to improve other AI models. Size: %s GB. Download?	यह मॉडल MiniMax-H3-Image Community License Agreement के तहत वितरित है (लाइसेंस का पाठ फ़ाइलों के साथ डाउनलोड होता है)। इसे अमेरिका, यूरोपीय संघ, यूनाइटेड किंगडम और दक्षिण कोरिया में इस्तेमाल नहीं किया जा सकता, और इसके नतीजों का उपयोग अन्य AI मॉडल सुधारने के लिए नहीं किया जा सकता। आकार: %s GB। डाउनलोड करें?
+Accept and download	स्वीकार करें और डाउनलोड करें
+Tokens per frame (%d) must be divisible by 32, e.g. 512×512, 1024×576, 768×768	प्रति फ़्रेम टोकन की संख्या (%d) 32 से विभाज्य होनी चाहिए, जैसे 512×512, 1024×576, 768×768
+Video too large: reduce the size or the frame count	वीडियो बहुत बड़ा है: आकार या फ़्रेम की संख्या घटाएँ
+Patch count (%d) must be divisible by 32, e.g. 512×512, 768×1024, 1024×1024	पैच की संख्या (%d) 32 से विभाज्य होनी चाहिए, जैसे 512×512, 768×1024, 1024×1024
+The picture is too large to upscale	चित्र बड़ा करने के लिए बहुत बड़ा है
+Too large for x4: choose x2	×4 के लिए बहुत बड़ा: ×2 चुनें
+Token count (%d) must be divisible by 32, e.g. 512×384, 384×512, 512×512	टोकन की संख्या (%d) 32 से विभाज्य होनी चाहिए, जैसे 512×384, 384×512, 512×512
+Cannot play the video	वीडियो चलाया नहीं जा सकता
+An upscale is already running	बड़ा करने का काम पहले से चल रहा है
+×4 · photo	×4 · फ़ोटो
+×4 · anime	×4 · एनीमे
+×2 · photo	×2 · फ़ोटो
+×2 · anime	×2 · एनीमे
+Upscale (Real-ESRGAN, NPU)	बड़ा करें (Real-ESRGAN, NPU)
+Download needed	डाउनलोड ज़रूरी है
+The upscaling network (%s, %d MB) is downloaded once from Hugging Face. Real-ESRGAN licence: BSD-3.	बड़ा करने वाला नेटवर्क (%s, %d MB) Hugging Face से एक बार डाउनलोड होता है। Real-ESRGAN लाइसेंस: BSD-3।
+anime	एनीमे
+photo	फ़ोटो
+Downloading…	डाउनलोड हो रहा है…
+Download failed: %s	डाउनलोड विफल: %s
+Upscaling…	बड़ा किया जा रहा है…
+Upscale failed: %s	बड़ा करना विफल: %s
+Done: a new picture in the gallery	हो गया: गैलरी में एक नया चित्र
+%d fps	%d fps
+%d frames (%.1f s at %d fps)	%d फ़्रेम (%d fps पर %.1f सेकंड)
+Frame rate	फ़्रेम दर
+Frames	फ़्रेम
+How many denoising steps the model takes. More steps: finer detail but a slower picture, and only up to a point. Use the number recommended for the model: fast models (Turbo, Lightning) need about 4–8 steps, regular ones 20–30.	मॉडल कितने शोर हटाने के चरण चलाता है। ज़्यादा चरण: बारीक विवरण, पर चित्र धीमा बनता है, और केवल एक सीमा तक। मॉडल के लिए सुझाई गई संख्या इस्तेमाल करें: तेज़ मॉडल (Turbo, Lightning) को लगभग 4–8 चरण चाहिए, सामान्य मॉडल को 20–30।
+Clip length (the list depends on the model: LTX 17–97 frames, Ref2VA 22–90). Longer clips make every step slower (attention grows with the number of frames) and the decoding longer, and limit the picture size that fits in memory.	क्लिप की लंबाई (सूची मॉडल पर निर्भर है: LTX 17–97 फ़्रेम, Ref2VA 22–90)। लंबी क्लिप हर चरण को धीमा करती है (अटेंशन फ़्रेम की संख्या के साथ बढ़ता है) और डिकोडिंग को लंबा, तथा मेमोरी में समाने वाले चित्र का आकार सीमित करती है।
+Frames per second of the finished MP4. It only changes the playback speed: the model was trained at 24 fps, so 24–25 looks the most natural and lower values give slow motion.	तैयार MP4 के प्रति सेकंड फ़्रेम। यह केवल प्लेबैक की गति बदलता है: मॉडल 24 fps पर प्रशिक्षित है, इसलिए 24–25 सबसे स्वाभाविक दिखता है और कम मान स्लो मोशन देते हैं।
+The photo is a reference: the person, animal or object in it appears in the video; say in the prompt what happens and how the camera moves. Take the setting from the prompt.	फ़ोटो एक संदर्भ है: उसमें मौजूद व्यक्ति, जानवर या वस्तु वीडियो में दिखाई देती है; विवरण में लिखें कि क्या होता है और कैमरा कैसे चलता है। परिवेश विवरण से लिया जाता है।
+Pick a reference photo (optional): the subject of the photo appears in the video. Without one the video is made from the prompt alone.	एक संदर्भ फ़ोटो चुनें (वैकल्पिक): फ़ोटो का विषय वीडियो में दिखाई देता है। इसके बिना वीडियो केवल विवरण से बनता है।
+The photo becomes the first frame of the video; say in the prompt what happens and how the camera moves.	फ़ोटो वीडियो का पहला फ़्रेम बन जाती है; विवरण में लिखें कि क्या होता है और कैमरा कैसे चलता है।
+Pick a photo to bring it to life (image to video). Without one the video is made from the prompt alone.	किसी फ़ोटो को जीवंत करने के लिए उसे चुनें (चित्र से वीडियो)। फ़ोटो के बिना वीडियो केवल विवरण से बनता है।
+33B · 4 steps · video from a prompt and a reference photo, no sound	33B · 4 चरण · विवरण और संदर्भ फ़ोटो से वीडियो, बिना आवाज़
+22B · 8 steps · 17-frame video, no sound	22B · 8 चरण · 17 फ़्रेम का वीडियो, बिना आवाज़
+5.6B · 16 steps · photorealism, text in pictures	5.6B · 16 चरण · फ़ोटो जैसा यथार्थवाद, चित्रों में लिखावट
+Create video  ·  ~%d s	वीडियो बनाएँ  ·  ~%d से.
+Generation failed: %s (log files/klein/klein.log)	जनरेशन विफल: %s (लॉग files/klein/klein.log)
+Decoding the video…	वीडियो डिकोड हो रहा है…
+The image encoder file (files/ltx/vae/etile.bin) is missing: image to video is unavailable	चित्र एनकोडर की फ़ाइल (files/ltx/vae/etile.bin) नहीं मिली: चित्र से वीडियो उपलब्ध नहीं है
+Saving the video…	वीडियो सहेजा जा रहा है…
+Generation failed: %s (log files/ltx/ltx.log)	जनरेशन विफल: %s (लॉग files/ltx/ltx.log)
+Decoding the video %d/%d…	वीडियो डिकोड हो रहा है %d/%d…
+The image encoder file (files/r2v/enc/henc.bin) is missing: the reference photo is unavailable	चित्र एनकोडर की फ़ाइल (files/r2v/enc/henc.bin) नहीं मिली: संदर्भ फ़ोटो उपलब्ध नहीं है
+Generation failed: %s (log files/r2v/r2v.log)	जनरेशन विफल: %s (लॉग files/r2v/r2v.log)
+Upscaler	बड़ा करने वाला टूल
+Enlarges a finished picture on the NPU. The button is in the picture viewer. BSD-3  ·  Xintao Wang et al.	तैयार चित्र को NPU पर बड़ा करता है। बटन चित्र दर्शक में है। BSD-3  ·  Xintao Wang व अन्य
+Anime	एनीमे
+%s / %s GB	%s / %s GB
+The model is distributed under the FLUX Kommunity License (Black Forest Labs; the licence text downloads with the files). Use is non-commercial (commercial use only on the licence's terms) and its outputs must not be used to train or improve other AI models. Size: %s GB. Download?	यह मॉडल FLUX Kommunity License के तहत वितरित है (Black Forest Labs; लाइसेंस का पाठ फ़ाइलों के साथ डाउनलोड होता है)। उपयोग गैर-व्यावसायिक है (व्यावसायिक उपयोग केवल लाइसेंस की शर्तों पर) और इसके आउटपुट का उपयोग अन्य AI मॉडलों को प्रशिक्षित या बेहतर करने में नहीं किया जा सकता। आकार: %s GB। डाउनलोड करें?
+The model is distributed under the LTX-2 Community License Agreement (Lightricks; the licence text downloads with the files): free for organisations with annual revenue under 10 million USD, and the use restrictions of the licence apply. The Gemma text encoder (Google) is used under the Gemma terms. Size: %s GB. Download?	यह मॉडल LTX-2 Community License Agreement के तहत वितरित है (Lightricks; लाइसेंस का पाठ फ़ाइलों के साथ डाउनलोड होता है): 10 मिलियन USD से कम वार्षिक राजस्व वाले संगठनों के लिए निःशुल्क, और लाइसेंस के उपयोग-प्रतिबंध लागू होते हैं। Gemma टेक्स्ट एनकोडर (Google) Gemma की शर्तों के तहत उपयोग होता है। आकार: %s GB। डाउनलोड करें?
+FLUX.3 Klein notices (changes made)	FLUX.3 Klein की सूचनाएँ (किए गए बदलाव)
+LTX-2.5 notices (changes made)	LTX-2.5 की सूचनाएँ (किए गए बदलाव)
+LTX-2.5 Video	LTX-2.5 Video
+LTX-2.5 (Lightricks, 22B, distilled) makes a short video from a prompt: 17–97 frames (17 by default), a frame rate of your choice for the MP4, no sound. The Gemma text encoder, the 48 DiT blocks (8 steps, no CFG) and the VAE run on the NPU; a whole clip takes about a minute and a half. The model files (about 27 GB) are put into files/ltx by hand; the model is not in the download catalog (LTX-2 Community License). The result is an MP4 next to a preview frame in the history (the ▶ button).	LTX-2.5 (Lightricks, 22B, डिस्टिल्ड) एक प्रॉम्प्ट से छोटा वीडियो बनाता है: 17–97 फ़्रेम (डिफ़ॉल्ट 17), MP4 के लिए आपकी पसंद की फ़्रेम दर, बिना आवाज़ के। Gemma टेक्स्ट एन्कोडर, 48 DiT ब्लॉक (8 चरण, बिना CFG) और VAE NPU पर चलते हैं; पूरी क्लिप में लगभग डेढ़ मिनट लगता है। मॉडल की फ़ाइलें (लगभग 27 GB) हाथ से files/ltx में रखी जाती हैं; मॉडल डाउनलोड कैटलॉग में नहीं है (LTX-2 Community License)। नतीजा इतिहास में प्रीव्यू फ़्रेम के बगल में एक MP4 होता है (▶ बटन)।
+MiniMax H3 Ref2VA Video	MiniMax H3 Ref2VA Video
+MiniMax-H3 Ref2VA (33B) makes a video from a prompt and, optionally, a reference photo: the person, animal or object in the photo appears in the video while the setting and the motion come from the prompt. 22–90 frames, 4 steps (distilled turbo LoRA, no CFG), no sound. The files (files/r2v) are put in by hand, the text encoder is shared with MiniMax-H3-Image (files/h3/te). MiniMax H3 Community licence: not for the US, EU, UK and Korea.	MiniMax-H3 Ref2VA (33B) विवरण से, और चाहें तो संदर्भ फ़ोटो से, वीडियो बनाता है: फ़ोटो में मौजूद व्यक्ति, जानवर या वस्तु वीडियो में दिखाई देती है, जबकि परिवेश और गति विवरण से आती है। 22–90 फ़्रेम, 4 चरण (डिस्टिल्ड turbo LoRA, CFG नहीं), बिना आवाज़। फ़ाइलें (files/r2v) हाथ से रखी जाती हैं, टेक्स्ट एनकोडर MiniMax-H3-Image के साथ साझा है (files/h3/te)। MiniMax H3 Community लाइसेंस: अमेरिका, EU, यूके और कोरिया के लिए नहीं।
+Ref2VA sizes	Ref2VA के आकार
+Both sides are multiples of 32, at least 256; the tokens per frame (width/32 × height/32) must be divisible by 32, e.g. 512×512, 768×512, 1024×576, 768×768, 1024×1024. At most 16000 tokens in total (latent frames × tokens per frame): 1024×576 gives 56 frames in ~20 minutes, 512×512 gives 22 frames in ~5 minutes. Clip length and size change the time almost quadratically.	दोनों भुजाएँ 32 की गुणज हों, कम से कम 256; प्रति फ़्रेम टोकन (चौड़ाई/32 × ऊँचाई/32) 32 से विभाज्य होने चाहिए, जैसे 512×512, 768×512, 1024×576, 768×768, 1024×1024। कुल अधिकतम 16000 टोकन (लेटेंट फ़्रेम × प्रति फ़्रेम टोकन): 1024×576 लगभग 20 मिनट में 56 फ़्रेम देता है, 512×512 लगभग 5 मिनट में 22 फ़्रेम। क्लिप की लंबाई और आकार समय को लगभग वर्गीय रूप से बदलते हैं।
+LTX sizes	LTX के आकार
+Both sides are multiples of 32, at least 256; the token count 3 × (width/32) × (height/32) must be divisible by 32, for example 512×384, 384×512, 512×512, 768×512, 768×768. Write the prompt in detail, in English: who, what they do, the light, the camera.	दोनों भुजाएँ 32 की गुणज हों, कम से कम 256; टोकन की संख्या 3 × (चौड़ाई/32) × (ऊँचाई/32) 32 से विभाज्य होनी चाहिए, जैसे 512×384, 384×512, 512×512, 768×512, 768×768। विवरण अंग्रेज़ी में विस्तार से लिखें: कौन, क्या कर रहा है, रोशनी, कैमरा।
+FLUX.3 Image Klein	FLUX.3 Image Klein
+FLUX.3 Image Klein (Black Forest Labs, 5.6B) is a photorealistic model that follows long prompts written as plain sentences and draws text. 16 steps, no CFG: about a minute for 512×512, 3–4 minutes for 1024×1024. The text encoder, the transformer and the decoder run on the NPU. FLUX Kommunity licence (non-commercial use only), so the model is installed by hand for now and is not in the catalog.	FLUX.3 Image Klein (Black Forest Labs, 5.6B) एक फ़ोटोरियलिस्टिक मॉडल है जो साधारण वाक्यों में लिखे लंबे प्रॉम्प्ट का पालन करता है और टेक्स्ट बनाता है। 16 चरण, बिना CFG: 512×512 के लिए लगभग एक मिनट, 1024×1024 के लिए 3–4 मिनट। टेक्स्ट एन्कोडर, ट्रांसफ़ॉर्मर और डिकोडर NPU पर चलते हैं। FLUX Kommunity लाइसेंस (केवल गैर-व्यावसायिक उपयोग), इसलिए मॉडल फ़िलहाल हाथ से इंस्टॉल किया जाता है और कैटलॉग में नहीं है।
+Klein sizes	Klein के आकार
+Both sides are multiples of 16, the patch count (width/16 × height/16) is divisible by 32 and at most 6144 (for example 1536×1024), at least 256 on each side. Write the prompt in detail, as one connected paragraph.	दोनों भुजाएँ 16 की गुणज हों, पैच की संख्या (चौड़ाई/16 × ऊँचाई/16) 32 से विभाज्य हो और अधिकतम 6144 (जैसे 1536×1024), प्रति भुजा कम से कम 256। विवरण विस्तार से, एक जुड़े हुए अनुच्छेद के रूप में लिखें।
+LTX-2.5 (Lightricks, 22B, distilled) makes a short video from a prompt: 17–97 frames (17 by default), a frame rate of your choice for the MP4, no sound. The Gemma text encoder, the 48 DiT blocks (8 steps, no CFG) and the VAE run on the NPU; a whole clip takes about a minute and a half. The model is in the download catalog (about 31 GB; LTX-2 Community License). The result is an MP4 next to a preview frame in the history (the ▶ button).	LTX-2.5 (Lightricks, 22B, डिस्टिल्ड) विवरण से एक छोटा वीडियो बनाता है: 17–97 फ़्रेम (डिफ़ॉल्ट 17), MP4 की फ़्रेम दर आपकी पसंद की, बिना आवाज़। Gemma टेक्स्ट एनकोडर, 48 DiT ब्लॉक (8 चरण, CFG नहीं) और VAE NPU पर चलते हैं; पूरी क्लिप में लगभग डेढ़ मिनट लगता है। मॉडल डाउनलोड सूची में है (लगभग 31 GB; LTX-2 Community License)। नतीजा इतिहास में पूर्वावलोकन फ़्रेम के पास एक MP4 है (▶ बटन)।
+FLUX.3 Image Klein (Black Forest Labs, 5.6B) is a photorealistic model that follows long prompts written as plain sentences and draws text. 16 steps, no CFG: about a minute for 512×512, 3–4 minutes for 1024×1024. The text encoder, the transformer and the decoder run on the NPU. The model is in the download catalog (about 9 GB). FLUX Kommunity licence: non-commercial use only.	FLUX.3 Image Klein (Black Forest Labs, 5.6B) फ़ोटो जैसा यथार्थवादी मॉडल है जो सामान्य वाक्यों में लिखे लंबे विवरण समझता है और लिखावट बनाता है। 16 चरण, CFG नहीं: 512×512 के लिए लगभग एक मिनट, 1024×1024 के लिए 3–4 मिनट। टेक्स्ट एनकोडर, ट्रांसफ़ॉर्मर और डिकोडर NPU पर चलते हैं। मॉडल डाउनलोड सूची में है (लगभग 9 GB)। FLUX Kommunity लाइसेंस: केवल गैर-व्यावसायिक उपयोग।
+Too large: at most %d patches together with the pictures	बहुत बड़ा: चित्रों के साथ मिलाकर अधिकतम %d पैच
+Mage-Flow-Edit-Turbo (Microsoft, 4B, MIT license) draws pictures and edits photos by a prompt in 4 steps, about 12 seconds a picture. The text encoder, the ViT, the transformer and the VAE all run on the NPU; the download is about 8.7 GB. To edit a photo, pick it in the Edit a photo block and describe what to change; you can add up to two more reference pictures and refer to them in the prompt ("picture 1", "picture 2").	Mage-Flow-Edit-Turbo (Microsoft, 4B, MIT लाइसेंस) प्रॉम्प्ट से तस्वीरें बनाता है और फ़ोटो संपादित करता है, 4 स्टेप में, प्रति तस्वीर लगभग 12 सेकंड। टेक्स्ट एनकोडर, ViT, ट्रांसफ़ॉर्मर और VAE सब NPU पर चलते हैं; डाउनलोड लगभग 8.7 GB का है। फ़ोटो संपादित करने के लिए "फ़ोटो संपादित करें" ब्लॉक में उसे चुनें और बताएँ कि क्या बदलना है।; आप दो और संदर्भ चित्र जोड़ सकते हैं और विवरण में उनका उल्लेख कर सकते हैं ("चित्र 1", "चित्र 2")।
+Both sides are multiples of 16 and the patch count (width/16 × height/16) is divisible by 32. The model works in windows, so there is no hard limit on the size: a picture, or an edit together with its pictures (each picture takes as many patches as the result), may have up to 24576 patches in all, for example 2048×2048 (about 3.5 minutes) or 1024×768 with three pictures. The bigger the size, the longer: the time grows about with the square of the patch count.	दोनों भुजाएँ 16 की गुणज हों और पैच की संख्या (चौड़ाई/16 × ऊँचाई/16) 32 से विभाज्य हो। मॉडल खिड़कियों में काम करता है, इसलिए आकार की कोई कठोर सीमा नहीं है: एक चित्र, या अपने चित्रों के साथ एक संपादन (हर चित्र उतने ही पैच लेता है जितने परिणाम), कुल मिलाकर अधिकतम 24576 पैच का हो सकता है, जैसे 2048×2048 (लगभग 3.5 मिनट) या तीन चित्रों के साथ 1024×768। आकार जितना बड़ा, समय उतना ज़्यादा: समय लगभग पैच की संख्या के वर्ग के अनुपात में बढ़ता है।
+The video is larger than 1920x1088: not supported	वीडियो 1920x1088 से बड़ा है: समर्थित नहीं
+Save to gallery	गैलरी में सेव करें
+Remove from favourites	पसंदीदा से हटाएँ
+Add to favourites	पसंदीदा में जोड़ें
+Reuse (prompt and seed)	फिर से उपयोग करें (प्रॉम्प्ट और सीड)
+Upscale…	बड़ा करें…
+×2 · SeedVR2 (diffusion, best quality)	×2 · SeedVR2 (डिफ़्यूज़न, सबसे अच्छी क्वालिटी)
+Upscale (NPU)	बड़ा करें (NPU)
+The SeedVR2 model (about 3.6 GB) is not installed yet: the files must be in files/seedvr2 (pack/, vae/). Download from the catalog will come later.	SeedVR2 मॉडल (लगभग 3.6 GB) अभी इंस्टॉल नहीं है: फ़ाइलें files/seedvr2 (pack/, vae/) में होनी चाहिए। कैटलॉग से डाउनलोड बाद में आएगा।
+Preparing…	तैयारी हो रही है…
+Again (new seed)	फिर से (नया सीड)
+Tags from a picture	तस्वीर से टैग
+Upscale	बड़ा करें
+Format for this model	इस मॉडल के लिए फ़ॉर्मैट
+Template	टेम्पलेट
+Example 	उदाहरण 
+The WD EVA02 Tagger v3 model (SmilingWolf, Apache-2.0, %d MB, converted for the NPU) is downloaded once. It finds the Danbooru tags of a picture: use them in the prompt for Anima. It takes about 3 seconds.	WD EVA02 Tagger v3 मॉडल (SmilingWolf, Apache-2.0, %d MB, NPU के लिए बदला गया) एक बार डाउनलोड होता है। यह तस्वीर के Danbooru टैग ढूँढता है: उन्हें Anima के प्रॉम्प्ट में इस्तेमाल करें। इसमें लगभग 3 सेकंड लगते हैं।
+Finding the tags…	टैग ढूँढे जा रहे हैं…
+About 5 seconds	लगभग 5 सेकंड
+no tags found	कोई टैग नहीं मिला
+Tags of the picture	तस्वीर के टैग
+Use it	इस्तेमाल करें
+Add	जोड़ें
+Negative prompt for Turbo (NAG, experiment)	Turbo के लिए नेगेटिव प्रॉम्प्ट (NAG, प्रयोग)
+Works on Turbo without CFG: the text attention is run once more for the negative prompt (its field appears under the prompt), with no second pass of the model. Strength: how hard to push away from the negative. Limit (tau): caps over-burning. Blend (alpha): share of the NAG result. For now about twice as slow as plain Turbo. For Anima 2B 3 / 1.75 / 0.2 works.	बिना CFG वाले Turbo पर काम करता है: नेगेटिव प्रॉम्प्ट के लिए टेक्स्ट अटेंशन एक बार और चलता है (उसका फ़ील्ड प्रॉम्प्ट के नीचे दिखता है), मॉडल का दूसरा पास नहीं होता। ताकत: नेगेटिव से कितना दूर धकेलना है। सीमा (tau): ज़्यादा जलने से रोकती है। मिश्रण (alpha): NAG नतीजे का हिस्सा। फ़िलहाल सामान्य Turbo से लगभग दोगुना धीमा। Anima 2B के लिए 3 / 1.75 / 0.2 काम करता है।
+Limit tau	सीमा tau
+Blend alpha	मिश्रण alpha
+Image	तस्वीर
+Video	वीडियो
+Picture	तस्वीर
+Not chosen	चुनी नहीं गई
+Choose from the phone…	फ़ोन से चुनें…
+Choose from the app gallery	ऐप की गैलरी से चुनें
+Method	तरीका
+photo (fast)	फ़ोटो (तेज़)
+anime (fast)	एनिमे (तेज़)
+diffusion, best quality	डिफ़्यूज़न, सबसे अच्छी क्वालिटी
+Scale	स्केल
+Result: %d×%d	नतीजा: %d×%d
+Cannot open the picture	तस्वीर खुल नहीं सकती
+%d×%d	%d×%d
+own picture	अपनी तस्वीर
+Cannot open: %s	खोल नहीं सके: %s
+Choose a picture first	पहले एक तस्वीर चुनें
+%d×%d → %d×%d	%d×%d → %d×%d
+The gallery is empty	गैलरी खाली है
+before	पहले
+after	बाद में
+Video · more frames per second (RIFE)	वीडियो · प्रति सेकंड ज़्यादा फ़्रेम (RIFE)
+The NPU draws new frames between every pair: smoother motion. The sound is kept.	NPU हर जोड़ी के बीच नए फ़्रेम बनाता है: गति ज़्यादा सहज होती है। आवाज़ बनी रहती है।
+No video chosen	कोई वीडियो नहीं चुना
+Choose a video…	वीडियो चुनें…
+Choose a video from the app gallery	ऐप की गैलरी से वीडियो चुनें
+Frame rate multiplier	फ़्रेम दर का गुणक
+Add frames	फ़्रेम जोड़ें
+Cannot open the video: %s	वीडियो खुल नहीं सका: %s
+%d×%d: larger than 1920x1088, not supported	%d×%d: 1920x1088 से बड़ा, समर्थित नहीं
+%d×%d, %d → %d fps, %d s of video · about %d min	%d×%d, %d → %d fps, %d सेकंड का वीडियो · लगभग %d मिनट
+Choose a video first	पहले एक वीडियो चुनें
+The video is too large	वीडियो बहुत बड़ा है
+Something is already running	कुछ पहले से चल रहा है
+Cannot reach the file list (no network?)	फ़ाइल सूची तक नहीं पहुँच सके (नेटवर्क नहीं?)
+The RIFE v4.6 network for %d×%d (%d MB, MIT) is downloaded once from Hugging Face.	%d×%d के लिए RIFE v4.6 नेटवर्क (%d MB, MIT) Hugging Face से एक बार डाउनलोड होता है।
+Frame %d of ~%d · %d s	फ़्रेम %d / ~%d · %d सेकंड
+Frame %d · %d s	फ़्रेम %d · %d सेकंड
+Done: a new video in the gallery	हो गया: गैलरी में नया वीडियो
+Danbooru tags separated by commas, English, lowercase, with spaces (long hair). Order: subject count, hair, eyes, clothing, pose, setting, lighting. The app adds the quality tags itself.	कॉमा से अलग किए Danbooru टैग, अंग्रेज़ी में, छोटे अक्षरों में, स्पेस के साथ (long hair)। क्रम: पात्रों की संख्या, बाल, आँखें, कपड़े, मुद्रा, परिवेश, रोशनी। क्वालिटी टैग ऐप खुद जोड़ता है।
+One detailed paragraph of plain English sentences (60-90 words): who and how they look, clothing, pose and action, setting, light and colour, mood, style. Put text to render in quotes.	साधारण अंग्रेज़ी वाक्यों का एक विस्तृत अनुच्छेद (60–90 शब्द): कौन और कैसा दिखता है, कपड़े, मुद्रा और क्रिया, परिवेश, रोशनी और रंग, माहौल, शैली। जो टेक्स्ट बनाना है उसे उद्धरण चिह्नों में रखें।
+Editing: a short English instruction saying what to change and what to keep. Refer to extra pictures as "picture 1", "picture 2".	संपादन: एक छोटा अंग्रेज़ी निर्देश कि क्या बदलना है और क्या रखना है। अतिरिक्त तस्वीरों को "picture 1", "picture 2" कहें।
+One paragraph in present tense, 4-8 English sentences: the shot, scene and light, the action (a verb in every sentence), the character, camera movement, audio. Put speech in quotes.	वर्तमान काल में एक अनुच्छेद, 4–8 अंग्रेज़ी वाक्य: शॉट, दृश्य और रोशनी, क्रिया (हर वाक्य में एक क्रिया), पात्र, कैमरे की गति, ऑडियो। संवाद उद्धरण चिह्नों में रखें।
+Three fields in order, in English: integrated_multimodal_description (shots [Shot 1], [Shot 2] At 00:03.500…, camera, speech as <d>[English] …</d> with a speaker (S1)), overall_soundscape (ambient sounds only), non_diegetic_music.	अंग्रेज़ी में क्रम से तीन फ़ील्ड: integrated_multimodal_description (शॉट [Shot 1], [Shot 2] At 00:03.500…, कैमरा, संवाद वक्ता (S1) के साथ <d>[English] …</d> के रूप में), overall_soundscape (केवल परिवेश की आवाज़ें), non_diegetic_music।
+With a reference photo: six sections in order (subject_definitions, summary, retention_analysis, detailed_description, overall_soundscape, non_diegetic_music); the photo is <Picture 1>. Without a photo: the three fields of H3 (see example 1).	संदर्भ फ़ोटो के साथ: क्रम से छह खंड (subject_definitions, summary, retention_analysis, detailed_description, overall_soundscape, non_diegetic_music); फ़ोटो <Picture 1> है। फ़ोटो के बिना: H3 के तीन फ़ील्ड (उदाहरण 1 देखें)।
+The picture is too large for SeedVR2: the result is limited to about 4 megapixels (2048×2048)	तस्वीर SeedVR2 के लिए बहुत बड़ी है: नतीजा लगभग 4 मेगापिक्सेल (2048×2048) तक सीमित है
+Encoding %s/%s	एन्कोड हो रहा है %s/%s
+Restoring (DiT)…	बहाल किया जा रहा है (DiT)…
+Decoding %s/%s	डिकोड हो रहा है %s/%s
+More frames in a video (Upscale → Video)	वीडियो में ज़्यादा फ़्रेम (बड़ा करें → वीडियो)
+In the menu → Upscale → Video the RIFE v4.6 network (hzwer, MIT) draws new frames between every pair of frames of your clip: x2 or x4, so motion gets smoother (12 → 24 or 48 frames per second). It runs on the NPU, the sound is kept and the result goes to the gallery. Videos up to 1920x1088 work; a small network (12-40 MB) is downloaded for each size. About a minute and a half for 3 seconds of HD video at x4, several times faster for small sizes. Hard cuts are not interpolated. The picture size does not change: only the smoothness improves.	मेनू → बड़ा करें → वीडियो में RIFE v4.6 नेटवर्क (hzwer, MIT) आपकी क्लिप के हर दो फ्रेम के बीच नए फ्रेम बनाता है: x2 या x4, जिससे गति अधिक सहज होती है (12 → 24 या 48 फ्रेम प्रति सेकंड)। यह NPU पर चलता है, ध्वनि बनी रहती है और नतीजा गैलरी में जाता है। 1920x1088 तक के वीडियो काम करते हैं; हर आकार के लिए एक छोटा नेटवर्क (12–40 MB) डाउनलोड होता है। x4 पर 3 सेकंड के HD वीडियो के लिए लगभग डेढ़ मिनट, छोटे आकार में काफ़ी तेज़। अचानक कट इंटरपोलेट नहीं होते। चित्र का आकार नहीं बदलता: केवल सहजता बढ़ती है।
+Tags from a picture (photo button)	तस्वीर से टैग (फ़ोटो बटन)
+The picture button above the prompt field picks a photo and finds its Danbooru tags with the WD EVA02 Tagger v3 model (SmilingWolf, Apache-2.0): they replace the prompt or are added to it (for Anima). The model runs on the NPU, about 3 seconds, and is downloaded once (674 MB). Thresholds: normal tags from 0.35, characters from 0.85. Ratings are not included.	प्रॉम्प्ट फ़ील्ड के ऊपर का तस्वीर बटन एक फ़ोटो चुनता है और WD EVA02 Tagger v3 मॉडल (SmilingWolf, Apache-2.0) से उसके Danbooru टैग ढूँढता है: वे प्रॉम्प्ट की जगह लेते हैं या उसमें जुड़ जाते हैं (Anima के लिए)। मॉडल NPU पर चलता है, लगभग 3 सेकंड में, और एक बार डाउनलोड होता है (674 MB)। सीमाएँ: सामान्य टैग 0.35 से, पात्र 0.85 से। उम्र की रेटिंग शामिल नहीं हैं।
+The video is larger than 1280x768 (720p): not supported	वीडियो 1280x768 (720p) से बड़ा है: समर्थित नहीं
+%d×%d: larger than 1280x768 (720p), not supported	%d×%d: 1280x768 (720p) से बड़ा, समर्थित नहीं
+In the menu → Upscale → Video the RIFE v4.6 network (hzwer, MIT) draws new frames between every pair of frames of your clip: x2 or x4, so motion gets smoother (12 → 24 or 48 frames per second). It runs on the NPU, the sound is kept and the result goes to the gallery. Videos up to 1280x768 (720p) work; a small network (12-40 MB) is downloaded for each size. About a minute and a half for 3 seconds of HD video at x4, several times faster for small sizes. Hard cuts are not interpolated. The picture size does not change: only the smoothness improves.	मेन्यू → बड़ा करें → वीडियो में RIFE v4.6 नेटवर्क (hzwer, MIT) आपकी क्लिप के हर फ़्रेम जोड़े के बीच नए फ़्रेम बनाता है: x2 या x4, ताकि गति ज़्यादा सहज हो (12 → 24 या 48 फ़्रेम प्रति सेकंड)। यह NPU पर चलता है, आवाज़ बनी रहती है और नतीजा गैलरी में जाता है। 1280x768 (720p) तक के वीडियो काम करते हैं; हर आकार के लिए एक छोटा नेटवर्क (12–40 MB) डाउनलोड होता है। x4 पर 3 सेकंड के HD वीडियो के लिए लगभग डेढ़ मिनट, छोटे आकारों में कई गुना तेज़। अचानक कट इंटरपोलेट नहीं होते। तस्वीर का आकार नहीं बदलता: केवल सहजता बेहतर होती है।
+SeedVR2 needs a download: the model (about 3.6 GB, Apache 2.0, converted for the NPU) is downloaded once from Hugging Face. Better on Wi-Fi.	SeedVR2 के लिए डाउनलोड ज़रूरी है: मॉडल (लगभग 3.6 GB, Apache 2.0, NPU के लिए बदला गया) Hugging Face से एक बार डाउनलोड होता है। Wi-Fi पर बेहतर।
+Not enough free space: about %.1f GB are needed	पर्याप्त खाली जगह नहीं है: लगभग %.1f GB चाहिए
+SeedVR2: %.1f of %.1f GB	SeedVR2: %.1f / %.1f GB
+Install MiniMax-H3-Image first: the video model uses its text encoder.	पहले MiniMax-H3-Image इंस्टॉल करें: वीडियो मॉडल उसके टेक्स्ट एन्कोडर का उपयोग करता है।
+The model is distributed under the MiniMax-H3 Community License Agreement (the licence text downloads with the files). It must not be used in the United States, the European Union, the United Kingdom or South Korea, and its outputs must not be used to improve other AI models. Size: %s GB. Download?	यह मॉडल MiniMax-H3 Community License Agreement के तहत वितरित किया जाता है (लाइसेंस का पाठ फ़ाइलों के साथ डाउनलोड होता है)। इसे अमेरिका, यूरोपीय संघ, यूनाइटेड किंगडम या दक्षिण कोरिया में उपयोग नहीं किया जा सकता, और इसके नतीजों का उपयोग दूसरे AI मॉडल सुधारने के लिए नहीं किया जा सकता। आकार: %s GB। डाउनलोड करें?
+MiniMax-H3 Ref2VA (33B) makes a video from a prompt and, optionally, a reference photo: the person, animal or object in the photo appears in the video while the setting and the motion come from the prompt. 22–90 frames, 4 steps (distilled turbo LoRA, no CFG), no sound. It is downloaded from the Models screen after MiniMax-H3-Image: they share the text encoder. MiniMax H3 Community licence: not for the US, EU, UK and Korea.	MiniMax-H3 Ref2VA (33B) एक प्रॉम्प्ट और, वैकल्पिक रूप से, एक संदर्भ फ़ोटो से वीडियो बनाता है: फ़ोटो का व्यक्ति, जानवर या वस्तु वीडियो में दिखता है, जबकि परिवेश और गति प्रॉम्प्ट से आती है। 22–90 फ़्रेम, 4 चरण (डिस्टिल्ड turbo LoRA, बिना CFG), बिना आवाज़ के। यह «मॉडल» स्क्रीन पर MiniMax-H3-Image के बाद डाउनलोड होता है: दोनों टेक्स्ट एन्कोडर साझा करते हैं। MiniMax H3 Community लाइसेंस: अमेरिका, EU, यूके और कोरिया के लिए नहीं।
+A diffusion upscaler: the best quality, slower. Pick it on the Upscale screen. Apache 2.0  ·  ByteDance Seed	डिफ़्यूज़न आधारित अपस्केलर: सबसे अच्छी क्वालिटी, थोड़ा धीमा। इसे «बड़ा करें» स्क्रीन पर चुनें। Apache 2.0  ·  ByteDance Seed
+The model did not load	मॉडल लोड नहीं हुआ
+Chip %s. It may not be supported.\n\n%s	चिप %s। हो सकता है यह समर्थित न हो।\n\n%s
+No internet: the saved catalog is shown. Downloads are unavailable, models can be deleted.	इंटरनेट नहीं है: सहेजा हुआ कैटलॉग दिखाया जा रहा है। डाउनलोड संभव नहीं है, मॉडल हटाए जा सकते हैं।
+The size includes the MiniMax-H3 text encoder (%s GB), which is downloaded with the video model: the whole MiniMax-H3-Image is not needed.	आकार में MiniMax-H3 टेक्स्ट एन्कोडर (%s GB) शामिल है, जो वीडियो मॉडल के साथ डाउनलोड होता है: पूरा MiniMax-H3-Image ज़रूरी नहीं है।
+The MiniMax-H3-Image catalog entry is not available	MiniMax-H3-Image की कैटलॉग प्रविष्टि उपलब्ध नहीं है
+Stop the generation? The progress is lost and the model unloads.	जनरेशन रोकें? प्रगति खो जाएगी और मॉडल अनलोड हो जाएगा।
+Keep going	जारी रखें
+Tags from a picture (WD Tagger)	चित्र से टैग (WD Tagger)
+Finds Danbooru tags for a prompt from a picture on the NPU, about 3 seconds. The button is next to the prompt field. Apache 2.0  ·  SmilingWolf, WD EVA02-Large Tagger v3	NPU पर किसी चित्र से प्रॉम्प्ट के लिए Danbooru टैग ढूँढता है, लगभग 3 सेकंड। बटन प्रॉम्प्ट फ़ील्ड के पास है। Apache 2.0  ·  SmilingWolf, WD EVA02-Large Tagger v3
+Delete “%s”? The files have to be downloaded again.	“%s” हटाएँ? फ़ाइलें दोबारा डाउनलोड करनी होंगी।
+Import a model from a folder (made by Export)	फ़ोल्डर से मॉडल इम्पोर्ट करें (एक्सपोर्ट से बना)
+Cancelled	रद्द किया गया
+Export: %s	एक्सपोर्ट: %s
+The model was saved to the chosen folder	मॉडल चुने गए फ़ोल्डर में सहेजा गया
+Importing a model	मॉडल इम्पोर्ट हो रहा है
+Imported: %s	इम्पोर्ट हुआ: %s
+Export	एक्सपोर्ट
+The model has no files	मॉडल में कोई फ़ाइल नहीं है
+Could not create the folder	फ़ोल्डर नहीं बनाया जा सका
+Could not create the file 	फ़ाइल नहीं बनाई जा सकी: 
+Could not write the model description	मॉडल का विवरण नहीं लिखा जा सका
+Could not create the folder 	फ़ोल्डर नहीं बनाया जा सका: 
+This folder has no hexanima-model.json: pick the folder an export made	इस फ़ोल्डर में hexanima-model.json नहीं है: एक्सपोर्ट से बना फ़ोल्डर चुनें
+Unknown export format	अज्ञात एक्सपोर्ट प्रारूप
+The folder has no file 	फ़ोल्डर में फ़ाइल नहीं है: 
+The file is damaged: 	फ़ाइल क्षतिग्रस्त है: 
+Smoother video (RIFE ×2 / ×4)	अधिक सहज वीडियो (RIFE ×2 / ×4)
+Draws new frames between the frames of your clip on the NPU: motion gets smoother. Menu → Upscale → Video. Every video size has its own small network (12–40 MB); here all of them can be downloaded at once. MIT  ·  hzwer, Practical-RIFE v4.6	NPU पर आपकी क्लिप के फ्रेमों के बीच नए फ्रेम बनाता है: गति अधिक सहज होती है। मेनू → बड़ा करें → वीडियो। हर वीडियो आकार का अपना छोटा नेटवर्क (12–40 MB) है; यहाँ सभी एक साथ डाउनलोड हो सकते हैं। MIT  ·  hzwer, Practical-RIFE v4.6
+Networks: %d of %d	नेटवर्क: %d / %d
+Download all	सब डाउनलोड करें
+Phone gallery (Pictures/Anima)	फ़ोन गैलरी (Pictures/Anima)
+Where to save pictures	चित्र कहाँ सहेजें
+Saved: %s	सहेजा गया: %s
+Save right after generating	बनते ही तुरंत सहेजें
+Every finished picture and video is copied to the place chosen above by itself, without tapping Download. They stay in the app gallery either way.	हर तैयार चित्र और वीडियो ऊपर चुनी जगह पर अपने आप कॉपी हो जाता है, «डाउनलोड» दबाए बिना। ऐप गैलरी में वे हर हाल में रहते हैं।
+Applies to the next run: %d	अगली जनरेशन पर लागू होगा: %d
+Time calibration	समय कैलिब्रेशन
+No suitable sizes for this model	इस मॉडल के लिए उपयुक्त आकार नहीं हैं
+Model “%s”: %d short runs (%s), about %d s. The pictures appear in the history. Afterwards the time on the Generate button is more exact for this phone.	मॉडल “%s”: %d छोटी जनरेशन (%s), लगभग %d सेकंड। चित्र इतिहास में दिखेंगे। इसके बाद «जनरेट» बटन पर समय इस फ़ोन के लिए ज़्यादा सटीक होगा।
+Start	शुरू करें
+Calibration done: the time on the button is more exact now	कैलिब्रेशन पूरा: बटन पर समय अब ज़्यादा सटीक है
+Calibration stopped	कैलिब्रेशन रोका गया
+  (text %.1f · DiT %.1f · decode %.1f s)	  (टेक्स्ट %.1f · DiT %.1f · डिकोड %.1f सेकंड)

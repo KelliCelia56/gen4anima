@@ -1,0 +1,673 @@
+Select	Chọn
+History	Lịch sử
+Select all	Chọn tất cả
+Done	Xong
+Selected: %d	Đã chọn: %d
+Restore	Khôi phục
+Delete forever	Xóa vĩnh viễn
+Delete %d forever?	Xóa vĩnh viễn %d mục?
+Saved to gallery: %d	Đã lưu vào thư viện: %d
+Move %d to trash?	Chuyển %d mục vào thùng rác?
+Yes	Có
+Cancel	Hủy
+All	Tất cả
+★ Favourites	★ Yêu thích
+Trash	Thùng rác
+Kept for 30 days	Lưu giữ 30 ngày
+Empty	Dọn sạch
+Empty the trash for good?	Dọn sạch thùng rác hoàn toàn?
+Nothing here yet.\nPictures appear here; they reach the phone gallery only after Download.	Chưa có gì.\nẢnh xuất hiện ở đây và chỉ vào thư viện điện thoại sau khi bấm «Tải xuống».
+No favourites.\nStar a picture to keep it here.	Chưa có mục yêu thích.\nGắn sao cho ảnh để giữ ở đây.
+Trash is empty.	Thùng rác trống.
+  ·  %.1f s	  ·  %.1f giây
+Delete forever?	Xóa vĩnh viễn?
+Download	Tải xuống
+Saved to gallery: Pictures/Anima	Đã lưu vào thư viện: Pictures/Anima
+Share	Chia sẻ
+Favourite	Yêu thích
+Reuse settings	Dùng lại cài đặt này
+Move to trash	Chuyển vào thùng rác
+Load	Tải
+Checking…	Đang kiểm tra…
+Your picture will appear here	Ảnh của bạn sẽ hiện ở đây
+PROMPT	MÔ TẢ
+Clear	Xóa
+SIZE	KÍCH THƯỚC
+Custom	Tùy chỉnh
+width	rộng
+height	cao
+SEED  ·  -1 = random	SEED  ·  -1 = ngẫu nhiên
+RAM  total %.1f  ·  used %.1f  ·  free %.1f GB	RAM  tổng %.1f  ·  đã dùng %.1f  ·  còn trống %.1f GB
+Models	Mô hình
+Info	Thông tin
+Language: %s	Ngôn ngữ: %s
+Wait for the generation to finish	Hãy đợi quá trình tạo ảnh kết thúc
+Language	Ngôn ngữ
+no model	chưa có mô hình
+Model catalog…	Danh mục mô hình…
+Model	Mô hình
+Size: at least 256 on each side	Kích thước: tối thiểu 256 mỗi cạnh
+Width and height must be multiples of 16	Chiều rộng và chiều cao phải là bội số của 16
+Patch count (%d) must be divisible by 32, e.g. 640×640, 1024×1024, 704×832	Số patch (%d) phải chia hết cho 32, ví dụ 640×640, 1024×1024, 704×832
+Too large: at most 6144 patches (e.g. 1536×960)	Quá lớn: tối đa 6144 patch (ví dụ 1536×960)
+Get a model	Tải mô hình
+Generate  ·  ~%d s	Tạo ảnh  ·  ~%d giây
+Model is loaded on the NPU, generation starts at once	Mô hình đã được nạp vào NPU, bắt đầu tạo ảnh ngay
+Model is unloaded: it loads itself when you generate (~5 s)	Mô hình chưa nạp: sẽ tự nạp khi tạo ảnh (~5 giây)
+Unload	Gỡ nạp
+Generating…	Đang tạo…
+Shell does not start: %s	Không khởi động được shell: %s
+Switching model…	Đang đổi mô hình…
+Loading the model…	Đang nạp mô hình…
+Unloading the model…	Đang gỡ nạp mô hình…
+Enter a prompt	Hãy nhập mô tả
+Starting…	Đang bắt đầu…
+Saving…	Đang lưu…
+Decoding…	Đang giải mã…
+Step %d/%d	Bước %d/%d
+Encoding the text…	Đang mã hóa văn bản…
+Generation failed (log: files/anima/animad.log)	Tạo ảnh thất bại (nhật ký: files/anima/animad.log)
+Done in %.1f s	Xong sau %.1f giây
+%s  ·  %.0f s	%s  ·  %.0f giây
+Source	Nguồn
+Catalog URL (…/resolve/main/)	Địa chỉ danh mục (…/resolve/main/)
+Chip %s · supported (Hexagon V69)	Chip %s · được hỗ trợ (Hexagon V69)
+Chip %s · tested only on Snapdragon 8 Gen 1 / 8+ Gen 1	Chip %s · chỉ thử trên Snapdragon 8 Gen 1 / 8+ Gen 1
+Free %.1f GB	Còn trống %.1f GB
+Loading catalog…	Đang tải danh mục…
+Catalog unavailable: %s	Danh mục không khả dụng: %s
+~%d s at 512×768	~%d giây ở 512×768
+%s GB	%s GB
+By %s	Tác giả: %s
+Delete	Xóa
+Download  %s GB	Tải xuống  %s GB
+The catalog is empty	Danh mục trống
+The first model also fetches the shared files (%s GB): text encoder and VAE, once.	Mô hình đầu tiên cũng tải các tệp dùng chung (%s GB): bộ mã hóa văn bản và VAE, chỉ một lần.
+Not enough space: need %s GB	Không đủ dung lượng: cần %s GB
+Connecting…	Đang kết nối…
+%s / %s GB  ·  %s	%s / %s GB  ·  %s
+Cancelled: the files are kept, you can resume	Đã hủy: các tệp được giữ lại, bạn có thể tiếp tục
+Error: %s	Lỗi: %s
+Model downloads	Tải mô hình
+Downloading model files…	Đang tải tệp mô hình…
+Why always 4 steps	Vì sao luôn là 4 bước
+The models are distilled (turbo) for exactly 4 steps and the noise schedule is built into the engine. Fewer steps look blurry, more steps do not help and only cost time, so there is no steps setting.	Các mô hình được chưng cất (turbo) đúng cho 4 bước và lịch nhiễu được tích hợp trong công cụ. Ít bước hơn làm ảnh mờ, nhiều bước hơn không tốt hơn mà chỉ chậm hơn, nên không có tùy chọn số bước.
+Which sizes work	Kích thước nào dùng được
+Width and height are multiples of 16, the patch count (width/16 × height/16) is divisible by 32 and at most 6144. Examples: 512×768, 640×640, 1024×1024, 960×1536. The ⇄ button swaps portrait and landscape. Larger sizes take longer and are decoded in tiles.	Chiều rộng và chiều cao là bội số của 16, số patch (rộng/16 × cao/16) chia hết cho 32 và tối đa 6144. Ví dụ: 512×768, 640×640, 1024×1024, 960×1536. Nút ⇄ đổi giữa dọc và ngang. Kích thước lớn mất nhiều thời gian hơn và được giải mã theo ô.
+Seed	Seed
+-1 is random every time. A number repeats the same picture with the same prompt, size and model. The seed used is shown under the picture and in the history.	-1 là ngẫu nhiên mỗi lần. Một con số sẽ lặp lại cùng một ảnh với cùng mô tả, kích thước và mô hình. Seed đã dùng hiển thị dưới ảnh và trong lịch sử.
+Why the first steps are faster	Vì sao các bước đầu nhanh hơn
+The first two steps run at reduced resolution (overall composition), the last two at full resolution, so details are kept. On some unusual sizes this switches off automatically.	Hai bước đầu chạy ở độ phân giải thấp (bố cục tổng thể), hai bước cuối chạy ở độ phân giải đầy đủ nên chi tiết vẫn được giữ. Với một số kích thước lạ, tính năng này tự tắt.
+Loading and unloading	Nạp và gỡ nạp
+A loaded model holds several gigabytes of RAM. If the phone slows down or you are done, tap Unload. It loads itself when you generate (~5 s).	Mô hình đã nạp chiếm vài gigabyte RAM. Nếu điện thoại chậm hoặc bạn đã dùng xong, hãy chạm «Gỡ nạp». Mô hình tự nạp khi tạo ảnh (~5 giây).
+Where pictures are stored	Ảnh được lưu ở đâu
+Only inside the app. A picture goes to the phone gallery (Pictures/Anima) after Download. Deleted pictures go to the trash and stay there for 30 days.	Chỉ bên trong ứng dụng. Ảnh vào thư viện điện thoại (Pictures/Anima) sau khi bấm «Tải xuống». Ảnh đã xóa vào thùng rác và được giữ 30 ngày.
+Supported phones	Điện thoại được hỗ trợ
+Tested on Snapdragon 8 Gen 1 / 8+ Gen 1 (Hexagon V69). No root needed. Other chips are not supported.	Đã thử trên Snapdragon 8 Gen 1 / 8+ Gen 1 (Hexagon V69). Không cần root. Các chip khác không được hỗ trợ.
+Licenses	Giấy phép
+MiaoMiao models (by MIAOKA, Civitai) are built on Anima by CircleStone Labs and NVIDIA Cosmos. Non-commercial use only. A model author can ask for removal from the catalog.	Các mô hình MiaoMiao (của MIAOKA, Civitai) được xây dựng trên Anima của CircleStone Labs và NVIDIA Cosmos. Chỉ dùng phi thương mại. Tác giả mô hình có thể yêu cầu gỡ khỏi danh mục.
+Fast, 3D-render style	Nhanh, phong cách render 3D
+Fast, realistic skin	Nhanh, làn da chân thực
+Higher quality and detail	Chất lượng và chi tiết cao hơn
+Higher quality, realistic skin	Chất lượng cao hơn, làn da chân thực
+Portrait	Dọc
+Landscape	Ngang
+Square	Vuông
+Chip %s: supported (Hexagon V69)	Chip %s: được hỗ trợ (Hexagon V69)
+Chip %s: not supported, a Snapdragon 8 Gen 1 / 8+ Gen 1 is required	Chip %s: không được hỗ trợ, cần Snapdragon 8 Gen 1 / 8+ Gen 1
+RAM %.1f GB: enough	RAM %.1f GB: đủ
+RAM %.1f GB: low, 8 GB or more is needed	RAM %.1f GB: thấp, cần từ 8 GB trở lên
+Free space %.1f GB: enough	Dung lượng trống %.1f GB: đủ
+Free space %.1f GB: low, a model needs up to 5.4 GB	Dung lượng trống %.1f GB: thấp, một mô hình cần tới 5,4 GB
+Templates	Mẫu
+Chip %s is not supported	Chip %s không được hỗ trợ
+The phone is hot: speed is reduced	Điện thoại nóng: tốc độ bị giảm
+Battery saver slows the NPU	Tiết kiệm pin làm NPU chậm đi
+Low battery (%d%%)	Pin yếu (%d%%)
+This file has no generation settings	Tệp này không có cài đặt tạo ảnh
+Settings loaded from the file	Đã nạp cài đặt từ tệp
+Load settings from a PNG	Nạp cài đặt từ PNG
+Settings	Cài đặt
+Save the current prompt	Lưu mô tả hiện tại
+Saved	Đã lưu
+Recent	Gần đây
+Generate ×%d  ·  ~%d s	Tạo ×%d  ·  ~%d giây
+Stopping…	Đang dừng…
+Stop	Dừng
+The phone is very hot: generation will be slow	Điện thoại rất nóng: việc tạo ảnh sẽ chậm
+Stopped	Đã dừng
+Finished pictures	Ảnh đã xong
+Done: %d pictures	Xong: %d ảnh
+Picture is ready	Ảnh đã sẵn sàng
+Follow system	Theo hệ thống
+Light	Sáng
+Dark	Tối
+Theme	Giao diện
+Load the model at start	Nạp mô hình khi khởi động
+The first picture is faster, but the model holds RAM	Ảnh đầu tiên nhanh hơn nhưng mô hình chiếm RAM
+Never	Không bao giờ
+%d min	%d phút
+Unload when idle	Gỡ nạp khi rảnh
+Frees RAM when you have not generated anything for a while	Giải phóng RAM khi bạn lâu không tạo ảnh
+Keep the screen on while generating	Giữ màn hình sáng khi tạo ảnh
+Quality tags before the prompt	Thẻ chất lượng trước mô tả
+Reset to default	Đặt lại mặc định
+Welcome	Chào mừng
+Image generation right on your phone, offline and without root: the network runs on the Snapdragon NPU.	Tạo ảnh ngay trên điện thoại, không cần internet và không cần root: mạng nơ-ron chạy trên NPU của Snapdragon.
+Your phone	Điện thoại của bạn
+Good to know	Nên biết
+Later	Để sau
+Downloading on an unsupported chip is at your own risk: the app will most likely not work.	Tải trên chip không được hỗ trợ là tự chịu rủi ro: nhiều khả năng ứng dụng sẽ không chạy.
+Chip %s is not supported: the models are built for Snapdragon 8 Gen 1 / 8+ Gen 1. Download anyway?	Chip %s không được hỗ trợ: các mô hình được làm cho Snapdragon 8 Gen 1 / 8+ Gen 1. Vẫn tải?
+Generation	Tạo ảnh
+Generating a picture…	Đang tạo ảnh…
+Why there is no negative prompt	Vì sao không có prompt âm
+Turbo models run without CFG (scale 1), so a negative prompt would change nothing and there is no field for it. Simply leave unwanted things out of the prompt.	Mô hình turbo chạy không có CFG (scale 1), nên prompt âm không thay đổi gì và vì vậy không có ô nhập. Chỉ cần đừng viết điều không muốn vào mô tả.
+Quality tags and suggestions	Thẻ chất lượng và gợi ý
+Quality tags are added before your prompt automatically (change them in Settings). While you type, Danbooru tag suggestions appear, and the Templates button keeps saved and recent prompts.	Thẻ chất lượng được tự động thêm trước mô tả của bạn (đổi trong Cài đặt). Khi gõ sẽ hiện gợi ý thẻ Danbooru, và nút Mẫu lưu các mô tả đã lưu và gần đây.
+Speed: about 7 seconds per 512×768 picture (2B model) and 12 seconds (2.9B).	Tốc độ: khoảng 7 giây cho ảnh 512×768 (mô hình 2B) và 12 giây (2.9B).
+Always 4 steps and no negative prompt: that is how turbo models work.	Luôn 4 bước và không có prompt âm: các mô hình turbo hoạt động như vậy.
+Pictures stay inside the app and reach the gallery only after Download.	Ảnh chỉ nằm trong ứng dụng và vào thư viện sau khi bấm «Tải xuống».
+About	Giới thiệu
+Chip %s · Android %s	Chip %s · Android %s
+Send the log	Gửi nhật ký
+Authors and links	Tác giả và liên kết
+Component licenses	Giấy phép thành phần
+, experimental	, thử nghiệm
+Chip %s: supported (%s)	Chip %s: được hỗ trợ (%s)
+Too large: at most 6144 patches (e.g. 1536×1024)	Quá lớn: tối đa 6144 patch (vd. 1536×1024)
+Compatible: rank %d, %d of 42 blocks	Tương thích: rank %d, %d trên 42 khối
+High rank: some fine detail may be lost when it is merged with the turbo adapter	Rank cao: một số chi tiết nhỏ có thể mất khi gộp với adapter turbo
+The text-encoder part is not applied	Phần text encoder không được áp dụng
+Some extra tensors are skipped	Một số tensor bổ sung bị bỏ qua
+This LoRA is for another model (FLUX, SDXL or similar). It does not fit MOSS-Image.	LoRA này dành cho model khác (FLUX, SDXL hoặc tương tự). Nó không phù hợp với MOSS-Image.
+This file does not look like a MOSS-Image LoRA: the expected layers (layers.N.proj.*) are missing.	Tệp này không giống LoRA của MOSS-Image: thiếu các lớp cần có (layers.N.proj.*).
+The file only has text-encoder LoRA weights. Those are not supported yet.	Tệp chỉ có trọng số LoRA của text encoder. Loại này chưa được hỗ trợ.
+Layer sizes do not match MOSS-Image (%s). It is probably a LoRA for another version of the model.	Kích thước lớp không khớp với MOSS-Image (%s). Có thể đây là LoRA cho phiên bản khác của model.
+The rank is too large (%s). Supported: 1 to 128.	Rank quá lớn (%s). Hỗ trợ: từ 1 đến 128.
+The LoRA has blocks that MOSS-Image does not have (%s).	LoRA có các khối mà MOSS-Image không có (%s).
+Unsupported weight format: F32, F16 or BF16 are needed.	Định dạng trọng số không được hỗ trợ: cần F32, F16 hoặc BF16.
+Cannot read the file (%s). A .safetensors file is needed.	Không đọc được tệp (%s). Cần tệp .safetensors.
+Check failed: %s %s	Kiểm tra thất bại: %s %s
+Too large: at most 4608 patches (e.g. 1152×1024)	Quá lớn: tối đa 4608 patch (vd. 1152×1024)
+LORA  ·  optional	LORA  ·  tùy chọn
+none	không có
+Choose	Chọn
+Strength	Cường độ
+EDIT A PHOTO  ·  optional	SỬA ẢNH  ·  tùy chọn
+Photo %d×%d. The prompt says what to change, e.g. "make the sky a sunset".	Ảnh %d×%d. Prompt nói cần đổi gì, vd. "đổi bầu trời thành hoàng hôn".
+Pick a photo to change it by the prompt. Without one the model just draws a picture.	Chọn một ảnh để sửa theo prompt. Không có ảnh thì model chỉ vẽ một bức tranh.
+Cannot open the photo: %s	Không mở được ảnh: %s
+A .safetensors file for MOSS-Image: it is checked as soon as you pick it	Tệp .safetensors cho MOSS-Image: được kiểm tra ngay khi bạn chọn
+Checking the file…	Đang kiểm tra tệp…
+the file is larger than 1 GB	tệp lớn hơn 1 GB
+Cannot read the file: %s	Không đọc được tệp: %s
+LoRA "%s" does not fit	LoRA "%s" không phù hợp
+Qwen-Image: text encoder, DiT and VAE run on the NPU; the weights are streamed from storage for every picture	Qwen-Image: text encoder, DiT và VAE chạy trên NPU; trọng số được đọc từ bộ nhớ cho mỗi ảnh
+MOSS-Image: text encoder, DiT and VAE run on the NPU; the weights are streamed from storage for every picture	MOSS-Image: text encoder, DiT và VAE chạy trên NPU; trọng số được đọc từ bộ nhớ cho mỗi ảnh
+Tokenising…	Đang tách token…
+Preparing the LoRA… %d/%d	Đang chuẩn bị LoRA… %d/%d
+Could not prepare the LoRA: %s	Không chuẩn bị được LoRA: %s
+Preparing the text…	Đang chuẩn bị văn bản…
+Encoding the text on the NPU…	Đang mã hóa văn bản trên NPU…
+Generation failed: %s (log files/moss/moss.log)	Tạo ảnh thất bại: %s (nhật ký files/moss/moss.log)
+Preparing the photo…	Đang chuẩn bị ảnh…
+The photo and the result together are too large: pick a smaller size	Ảnh và kết quả cộng lại quá lớn: hãy chọn kích thước nhỏ hơn
+Step 1/4 (reading the photo)	Bước 1/4 (đang đọc ảnh)
+Analysing the photo on the NPU…	Đang phân tích ảnh trên NPU…
+Generation failed: %s (log files/qwen/qwen.log)	Tạo ảnh thất bại: %s (nhật ký files/qwen/qwen.log)
+Quality tags before the prompt (Anima models)	Tag chất lượng đặt trước prompt (model Anima)
+Chip %s · supported (%s)	Chip %s · được hỗ trợ (%s)
+This phone has %.1f GB of RAM: 12 GB is recommended for this model. Download anyway?	Điện thoại này có %.1f GB RAM: model này nên dùng 12 GB. Vẫn tải xuống?
+QNN notices (third-party components)	Thông báo QNN (thành phần của bên thứ ba)
+Qwen-Image notices (changes made)	Thông báo Qwen-Image (các thay đổi đã thực hiện)
+MOSS-Image notices (changes made)	Thông báo MOSS-Image (các thay đổi đã thực hiện)
+Close	Đóng
+Quality tags: Anima only	Tag chất lượng: chỉ Anima
+The quality tags from Settings are added only to prompts for Anima models. MOSS-Image does not get them, and the setting is hidden while MOSS-Image is selected.	Tag chất lượng trong Cài đặt chỉ được thêm vào prompt của model Anima. MOSS-Image không nhận chúng, và tùy chọn này bị ẩn khi MOSS-Image đang được chọn.
+MOSS-Image	MOSS-Image
+MOSS-Image 5B (Apache-2.0) is a second, larger model: describe pictures in plain sentences, not tags. The text encoder, the transformer and the decoder all run on the NPU. It needs about 14 GB of storage and was tested on a phone with 12 GB of RAM. Its weights are streamed from storage for every picture: about 30 s for 512×768, about 80 s for 1 Mpx. There is nothing to preload.	MOSS-Image 5B (Apache-2.0) là model thứ hai, lớn hơn: hãy mô tả ảnh bằng câu thường, không dùng tag. Text encoder, transformer và decoder đều chạy trên NPU. Cần khoảng 14 GB bộ nhớ và đã được thử trên điện thoại 12 GB RAM. Trọng số được đọc từ bộ nhớ cho mỗi ảnh: khoảng 30 giây cho 512×768, khoảng 80 giây cho 1 Mpx. Không có gì cần tải trước.
+MOSS-Image sizes	Kích thước MOSS-Image
+Any size works: both sides are multiples of 16, at least 256, at most 6144 patches (width/16 × height/16), for example 1536×1024. The 4-step adapter was trained at about 1 Mpx (1024×1024, 832×1216…), but smaller sizes also work. Sizes without a ready decoder are decoded in tiles, so the tone can shift slightly.	Kích thước nào cũng được: cả hai cạnh là bội số của 16, tối thiểu 256, tối đa 6144 patch (rộng/16 × cao/16), ví dụ 1536×1024. Adapter 4 bước được huấn luyện ở khoảng 1 Mpx (1024×1024, 832×1216…), nhưng kích thước nhỏ hơn cũng chạy được. Kích thước chưa có decoder dựng sẵn được giải mã theo từng ô, nên tông màu có thể lệch nhẹ.
+LoRA for MOSS-Image	LoRA cho MOSS-Image
+Pick your own .safetensors file made for MOSS-Image (LoRAs for FLUX, SDXL and other models do not fit). It is checked as soon as you pick it, and if it does not fit the app says why. Strength 1.00 is the author's setting: lower is weaker, higher is stronger. The first picture with a new LoRA or strength spends about 15 s preparing it (temporary files of about 300 MB). Using a LoRA is subject to its author's license.	Chọn tệp .safetensors của riêng bạn làm cho MOSS-Image (LoRA cho FLUX, SDXL và model khác không phù hợp). Tệp được kiểm tra ngay khi chọn, và nếu không phù hợp ứng dụng sẽ nêu lý do. Cường độ 1,00 là thiết lập của tác giả: thấp hơn thì yếu hơn, cao hơn thì mạnh hơn. Ảnh đầu tiên với LoRA hoặc cường độ mới mất khoảng 15 giây để chuẩn bị (tệp tạm khoảng 300 MB). Việc dùng LoRA tuân theo giấy phép của tác giả.
+Qwen-Image 2.1	Qwen-Image 2.1
+Qwen-Image 2.1 Turbo (Qwen team) with the 4-step Lightning adapter (LightX2V): draws legible text in pictures and follows long prompts written as plain sentences. The text encoder, the ViT, the transformer and the VAE all run on the NPU; it needs about 14 GB of storage and a phone with 12 GB of RAM is recommended. Non-commercial use only (Qwen Research License).	Qwen-Image 2.1 Turbo (nhóm Qwen) với adapter Lightning 4 bước (LightX2V): vẽ chữ đọc được trong ảnh và làm theo các prompt dài viết bằng câu thường. Text encoder, ViT, transformer và VAE đều chạy trên NPU; cần khoảng 14 GB bộ nhớ và nên dùng điện thoại 12 GB RAM. Chỉ dùng phi thương mại (Qwen Research License).
+Editing photos	Sửa ảnh
+Pick a photo in the Edit a photo block and write what to change: "make the sky a sunset", "remove the person on the right". The result is built from your photo and the prompt; the output size follows the photo's shape and the photo itself is reduced to about 0.4 Mpx. If the first try is not what you wanted, try another seed. Without a photo the model draws from scratch. Editing takes about 1.3 times as long as plain generation.	Chọn một ảnh trong khối Sửa ảnh và viết cần đổi gì: "đổi bầu trời thành hoàng hôn", "xóa người bên phải". Kết quả được tạo từ ảnh của bạn và prompt; kích thước đầu ra theo tỉ lệ ảnh, và ảnh được thu nhỏ còn khoảng 0,4 Mpx. Nếu lần đầu chưa như ý, hãy thử seed khác. Không có ảnh thì model vẽ từ đầu. Sửa ảnh mất khoảng gấp 1,3 lần thời gian tạo ảnh thường.
+Qwen-Image sizes	Kích thước Qwen-Image
+Both sides are multiples of 16, the patch count (width/16 × height/16) is divisible by 32 and at most 4608, for example 1024×1024 or 768×1152. When editing, the photo and the result together must stay within about 6800 patches.	Cả hai cạnh là bội số của 16, số patch (rộng/16 × cao/16) chia hết cho 32 và tối đa 4608, ví dụ 1024×1024 hoặc 768×1152. Khi sửa ảnh, ảnh và kết quả cộng lại phải trong khoảng 6800 patch.
+MOSS-Image licenses	Giấy phép MOSS-Image
+MOSS-Image (OpenMOSS), Qwen3.5-9B (Qwen team), the rapid-moss adapter (darask0, lodestones), the FLUX.2 small decoder (Black Forest Labs) and the Unsloth quantisations are all under the Apache License 2.0. The files are converted copies made for the NPU; the changes are listed in the notices below. License texts are at the bottom, under Component licenses.	MOSS-Image (OpenMOSS), Qwen3.5-9B (nhóm Qwen), adapter rapid-moss (darask0, lodestones), decoder nhỏ FLUX.2 (Black Forest Labs) và các bản lượng tử hóa của Unsloth đều theo Apache License 2.0. Các tệp là bản sao đã chuyển đổi cho NPU; các thay đổi được liệt kê trong phần thông báo bên dưới. Văn bản giấy phép nằm ở cuối, trong Giấy phép thành phần.
+Low-memory mode (slower)	Chế độ tiết kiệm bộ nhớ (chậm hơn)
+The model's weights are read from storage for every picture instead of staying in RAM. Needed on phones with 8 GB of RAM, not on 12 GB.	Trọng số của model được đọc từ bộ nhớ cho mỗi ảnh thay vì giữ trong RAM. Cần cho điện thoại 8 GB RAM, không cần với 12 GB.
+  ·  app %.1f GB	  ·  ứng dụng %.1f GB
+Too large: at most 6144 patches (1536×1024)	Quá lớn: tối đa 6144 patch (1536×1024)
+The prompt is too long to enhance	Prompt quá dài để cải thiện
+Compatible: rank %d, %d of %d blocks	Tương thích: rank %d, %d trên %d khối
+This LoRA is for another model (FLUX, SDXL or similar). It does not fit Anima.	LoRA này dành cho mô hình khác (FLUX, SDXL hoặc tương tự). Nó không phù hợp với Anima.
+This file does not look like an Anima LoRA: the expected layers (blocks.N.*) are missing.	Tệp này không giống LoRA của Anima: thiếu các lớp cần có (blocks.N.*).
+Layer sizes do not match Anima (%s). It is probably a LoRA for another version of the model.	Kích thước các lớp không khớp với Anima (%s). Có thể đây là LoRA cho phiên bản khác của mô hình.
+The LoRA has blocks that Anima does not have (%s).	LoRA có các khối mà Anima không có (%s).
+All models	Tất cả mô hình
+✨ Enhance	✨ Cải thiện
+Temperature  battery %.1f °C	Nhiệt độ  pin %.1f °C
+  ·  margin before throttling %d%%	  ·  còn cách mức giảm xung %d%%
+Picture %d  ·  %d×%d	Ảnh %d  ·  %d×%d
++ Another picture (%d of %d)	+ Thêm ảnh (%d trên %d)
+Pictures: %d. Refer to them in the prompt: "picture 1", "picture 2", e.g. "the character from picture 1 stands in the scene of picture 2".	Số ảnh: %d. Hãy nhắc đến chúng trong prompt: "ảnh 1", "ảnh 2", ví dụ "nhân vật từ ảnh 1 đứng trong khung cảnh của ảnh 2".
+A .safetensors file for Anima: it is checked as soon as you pick it	Tệp .safetensors cho Anima: được kiểm tra ngay khi bạn chọn
+Mage-Flow-Edit: text encoder, DiT and VAE run on the NPU; the weights are streamed from storage for every picture	Mage-Flow-Edit: bộ mã hóa văn bản, DiT và VAE chạy trên NPU; trọng số được đọc từ bộ nhớ cho mỗi ảnh
+Out of memory	Hết bộ nhớ
+The phone ran out of memory, so the generation was stopped to keep the app from being closed. Close other apps, or pick a smaller size (and a smaller photo for editing), and try again.	Điện thoại hết bộ nhớ nên quá trình tạo ảnh đã bị dừng để ứng dụng không bị đóng. Hãy đóng ứng dụng khác hoặc chọn kích thước nhỏ hơn (và ảnh nhỏ hơn khi chỉnh sửa) rồi thử lại.
+⏹ Stop	⏹ Dừng
+↶ Undo	↶ Hoàn tác
+Prompt enhancement	Cải thiện prompt
+The Qwen3-4B model for enhancing prompts is not installed (folder files/llm: te/, tok_*.txt).	Mô hình Qwen3-4B để cải thiện prompt chưa được cài (thư mục files/llm: te/, tok_*.txt).
+Enhancing the prompt…	Đang cải thiện prompt…
+Enhancing the prompt… (up to a minute)	Đang cải thiện prompt… (tối đa một phút)
+Enhancing: %s	Đang cải thiện: %s
+Could not enhance the prompt (log files/llm/llm.log)	Không thể cải thiện prompt (nhật ký files/llm/llm.log)
+Prompt enhanced	Đã cải thiện prompt
+Little free memory (%d MB): close other apps, or the generation may stop	Bộ nhớ trống ít (%d MB): hãy đóng ứng dụng khác, nếu không quá trình tạo có thể dừng
+Stopped: out of memory	Đã dừng: hết bộ nhớ
+Loading the LoRA…	Đang tải LoRA…
+For editing the size is at most 1024×768	Khi chỉnh sửa, kích thước tối đa là 1024×768
+The prompt is too long for this size: shorten it or pick a smaller size	Prompt quá dài cho kích thước này: hãy rút gọn hoặc chọn kích thước nhỏ hơn
+Generation failed: %s (log files/mage/mage.log)	Tạo ảnh thất bại: %s (nhật ký files/mage/mage.log)
+Enhance prompts on the NPU (slower)	Cải thiện prompt trên NPU (chậm hơn)
+By default Qwen3-4B runs on the CPU: about 5 tokens per second. On the NPU it is about 1.3 tokens per second, but the CPU stays free.	Mặc định Qwen3-4B chạy trên CPU: khoảng 5 token mỗi giây. Trên NPU khoảng 1,3 token mỗi giây, nhưng CPU vẫn rảnh.
+Base model (no turbo)	Mô hình gốc (không turbo)
+Two network passes per step (CFG): a picture takes 10-15 times longer than with the turbo models.	Hai lượt chạy mạng mỗi bước (CFG): một ảnh mất lâu hơn 10–15 lần so với các mô hình turbo.
+Steps	Số bước
+Negative prompt	Prompt phủ định
+Mage-Flow notices (changes made)	Thông báo Mage-Flow (các thay đổi đã thực hiện)
+LoRA for Anima	LoRA cho Anima
+Pick your own .safetensors file made for Anima (kohya, diffusers/PEFT, LoKr and LoHa formats; 28 or 40 blocks). It is checked as soon as you pick it. Strength 1.00 is the author's setting. The LoRA is folded into the model weights when the model loads, so the first picture with a new LoRA (or a new strength) takes 10-15 seconds longer; the folded weights are kept as 8-bit blocks (about 2 GB of storage for the last LoRA). The text-encoder part of a LoRA is not applied.	Chọn tệp .safetensors của riêng bạn được làm cho Anima (định dạng kohya, diffusers/PEFT, LoKr và LoHa; 28 hoặc 40 khối). Tệp được kiểm tra ngay khi bạn chọn. Cường độ 1.00 là thiết lập của tác giả. LoRA được gộp vào trọng số mô hình khi mô hình tải, nên ảnh đầu tiên với LoRA mới (hoặc cường độ mới) lâu hơn 10–15 giây; các trọng số đã gộp được giữ dưới dạng khối 8 bit (khoảng 2 GB dung lượng cho LoRA gần nhất). Phần bộ mã hóa văn bản của LoRA không được áp dụng.
+Mage-Flow-Edit	Mage-Flow-Edit
+Mage-Flow-Edit-Turbo (Microsoft, 4B, MIT license) draws pictures and edits photos by a prompt in 4 steps, about 12 seconds a picture. The text encoder, the ViT, the transformer and the VAE all run on the NPU; the download is about 8.7 GB. To edit a photo, pick it in the Edit a photo block and describe what to change.	Mage-Flow-Edit-Turbo (Microsoft, 4B, giấy phép MIT) vẽ ảnh và chỉnh sửa ảnh chụp bằng prompt trong 4 bước, khoảng 12 giây mỗi ảnh. Bộ mã hóa văn bản, ViT, transformer và VAE đều chạy trên NPU; dung lượng tải khoảng 8,7 GB. Để chỉnh sửa ảnh chụp, hãy chọn ảnh trong khối "Chỉnh sửa ảnh" và mô tả điều cần thay đổi.
+Mage-Flow sizes	Kích thước Mage-Flow
+Both sides are multiples of 16 and the patch count (width/16 × height/16) is divisible by 32. For a picture: at most 6144 patches, for example 1536×1024. For editing: at most 3200 patches, for example 1024×768, because the photo is part of the computation too.	Cả hai cạnh là bội số của 16 và số patch (rộng/16 × cao/16) chia hết cho 32. Với ảnh tạo mới: tối đa 6144 patch, ví dụ 1536×1024. Với chỉnh sửa: tối đa 3200 patch, ví dụ 1024×768, vì ảnh chụp cũng tham gia vào phép tính.
+Today	Hôm nay
+Yesterday	Hôm qua
+Menu	Menu
+Prompt	Prompt
+Pictures to edit	Ảnh cần chỉnh sửa
+Size	Kích thước
+Swap	Đổi chỗ
+Random	Ngẫu nhiên
+Seed  (−1 = random)	Seed  (−1 = ngẫu nhiên)
+Pictures per run	Số ảnh mỗi lần
+Turbo LoRA strength	Cường độ LoRA turbo
+Picture 1  ·  %d×%d	Ảnh 1  ·  %d×%d
+Photo  ·  %d×%d	Ảnh chụp  ·  %d×%d
+Picture 1	Ảnh 1
+Photo	Ảnh chụp
+Replace	Thay thế
+Picture %d	Ảnh %d
+Refer to the pictures in the prompt: "picture 1", "picture 2", e.g. "the character from picture 1 stands in the scene of picture 2".	Hãy nhắc đến các ảnh trong prompt: "ảnh 1", "ảnh 2", ví dụ "nhân vật từ ảnh 1 đứng trong khung cảnh của ảnh 2".
+The prompt says what to change, e.g. "make the sky a sunset".	Prompt nói rõ điều cần thay đổi, ví dụ "đổi bầu trời thành hoàng hôn".
+the file is larger than 2 GB	tệp lớn hơn 2 GB
+Which sampler is this LoRA made for?	LoRA này được làm cho sampler nào?
+4 steps (like rapid-moss)	4 bước (như rapid-moss)
+8 steps (like DMD, needs 8 step)	8 bước (như DMD, cần 8 step)
+8 steps need the MOSS 8 step add-on	8 bước cần phần bổ sung MOSS 8 step
+4 steps (like Lightning)	4 bước (như Lightning)
+8 steps (like plain Turbo)	8 bước (như Turbo thường)
+Steps (%d–%d, default %d)	Số bước (%d–%d, mặc định %d)
+Enter a number from %d to %d	Nhập một số từ %d đến %d
+Custom value…	Giá trị tùy chọn…
+Enter a number from 1 to 20	Nhập một số từ 1 đến 20
+Model catalog	Danh mục mô hình
+None	Không
+Pick a file…	Chọn tệp…
+Turbo LoRA	LoRA turbo
+~%d s	~%d giây
+4 steps · no CFG · a picture in seconds	4 bước · không CFG · một ảnh trong vài giây
+20–30 steps · CFG and negative prompt	20–30 bước · CFG và prompt phủ định
+plain-sentence prompts, text in pictures	mô tả bằng câu thông thường, chữ trong ảnh
+photo editing, up to 3 pictures	chỉnh sửa ảnh, tối đa 3 ảnh
+4 steps · photo editing	4 bước · chỉnh sửa ảnh
+Too large: at most 65536 patches (e.g. 4096×4096)	Quá lớn: tối đa 65536 patch (ví dụ 4096×4096)
+Tokens: %d / %d	Token: %d / %d
+  ·  negative: %d	  ·  phủ định: %d
+  ·  too long	  ·  quá dài
+Loaded on the NPU, generation starts at once	Đã tải lên NPU, việc tạo ảnh bắt đầu ngay
+Unloaded · loads itself when you generate (~5 s)	Đã gỡ khỏi bộ nhớ · tự tải khi bạn tạo ảnh (~5 giây)
+Prompt too long: %d tokens, the limit is %d. Shorten it.	Prompt quá dài: %d token, giới hạn là %d. Hãy rút gọn.
+Preparing the LoRA… (once for this set)	Đang chuẩn bị LoRA… (một lần cho bộ này)
+Preparing the turbo LoRA…	Đang chuẩn bị LoRA turbo…
+Black (AMOLED)	Đen (AMOLED)
+Accent colour from the system	Màu nhấn theo hệ thống
+Taken from the wallpaper (Android 12 and newer)	Lấy từ hình nền (Android 12 trở lên)
+Compatible: rank %d, %d of 32 blocks, %d host layers	Tương thích: rank %d, %d trên 32 khối, %d lớp chủ
+This LoRA is for another model. It does not fit Qwen-Image.	LoRA này dành cho mô hình khác. Nó không phù hợp với Qwen-Image.
+This file does not look like a Qwen-Image LoRA: the expected layers (transformer_blocks) are missing.	Tệp này không giống LoRA của Qwen-Image: thiếu các lớp cần có (transformer_blocks).
+Layer sizes do not match Qwen-Image (%s).	Kích thước các lớp không khớp với Qwen-Image (%s).
+The rank is too large (%s). Up to 128 is supported.	Rank quá lớn (%s). Hỗ trợ đến 128.
+The gate/proj layers take rank up to 64 (%s).	Các lớp gate/proj nhận rank đến 64 (%s).
+The LoRA has blocks that Qwen-Image does not have (%s).	LoRA có các khối mà Qwen-Image không có (%s).
+Search by name or author…	Tìm theo tên hoặc tác giả…
+Installed	Đã cài
+Fits this phone	Phù hợp với điện thoại này
+Models on the phone: %s GB  ·  free %.1f GB	Mô hình trên điện thoại: %s GB  ·  còn trống %.1f GB
+Old version	Phiên bản cũ
+%d of %d installed	Đã cài %d trên %d
+Nothing found	Không tìm thấy gì
+The first Anima model also fetches the shared files (%s GB): text encoder and VAE, once.	Mô hình Anima đầu tiên cũng tải các tệp dùng chung (%s GB): bộ mã hóa văn bản và VAE, chỉ một lần.
+partly	một phần
+GB	GB
+Install MOSS-Image first	Hãy cài MOSS-Image trước
+Steps and the Turbo LoRA	Số bước và LoRA turbo
+Only base models are downloaded. Speed comes from a separate Turbo LoRA: pick its file (.safetensors) in the row under the model; any LoRA made for that model works, for example Lightning for Qwen, 8-step DMD for MOSS-Image, Turbo v1.1 for Anima. The number of steps is set by hand in the Steps block: use what the LoRA was made for (usually 4 or 8). Without a Turbo LoRA more steps are needed (Anima also uses CFG). Fewer steps than the LoRA expects look blurry, more only cost time. The Turbo LoRA strength has a slider.	Chỉ tải các mô hình gốc. Tốc độ đến từ một LoRA turbo riêng: chọn tệp của nó (.safetensors) ở hàng dưới mô hình; mọi LoRA làm cho mô hình đó đều dùng được, ví dụ Lightning cho Qwen, DMD 8 bước cho MOSS-Image, Turbo v1.1 cho Anima. Số bước được đặt thủ công trong khối "Số bước": dùng đúng số mà LoRA được làm ra (thường là 4 hoặc 8). Không có LoRA turbo thì cần nhiều bước hơn (với Anima còn dùng CFG). Ít bước hơn LoRA mong đợi sẽ cho ảnh mờ, nhiều hơn chỉ tốn thời gian. Cường độ LoRA turbo có thanh trượt.
+The negative prompt field is shown for base Anima models without a Turbo LoRA, where CFG is used. With a Turbo LoRA CFG is off (scale 1), a negative prompt would change nothing and the field is hidden. Simply leave unwanted things out of the prompt.	Ô prompt phủ định hiển thị với các mô hình gốc Anima không có LoRA turbo, nơi CFG được dùng. Với LoRA turbo, CFG tắt (thang 1), prompt phủ định không thay đổi gì và ô này bị ẩn. Chỉ cần không viết điều không muốn vào prompt.
+MOSS-Image 5B (Apache-2.0) is a second, larger model: describe pictures in plain sentences, not tags. The text encoder, the transformer and the decoder all run on the NPU. It needs about 14 GB of storage and was tested on a phone with 12 GB of RAM. Its weights are streamed from storage for every picture: about 30 s for 512×768, about 80 s for 1 Mpx. There is nothing to preload. For 4 or 8 steps pick a Turbo LoRA file (rapid-moss: 4 steps, the 8-step DMD by lodestones: 8 steps) and set the same number of steps.	MOSS-Image 5B (Apache-2.0) là mô hình thứ hai, lớn hơn: hãy mô tả ảnh bằng câu thông thường, không dùng thẻ. Bộ mã hóa văn bản, transformer và bộ giải mã đều chạy trên NPU. Cần khoảng 14 GB bộ nhớ và đã được thử trên điện thoại 12 GB RAM. Trọng số được đọc từ bộ nhớ cho mỗi ảnh: khoảng 30 giây cho 512×768, khoảng 80 giây cho 1 Mpx. Không có gì cần tải trước. Với 4 hoặc 8 bước, hãy chọn tệp LoRA turbo (rapid-moss: 4 bước, DMD 8 bước của lodestones: 8 bước) và đặt cùng số bước.
+Any size works: both sides are multiples of 16, at least 256, at most 6144 patches (width/16 × height/16), for example 1536×1024. The turbo adapters were trained at about 1 Mpx (1024×1024, 832×1216…), but smaller sizes also work. Sizes without a ready decoder are decoded in tiles, so the tone can shift slightly.	Kích thước nào cũng được: cả hai cạnh là bội số của 16, tối thiểu 256, tối đa 6144 patch (rộng/16 × cao/16), ví dụ 1536×1024. Các adapter turbo được huấn luyện ở khoảng 1 Mpx (1024×1024, 832×1216…), nhưng kích thước nhỏ hơn cũng chạy được. Kích thước chưa có bộ giải mã sẵn sẽ được giải mã theo ô, nên tông màu có thể lệch nhẹ.
+Pick your own .safetensors file made for Anima (kohya, diffusers/PEFT, LoKr and LoHa formats; 28 or 40 blocks). It is checked as soon as you pick it. Strength 1.00 is the author's setting. A Turbo LoRA and a regular LoRA can be used together: they are folded into the weights in one pass. Folding happens on load: the first picture with a new set (or a new strength) waits about 12-13 s, with the status "Preparing the LoRA…". The folded weights are kept as 8-bit blocks (about 2 GB of storage) for the last set only: going back to an earlier set takes those seconds again. The text-encoder part of a LoRA is not applied.	Chọn tệp .safetensors của riêng bạn được làm cho Anima (định dạng kohya, diffusers/PEFT, LoKr và LoHa; 28 hoặc 40 khối). Tệp được kiểm tra ngay khi bạn chọn. Cường độ 1,00 là thiết lập của tác giả. LoRA turbo và LoRA thường có thể dùng cùng nhau: chúng được gộp vào trọng số trong một lượt. Việc gộp diễn ra khi tải: ảnh đầu tiên với bộ mới (hoặc cường độ mới) chờ khoảng 12–13 giây, trạng thái "Đang chuẩn bị LoRA…". Trọng số đã gộp được giữ dưới dạng khối 8 bit (khoảng 2 GB bộ nhớ) chỉ cho bộ gần nhất: quay lại bộ trước đó sẽ mất lại những giây này. Phần bộ mã hóa văn bản của LoRA không được áp dụng.
+Pick your own .safetensors file made for MOSS-Image (LoRAs for FLUX, SDXL and other models do not fit). It is checked as soon as you pick it, and if it does not fit the app says why. Strength 1.00 is the author's setting: lower is weaker, higher is stronger. The first picture with a new LoRA or strength spends about 15 s preparing it (temporary files of about 300 MB). The slots take a LoRA of rank up to 128; one LoRA replaces the Turbo slot. Using a LoRA is subject to its author's license.	Chọn tệp .safetensors của riêng bạn được làm cho MOSS-Image (LoRA cho FLUX, SDXL và các mô hình khác không phù hợp). Tệp được kiểm tra ngay khi bạn chọn, và nếu không phù hợp, ứng dụng sẽ cho biết lý do. Cường độ 1,00 là thiết lập của tác giả: thấp hơn thì yếu hơn, cao hơn thì mạnh hơn. Ảnh đầu tiên với LoRA hoặc cường độ mới mất khoảng 15 giây để chuẩn bị (tệp tạm khoảng 300 MB). Các khe nhận LoRA có rank đến 128; một LoRA thay thế khe turbo. Việc sử dụng LoRA tuân theo giấy phép của tác giả.
+Qwen-Image-2.1-Turbo	Qwen-Image-2.1-Turbo
+Qwen-Image 2.1 Turbo (Qwen team) draws legible text in pictures and follows long prompts written as plain sentences. For 4 steps pick a Turbo LoRA file (for example Lightning by LightX2V) in the row under the model; preparing it takes seconds and is kept in a small cache (about 16 MB). The text encoder, the ViT, the transformer and the VAE all run on the NPU; it needs about 14 GB of storage and a phone with 12 GB of RAM is recommended. Non-commercial use only (Qwen Research License).	Qwen-Image 2.1 Turbo (nhóm Qwen) vẽ chữ đọc được trong ảnh và làm theo các prompt dài viết bằng câu thông thường. Với 4 bước, hãy chọn tệp LoRA turbo (ví dụ Lightning của LightX2V) ở hàng dưới mô hình; việc chuẩn bị mất vài giây và được giữ trong bộ nhớ đệm nhỏ (khoảng 16 MB). Bộ mã hóa văn bản, ViT, transformer và VAE đều chạy trên NPU; cần khoảng 14 GB bộ nhớ và nên dùng điện thoại 12 GB RAM. Chỉ dùng phi thương mại (Qwen Research License).
+Not enough space for a copy of the file	Không đủ dung lượng cho bản sao của tệp
+Copying the file…	Đang sao chép tệp…
+The file does not fit: %s	Tệp không phù hợp: %s
+Regular (20 steps, CFG and negative prompt; a Turbo LoRA can be added as a file)	Thường (20 bước, CFG và prompt âm; có thể thêm LoRA Turbo dưới dạng tệp)
+Already distilled Turbo (4 steps, no CFG)	Turbo đã được chưng cất sẵn (4 bước, không CFG)
+A BF16 / FP16 / FP32 file, blocks: %d (%s). Needs %.1f GB of free space, about a minute.	Tệp BF16 / FP16 / FP32, số khối: %d (%s). Cần %.1f GB trống, khoảng một phút.
+What to pick.\n• Regular (base): a checkpoint without acceleration, as the author published it (on Civitai: base, v1.x and so on). It runs at 20-30 steps with CFG 3-5 for the best quality; add a Turbo LoRA file in the picture settings to speed it up.\n• Turbo: the author's name or description says turbo, 4 step or distilled, so the acceleration is already merged into the weights. It runs at 4 steps without CFG and is the fastest.\nNot sure? Pick Regular: a Turbo checkpoint works there too, you will just see extra fields (CFG, negative prompt).	Nên chọn gì.\n• Thường (base): checkpoint không tăng tốc, đúng như tác giả đăng (trên Civitai: base, v1.x, v.v.). Chạy 20–30 bước với CFG 3–5 cho chất lượng tốt nhất; để chạy nhanh hơn, hãy thêm tệp LoRA Turbo trong phần cài đặt ảnh.\n• Turbo: tên hoặc mô tả của tác giả có turbo, 4 step hoặc distilled, nghĩa là phần tăng tốc đã được gộp sẵn vào trọng số. Chạy 4 bước không cần CFG và nhanh nhất.\nKhông chắc? Hãy chọn Thường: checkpoint Turbo cũng chạy được ở đó, chỉ là sẽ hiện thêm các ô phụ (CFG, prompt âm).
+Own Anima checkpoint	Checkpoint Anima của bạn
+Convert	Chuyển đổi
+Base files are needed	Cần các tệp cơ sở
+Every Anima model needs the common files: the text encoder and the VAE (about %.1f GB). Download them now and go on?	Mọi mô hình Anima đều cần các tệp chung: bộ mã hóa văn bản và VAE (khoảng %.1f GB). Tải ngay bây giờ và tiếp tục?
+Anima base files	Tệp cơ sở của Anima
+A model with this name exists: delete it or use another name	Đã có mô hình với tên này: hãy xóa nó hoặc dùng tên khác
+Not enough free space	Không đủ dung lượng trống
+Converting…	Đang chuyển đổi…
+Block %s of %s	Khối %s / %s
+Done: the model is added	Xong: đã thêm mô hình
+Failed: %s	Thất bại: %s
+Sampler	Sampler
+default	mặc định
+Scheduler	Scheduler
+＋ Own Anima checkpoint (BF16/FP16)	＋ Checkpoint Anima của bạn (BF16/FP16)
+None · 6 steps	Không · 6 bước
+33B · 6 steps · pictures from 1 MP, minutes per picture	33B · 6 bước · ảnh từ 1 MP, vài phút mỗi ảnh
+Generation failed: %s (log files/h3/h3.log)	Tạo ảnh thất bại: %s (nhật ký files/h3/h3.log)
+In the queue: %d	Trong hàng đợi: %d
+Enter a number	Nhập một số
+＋ Own Anima checkpoint (.safetensors, BF16/FP16)	＋ Checkpoint Anima của bạn (.safetensors, BF16/FP16)
+Own models: none yet. The “＋ Own Anima checkpoint” button above converts a .safetensors file on the phone.	Mô hình của bạn: chưa có. Nút “＋ Checkpoint Anima của bạn” ở trên chuyển đổi tệp .safetensors ngay trên điện thoại.
+Own models (%d)  %s	Mô hình của bạn (%d)  %s
+%s · %d blocks · %s GB on the phone\nid: %s	%s · %d khối · %s GB trên điện thoại\nid: %s
+regular	thường
+Delete "%s"? The model files are removed from the phone (the original checkpoint is not touched).	Xóa “%s”? Các tệp của mô hình sẽ bị xóa khỏi điện thoại (checkpoint gốc không bị động tới).
+Width and height must be multiples of 32	Chiều rộng và chiều cao phải là bội số của 32
+Token count (%d) must be divisible by 32, e.g. 512×512, 768×1024, 1024×1024	Số token (%d) phải chia hết cho 32, ví dụ 512×512, 768×1024, 1024×1024
+Too large: at most 4096 tokens (2048×2048)	Quá lớn: tối đa 4096 token (2048×2048)
+＋ Add	＋ Thêm
+Remove	Gỡ
+Remove "%s" from the list?	Gỡ “%s” khỏi danh sách?
+Own .safetensors files for Anima (kohya, diffusers/PEFT, LoKr, LoHa): add as many as you need, each with its own switch and strength. They are folded into the model when it loads, so the first picture with a new set takes 10-15 seconds longer.	Các tệp .safetensors của riêng bạn cho Anima (kohya, diffusers/PEFT, LoKr, LoHa): thêm bao nhiêu tùy ý, mỗi tệp có công tắc và cường độ riêng. Chúng được gộp vào mô hình khi tải, nên ảnh đầu tiên với bộ mới lâu hơn 10–15 giây.
+Active: %d of %d. A new set or strength makes the first picture 10-15 seconds slower.	Đang bật: %d / %d. Bộ hoặc cường độ mới làm ảnh đầu tiên chậm hơn 10–15 giây.
+Rename	Đổi tên
+LoRA name	Tên LoRA
+Keep metadata in the picture	Lưu siêu dữ liệu trong ảnh
+The prompt, seed and model are written into the PNG so the settings can be restored from it. Off: the file stays clean (handy before sharing); the details are still kept in the app's gallery.	Prompt, seed và mô hình được ghi vào PNG để có thể khôi phục cài đặt từ đó. Khi tắt: tệp sạch (tiện trước khi chia sẻ); chi tiết vẫn được giữ trong thư viện của ứng dụng.
+  ·  negative: %d / %d	  ·  âm: %d / %d
+Presets ▾	Có sẵn ▾
+up to 0.5 MP	đến 0,5 MP
+≈ 1 MP	≈ 1 MP
+≈ 2 MP	≈ 2 MP
+3+ MP	3+ MP
+Any size	Mọi kích thước
+No sizes match these filters	Không có kích thước nào khớp bộ lọc
+MP	MP
+＋ Own Anima checkpoint (BF16/FP16/FP32)	＋ Checkpoint Anima của bạn (BF16/FP16/FP32)
+＋ Own Anima checkpoint (.safetensors, BF16/FP16/FP32)	＋ Checkpoint Anima của bạn (.safetensors, BF16/FP16/FP32)
+Model name	Tên mô hình
+Reset	Đặt lại
+Update for the shared files	Cập nhật tệp dùng chung
+The text encoder / VAE changed in the catalog (%s GB). The update fixes, for example, noise on the second picture with a long prompt. The models stay as they are.	Bộ mã hóa văn bản và VAE trong danh mục đã thay đổi (%s GB). Bản cập nhật sửa lỗi như nhiễu ở ảnh thứ hai với prompt dài. Các mô hình giữ nguyên.
+Update  %s GB	Cập nhật  %s GB
+Cancelled: you can resume	Đã hủy: có thể tiếp tục
+Shared files updated	Đã cập nhật tệp dùng chung
+How many denoising steps the model takes. More steps: finer detail but a slower picture, and only up to a point. Use the number recommended for the model: base Anima usually wants 20–30, Turbo and Lightning models 4–8. An orange number means you changed the recommended value.	Số bước khử nhiễu mà mô hình thực hiện. Nhiều bước hơn: chi tiết mịn hơn nhưng ảnh chậm hơn, và chỉ đến một mức nhất định. Hãy dùng số được khuyến nghị cho mô hình: mô hình gốc Anima thường cần 20–30, Turbo và Lightning 4–8. Số màu cam nghĩa là bạn đã đổi giá trị khuyến nghị.
+How strictly the picture follows the prompt. Higher: closer to the description but harsher contrast and more artifacts; lower: freer and softer. Base models work well at about 3–5, Turbo models use 1. A value above 1 slows every step because the model runs twice (with and without the prompt), and only then is the negative prompt used.	Ảnh bám sát prompt đến mức nào. Cao hơn: gần mô tả hơn nhưng tương phản gắt và nhiều lỗi hơn; thấp hơn: tự do và mềm hơn. Mô hình gốc chạy tốt ở khoảng 3–5, mô hình Turbo dùng 1. Giá trị trên 1 làm mỗi bước chậm hơn vì mô hình tính hai lần (có và không có prompt), và chỉ khi đó prompt phủ định mới được dùng.
+The algorithm the model uses to walk from noise to the picture. Different samplers give a slightly different look and speed. euler is the safe default, euler_a and the dpm++ variants add more variation, lcm is for models made for very few steps.	Thuật toán mô hình dùng để đi từ nhiễu đến ảnh. Các sampler khác nhau cho vẻ ngoài và tốc độ hơi khác nhau. euler là mặc định an toàn, euler_a và các biến thể dpm++ thêm sự đa dạng, lcm dành cho mô hình làm cho rất ít bước.
+How the steps are spread over the noise levels. “default” uses what the sampler normally takes. karras and exponential spend more steps on fine detail, simple and sgm_uniform spread them evenly. If unsure, leave it at default.	Cách các bước được phân bổ theo mức nhiễu. “Mặc định” dùng thứ sampler thường dùng. karras và exponential dành nhiều bước hơn cho chi tiết nhỏ, simple và sgm_uniform phân bổ đều. Nếu không chắc, hãy để mặc định.
+The number that fixes the random noise the picture starts from. The same seed with the same prompt and settings gives the same picture. −1 picks a new random one every time; type a number to repeat or fine-tune a result.	Con số cố định nhiễu ngẫu nhiên mà ảnh bắt đầu từ đó. Cùng seed, cùng prompt và cài đặt cho ra cùng một ảnh. −1 chọn một giá trị ngẫu nhiên mới mỗi lần; nhập một số để lặp lại hoặc tinh chỉnh kết quả.
+How many denoising steps the model takes. More steps: finer detail but a slower picture, and only up to a point. Use the number recommended for the model: fast models (Turbo, Lightning) need about 4–8 steps, regular ones 20–30. An orange number means you changed the recommended value.	Số bước khử nhiễu mà mô hình thực hiện. Nhiều bước hơn: chi tiết mịn hơn nhưng ảnh chậm hơn, và chỉ đến một mức nhất định. Hãy dùng số được khuyến nghị cho mô hình: mô hình nhanh (Turbo, Lightning) cần khoảng 4–8 bước, mô hình thường 20–30. Số màu cam nghĩa là bạn đã đổi giá trị khuyến nghị.
+How strictly the picture follows the prompt. Higher: closer to the description but harsher contrast and more artifacts; lower: freer and softer. Regular models work well at about 3–5, fast (Turbo) models use 1. A value above 1 slows every step because the model runs twice (with and without the prompt), and only then is the negative prompt used.	Ảnh bám sát prompt đến mức nào. Cao hơn: gần mô tả hơn nhưng tương phản gắt và nhiều lỗi hơn; thấp hơn: tự do và mềm hơn. Mô hình thường chạy tốt ở khoảng 3–5, mô hình nhanh (Turbo) dùng 1. Giá trị trên 1 làm mỗi bước chậm hơn vì mô hình tính hai lần (có và không có prompt), và chỉ khi đó prompt phủ định mới được dùng.
+A LoRA is a small .safetensors file that changes a model's style or teaches it a character, object or look. Only files trained for the same model fit (a LoRA made for another model will not work). Add as many as you need: each has its own switch and strength (1.00 is the author's setting, lower is weaker, higher is stronger). A LoRA is merged into the model while it loads, so the first picture with a new set or strength takes a little longer. Using a LoRA is subject to its author's license.	LoRA là một tệp .safetensors nhỏ thay đổi phong cách của mô hình hoặc dạy nó một nhân vật, vật thể hay diện mạo. Chỉ các tệp được huấn luyện cho cùng mô hình mới phù hợp (LoRA làm cho mô hình khác sẽ không hoạt động). Thêm bao nhiêu tùy ý: mỗi tệp có công tắc và độ mạnh riêng (1.00 là cài đặt của tác giả, thấp hơn là yếu hơn, cao hơn là mạnh hơn). LoRA được hợp nhất vào mô hình khi tải, nên ảnh đầu tiên với bộ hoặc độ mạnh mới sẽ lâu hơn một chút. Việc dùng LoRA tuân theo giấy phép của tác giả.
+Prompt templates	Mẫu prompt
+Negative prompt templates	Mẫu prompt phủ định
+Save the current negative prompt	Lưu prompt phủ định hiện tại
+Clear all	Xóa tất cả
+Clear the prompt history? Pictures in the gallery stay.	Xóa lịch sử prompt? Ảnh trong thư viện vẫn được giữ.
+Pack all	Nén tất cả
+Nothing to pack	Không có gì để nén
+Packing %d of %d…	Đang nén %d / %d…
+The archive is saved in Downloads: %d pictures, %.1f MB	Đã lưu tệp nén vào Tải xuống: %d ảnh, %.1f MB
+Archive name	Tên tệp nén
+Saved to: %s (.zip)	Sẽ lưu vào: %s (.zip)
+Pack	Nén
+The archive is saved: %d pictures, %.1f MB	Đã lưu tệp nén: %d ảnh, %.1f MB
+Downloads	Tải xuống
+Internal storage	Bộ nhớ trong
+Where to save archives	Nơi lưu tệp nén
+Choose a folder…	Chọn thư mục…
+Could not open the picture: %s	Không mở được ảnh: %s
+Wallpaper	Hình nền
+Own	Riêng
+Choose a picture…	Chọn ảnh…
+Remove the wallpaper	Xóa hình nền
+Block transparency	Độ trong suốt của khối
+Wallpaper dimming	Làm tối hình nền
+Pinch to zoom, drag to move	Chụm để phóng to, kéo để di chuyển
+Position and scale	Vị trí và tỷ lệ
+Loaded	Đã tải
+Unloaded	Chưa tải
+The model is distributed under the MiniMax-H3-Image Community License Agreement (the licence text downloads with the files). It must not be used in the United States, the European Union, the United Kingdom or South Korea, and its outputs must not be used to improve other AI models. Size: %s GB. Download?	Mô hình được phân phối theo MiniMax-H3-Image Community License Agreement (văn bản giấy phép được tải cùng các tệp). Không được dùng tại Hoa Kỳ, Liên minh châu Âu, Vương quốc Anh và Hàn Quốc, và kết quả không được dùng để cải thiện các mô hình AI khác. Dung lượng: %s GB. Tải xuống?
+Accept and download	Chấp nhận và tải xuống
+Tokens per frame (%d) must be divisible by 32, e.g. 512×512, 1024×576, 768×768	Số token mỗi khung hình (%d) phải chia hết cho 32, ví dụ 512×512, 1024×576, 768×768
+Video too large: reduce the size or the frame count	Video quá lớn: hãy giảm kích thước hoặc số khung hình
+Patch count (%d) must be divisible by 32, e.g. 512×512, 768×1024, 1024×1024	Số patch (%d) phải chia hết cho 32, ví dụ 512×512, 768×1024, 1024×1024
+The picture is too large to upscale	Ảnh quá lớn để phóng to
+Too large for x4: choose x2	Quá lớn cho ×4: hãy chọn ×2
+Token count (%d) must be divisible by 32, e.g. 512×384, 384×512, 512×512	Số token (%d) phải chia hết cho 32, ví dụ 512×384, 384×512, 512×512
+Cannot play the video	Không thể phát video
+An upscale is already running	Một lần phóng to đang chạy
+×4 · photo	×4 · ảnh
+×4 · anime	×4 · anime
+×2 · photo	×2 · ảnh
+×2 · anime	×2 · anime
+Upscale (Real-ESRGAN, NPU)	Phóng to (Real-ESRGAN, NPU)
+Download needed	Cần tải xuống
+The upscaling network (%s, %d MB) is downloaded once from Hugging Face. Real-ESRGAN licence: BSD-3.	Mạng phóng to (%s, %d MB) được tải một lần từ Hugging Face. Giấy phép Real-ESRGAN: BSD-3.
+anime	anime
+photo	ảnh
+Downloading…	Đang tải xuống…
+Download failed: %s	Tải xuống thất bại: %s
+Upscaling…	Đang phóng to…
+Upscale failed: %s	Phóng to thất bại: %s
+Done: a new picture in the gallery	Xong: một ảnh mới trong thư viện
+%d fps	%d fps
+%d frames (%.1f s at %d fps)	%d khung hình (%.1f giây ở %d fps)
+Frame rate	Tốc độ khung hình
+Frames	Khung hình
+How many denoising steps the model takes. More steps: finer detail but a slower picture, and only up to a point. Use the number recommended for the model: fast models (Turbo, Lightning) need about 4–8 steps, regular ones 20–30.	Số bước khử nhiễu mà mô hình thực hiện. Nhiều bước hơn: chi tiết mịn hơn nhưng ảnh chậm hơn, và chỉ đến một mức nhất định. Hãy dùng số bước được khuyến nghị cho mô hình: mô hình nhanh (Turbo, Lightning) cần khoảng 4–8 bước, mô hình thường 20–30.
+Clip length (the list depends on the model: LTX 17–97 frames, Ref2VA 22–90). Longer clips make every step slower (attention grows with the number of frames) and the decoding longer, and limit the picture size that fits in memory.	Độ dài clip (danh sách phụ thuộc vào mô hình: LTX 17–97 khung hình, Ref2VA 22–90). Clip dài hơn làm mỗi bước chậm hơn (attention tăng theo số khung hình) và giải mã lâu hơn, đồng thời giới hạn kích thước ảnh vừa với bộ nhớ.
+Frames per second of the finished MP4. It only changes the playback speed: the model was trained at 24 fps, so 24–25 looks the most natural and lower values give slow motion.	Số khung hình mỗi giây của MP4 hoàn chỉnh. Chỉ thay đổi tốc độ phát: mô hình được huấn luyện ở 24 fps, nên 24–25 trông tự nhiên nhất, giá trị thấp hơn cho chuyển động chậm.
+The photo is a reference: the person, animal or object in it appears in the video; say in the prompt what happens and how the camera moves. Take the setting from the prompt.	Ảnh là tham chiếu: người, con vật hoặc đồ vật trong ảnh xuất hiện trong video; hãy viết trong mô tả điều gì xảy ra và máy quay chuyển động thế nào. Bối cảnh lấy từ mô tả.
+Pick a reference photo (optional): the subject of the photo appears in the video. Without one the video is made from the prompt alone.	Chọn ảnh tham chiếu (tùy chọn): chủ thể của ảnh xuất hiện trong video. Nếu không có, video chỉ được tạo từ mô tả.
+The photo becomes the first frame of the video; say in the prompt what happens and how the camera moves.	Ảnh trở thành khung hình đầu tiên của video; hãy viết trong mô tả điều gì xảy ra và máy quay chuyển động thế nào.
+Pick a photo to bring it to life (image to video). Without one the video is made from the prompt alone.	Chọn một ảnh để làm cho nó sống động (ảnh thành video). Nếu không có ảnh, video chỉ được tạo từ mô tả.
+33B · 4 steps · video from a prompt and a reference photo, no sound	33B · 4 bước · video từ mô tả và ảnh tham chiếu, không có âm thanh
+22B · 8 steps · 17-frame video, no sound	22B · 8 bước · video 17 khung hình, không có âm thanh
+5.6B · 16 steps · photorealism, text in pictures	5.6B · 16 bước · chân thực như ảnh chụp, chữ trong ảnh
+Create video  ·  ~%d s	Tạo video  ·  ~%d giây
+Generation failed: %s (log files/klein/klein.log)	Tạo thất bại: %s (nhật ký files/klein/klein.log)
+Decoding the video…	Đang giải mã video…
+The image encoder file (files/ltx/vae/etile.bin) is missing: image to video is unavailable	Thiếu tệp bộ mã hóa ảnh (files/ltx/vae/etile.bin): không dùng được ảnh thành video
+Saving the video…	Đang lưu video…
+Generation failed: %s (log files/ltx/ltx.log)	Tạo thất bại: %s (nhật ký files/ltx/ltx.log)
+Decoding the video %d/%d…	Đang giải mã video %d/%d…
+The image encoder file (files/r2v/enc/henc.bin) is missing: the reference photo is unavailable	Thiếu tệp bộ mã hóa ảnh (files/r2v/enc/henc.bin): không dùng được ảnh tham chiếu
+Generation failed: %s (log files/r2v/r2v.log)	Tạo thất bại: %s (nhật ký files/r2v/r2v.log)
+Upscaler	Bộ phóng to
+Enlarges a finished picture on the NPU. The button is in the picture viewer. BSD-3  ·  Xintao Wang et al.	Phóng to một ảnh đã hoàn tất trên NPU. Nút nằm trong trình xem ảnh. BSD-3  ·  Xintao Wang và cộng sự
+Anime	Anime
+%s / %s GB	%s / %s GB
+The model is distributed under the FLUX Kommunity License (Black Forest Labs; the licence text downloads with the files). Use is non-commercial (commercial use only on the licence's terms) and its outputs must not be used to train or improve other AI models. Size: %s GB. Download?	Mô hình được phân phối theo FLUX Kommunity License (Black Forest Labs; văn bản giấy phép được tải cùng các tệp). Chỉ dùng phi thương mại (dùng thương mại chỉ theo điều khoản của giấy phép) và kết quả không được dùng để huấn luyện hoặc cải thiện các mô hình AI khác. Kích thước: %s GB. Tải xuống?
+The model is distributed under the LTX-2 Community License Agreement (Lightricks; the licence text downloads with the files): free for organisations with annual revenue under 10 million USD, and the use restrictions of the licence apply. The Gemma text encoder (Google) is used under the Gemma terms. Size: %s GB. Download?	Mô hình được phân phối theo LTX-2 Community License Agreement (Lightricks; văn bản giấy phép được tải cùng các tệp): miễn phí cho tổ chức có doanh thu hằng năm dưới 10 triệu USD, và áp dụng các hạn chế sử dụng của giấy phép. Bộ mã hóa văn bản Gemma (Google) được dùng theo điều khoản của Gemma. Kích thước: %s GB. Tải xuống?
+FLUX.3 Klein notices (changes made)	Thông báo FLUX.3 Klein (các thay đổi đã thực hiện)
+LTX-2.5 notices (changes made)	Thông báo LTX-2.5 (các thay đổi đã thực hiện)
+LTX-2.5 Video	LTX-2.5 Video
+LTX-2.5 (Lightricks, 22B, distilled) makes a short video from a prompt: 17–97 frames (17 by default), a frame rate of your choice for the MP4, no sound. The Gemma text encoder, the 48 DiT blocks (8 steps, no CFG) and the VAE run on the NPU; a whole clip takes about a minute and a half. The model files (about 27 GB) are put into files/ltx by hand; the model is not in the download catalog (LTX-2 Community License). The result is an MP4 next to a preview frame in the history (the ▶ button).	LTX-2.5 (Lightricks, 22B, chưng cất) tạo một video ngắn từ một prompt: 17–97 khung hình (mặc định 17), tốc độ khung hình của MP4 tùy bạn chọn, không có âm thanh. Bộ mã hóa văn bản Gemma, 48 khối DiT (8 bước, không CFG) và VAE chạy trên NPU; một clip hoàn chỉnh mất khoảng một phút rưỡi. Các tệp mô hình (khoảng 27 GB) được đặt thủ công vào files/ltx; mô hình không có trong danh mục tải xuống (LTX-2 Community License). Kết quả là một MP4 cạnh khung hình xem trước trong lịch sử (nút ▶).
+MiniMax H3 Ref2VA Video	MiniMax H3 Ref2VA Video
+MiniMax-H3 Ref2VA (33B) makes a video from a prompt and, optionally, a reference photo: the person, animal or object in the photo appears in the video while the setting and the motion come from the prompt. 22–90 frames, 4 steps (distilled turbo LoRA, no CFG), no sound. The files (files/r2v) are put in by hand, the text encoder is shared with MiniMax-H3-Image (files/h3/te). MiniMax H3 Community licence: not for the US, EU, UK and Korea.	MiniMax-H3 Ref2VA (33B) tạo video từ mô tả và, tùy chọn, một ảnh tham chiếu: người, con vật hoặc đồ vật trong ảnh xuất hiện trong video, còn bối cảnh và chuyển động lấy từ mô tả. 22–90 khung hình, 4 bước (LoRA turbo chưng cất, không CFG), không có âm thanh. Các tệp (files/r2v) được đặt thủ công, bộ mã hóa văn bản dùng chung với MiniMax-H3-Image (files/h3/te). Giấy phép MiniMax H3 Community: không dành cho Hoa Kỳ, EU, Vương quốc Anh và Hàn Quốc.
+Ref2VA sizes	Kích thước Ref2VA
+Both sides are multiples of 32, at least 256; the tokens per frame (width/32 × height/32) must be divisible by 32, e.g. 512×512, 768×512, 1024×576, 768×768, 1024×1024. At most 16000 tokens in total (latent frames × tokens per frame): 1024×576 gives 56 frames in ~20 minutes, 512×512 gives 22 frames in ~5 minutes. Clip length and size change the time almost quadratically.	Cả hai cạnh là bội số của 32, tối thiểu 256; số token mỗi khung hình (rộng/32 × cao/32) phải chia hết cho 32, ví dụ 512×512, 768×512, 1024×576, 768×768, 1024×1024. Tối đa 16000 token tổng cộng (khung hình tiềm ẩn × token mỗi khung hình): 1024×576 cho 56 khung hình trong ~20 phút, 512×512 cho 22 khung hình trong ~5 phút. Độ dài và kích thước clip làm thời gian thay đổi gần như theo bình phương.
+LTX sizes	Kích thước LTX
+Both sides are multiples of 32, at least 256; the token count 3 × (width/32) × (height/32) must be divisible by 32, for example 512×384, 384×512, 512×512, 768×512, 768×768. Write the prompt in detail, in English: who, what they do, the light, the camera.	Cả hai cạnh là bội số của 32, tối thiểu 256; số token 3 × (rộng/32) × (cao/32) phải chia hết cho 32, ví dụ 512×384, 384×512, 512×512, 768×512, 768×768. Hãy viết mô tả chi tiết và bằng tiếng Anh: ai, họ làm gì, ánh sáng, máy quay.
+FLUX.3 Image Klein	FLUX.3 Image Klein
+FLUX.3 Image Klein (Black Forest Labs, 5.6B) is a photorealistic model that follows long prompts written as plain sentences and draws text. 16 steps, no CFG: about a minute for 512×512, 3–4 minutes for 1024×1024. The text encoder, the transformer and the decoder run on the NPU. FLUX Kommunity licence (non-commercial use only), so the model is installed by hand for now and is not in the catalog.	FLUX.3 Image Klein (Black Forest Labs, 5,6B) là mô hình ảnh chân thực, làm theo các prompt dài viết bằng câu thông thường và vẽ được chữ. 16 bước, không CFG: khoảng một phút cho 512×512, 3–4 phút cho 1024×1024. Bộ mã hóa văn bản, transformer và bộ giải mã chạy trên NPU. Giấy phép FLUX Kommunity (chỉ dùng phi thương mại), vì vậy hiện mô hình được cài thủ công và không có trong danh mục.
+Klein sizes	Kích thước Klein
+Both sides are multiples of 16, the patch count (width/16 × height/16) is divisible by 32 and at most 6144 (for example 1536×1024), at least 256 on each side. Write the prompt in detail, as one connected paragraph.	Cả hai cạnh là bội số của 16, số patch (rộng/16 × cao/16) chia hết cho 32 và tối đa 6144 (ví dụ 1536×1024), tối thiểu 256 mỗi cạnh. Hãy viết mô tả chi tiết, thành một đoạn văn liền mạch.
+LTX-2.5 (Lightricks, 22B, distilled) makes a short video from a prompt: 17–97 frames (17 by default), a frame rate of your choice for the MP4, no sound. The Gemma text encoder, the 48 DiT blocks (8 steps, no CFG) and the VAE run on the NPU; a whole clip takes about a minute and a half. The model is in the download catalog (about 31 GB; LTX-2 Community License). The result is an MP4 next to a preview frame in the history (the ▶ button).	LTX-2.5 (Lightricks, 22B, chưng cất) tạo một video ngắn từ mô tả: 17–97 khung hình (mặc định 17), tốc độ khung hình của MP4 tùy chọn, không có âm thanh. Bộ mã hóa văn bản Gemma, 48 khối DiT (8 bước, không CFG) và VAE chạy trên NPU; một clip hoàn chỉnh mất khoảng một phút rưỡi. Mô hình có trong danh mục tải xuống (khoảng 31 GB; LTX-2 Community License). Kết quả là một MP4 cạnh khung hình xem trước trong lịch sử (nút ▶).
+FLUX.3 Image Klein (Black Forest Labs, 5.6B) is a photorealistic model that follows long prompts written as plain sentences and draws text. 16 steps, no CFG: about a minute for 512×512, 3–4 minutes for 1024×1024. The text encoder, the transformer and the decoder run on the NPU. The model is in the download catalog (about 9 GB). FLUX Kommunity licence: non-commercial use only.	FLUX.3 Image Klein (Black Forest Labs, 5.6B) là mô hình chân thực như ảnh chụp, hiểu các mô tả dài viết bằng câu thông thường và vẽ được chữ. 16 bước, không CFG: khoảng một phút cho 512×512, 3–4 phút cho 1024×1024. Bộ mã hóa văn bản, transformer và bộ giải mã chạy trên NPU. Mô hình có trong danh mục tải xuống (khoảng 9 GB). Giấy phép FLUX Kommunity: chỉ dùng phi thương mại.
+Too large: at most %d patches together with the pictures	Quá lớn: tối đa %d patch cùng với các ảnh
+Mage-Flow-Edit-Turbo (Microsoft, 4B, MIT license) draws pictures and edits photos by a prompt in 4 steps, about 12 seconds a picture. The text encoder, the ViT, the transformer and the VAE all run on the NPU; the download is about 8.7 GB. To edit a photo, pick it in the Edit a photo block and describe what to change; you can add up to two more reference pictures and refer to them in the prompt ("picture 1", "picture 2").	Mage-Flow-Edit-Turbo (Microsoft, 4B, giấy phép MIT) vẽ ảnh và chỉnh sửa ảnh chụp bằng prompt trong 4 bước, khoảng 12 giây mỗi ảnh. Bộ mã hóa văn bản, ViT, transformer và VAE đều chạy trên NPU; dung lượng tải khoảng 8,7 GB. Để chỉnh sửa ảnh chụp, hãy chọn ảnh trong khối "Chỉnh sửa ảnh" và mô tả điều cần thay đổi; bạn có thể thêm tối đa hai ảnh tham chiếu nữa và nhắc đến chúng trong mô tả ("ảnh 1", "ảnh 2").
+Both sides are multiples of 16 and the patch count (width/16 × height/16) is divisible by 32. The model works in windows, so there is no hard limit on the size: a picture, or an edit together with its pictures (each picture takes as many patches as the result), may have up to 24576 patches in all, for example 2048×2048 (about 3.5 minutes) or 1024×768 with three pictures. The bigger the size, the longer: the time grows about with the square of the patch count.	Cả hai cạnh là bội số của 16 và số patch (rộng/16 × cao/16) chia hết cho 32. Mô hình tính theo cửa sổ nên không có giới hạn kích thước cứng: một ảnh, hoặc một lần chỉnh sửa cùng các ảnh của nó (mỗi ảnh chiếm số patch bằng kết quả), có thể có tối đa 24576 patch tổng cộng, ví dụ 2048×2048 (khoảng 3,5 phút) hoặc 1024×768 với ba ảnh. Kích thước càng lớn càng lâu: thời gian tăng xấp xỉ theo bình phương số patch.
+The video is larger than 1920x1088: not supported	Video lớn hơn 1920x1088: không được hỗ trợ
+Save to gallery	Lưu vào thư viện
+Remove from favourites	Bỏ khỏi mục yêu thích
+Add to favourites	Thêm vào mục yêu thích
+Reuse (prompt and seed)	Dùng lại (prompt và seed)
+Upscale…	Phóng to…
+×2 · SeedVR2 (diffusion, best quality)	×2 · SeedVR2 (khuếch tán, chất lượng tốt nhất)
+Upscale (NPU)	Phóng to (NPU)
+The SeedVR2 model (about 3.6 GB) is not installed yet: the files must be in files/seedvr2 (pack/, vae/). Download from the catalog will come later.	Mô hình SeedVR2 (khoảng 3,6 GB) chưa được cài: các tệp phải nằm trong files/seedvr2 (pack/, vae/). Tải từ danh mục sẽ có sau.
+Preparing…	Đang chuẩn bị…
+Again (new seed)	Làm lại (seed mới)
+Tags from a picture	Thẻ từ một ảnh
+Upscale	Phóng to
+Format for this model	Định dạng cho mô hình này
+Template	Mẫu
+Example 	Ví dụ 
+The WD EVA02 Tagger v3 model (SmilingWolf, Apache-2.0, %d MB, converted for the NPU) is downloaded once. It finds the Danbooru tags of a picture: use them in the prompt for Anima. It takes about 3 seconds.	Mô hình WD EVA02 Tagger v3 (SmilingWolf, Apache-2.0, %d MB, đã chuyển đổi cho NPU) chỉ tải một lần. Nó tìm các thẻ Danbooru của một ảnh: hãy dùng chúng trong prompt cho Anima. Mất khoảng 3 giây.
+Finding the tags…	Đang tìm thẻ…
+About 5 seconds	Khoảng 5 giây
+no tags found	không tìm thấy thẻ
+Tags of the picture	Thẻ của ảnh
+Use it	Dùng
+Add	Thêm
+Negative prompt for Turbo (NAG, experiment)	Prompt âm cho Turbo (NAG, thử nghiệm)
+Works on Turbo without CFG: the text attention is run once more for the negative prompt (its field appears under the prompt), with no second pass of the model. Strength: how hard to push away from the negative. Limit (tau): caps over-burning. Blend (alpha): share of the NAG result. For now about twice as slow as plain Turbo. For Anima 2B 3 / 1.75 / 0.2 works.	Hoạt động trên Turbo không có CFG: sự chú ý của văn bản được chạy thêm một lần cho prompt âm (ô của nó hiện dưới prompt), không có lượt chạy thứ hai của mô hình. Cường độ: mức đẩy ra xa khỏi phần âm. Giới hạn (tau): hạn chế bị cháy sáng. Pha trộn (alpha): tỷ lệ kết quả NAG. Hiện chậm hơn Turbo thường khoảng hai lần. Với Anima 2B, 3 / 1,75 / 0,2 hoạt động tốt.
+Limit tau	Giới hạn tau
+Blend alpha	Pha trộn alpha
+Image	Ảnh
+Video	Video
+Picture	Ảnh
+Not chosen	Chưa chọn
+Choose from the phone…	Chọn từ điện thoại…
+Choose from the app gallery	Chọn từ thư viện của ứng dụng
+Method	Phương pháp
+photo (fast)	ảnh chụp (nhanh)
+anime (fast)	anime (nhanh)
+diffusion, best quality	khuếch tán, chất lượng tốt nhất
+Scale	Tỷ lệ
+Result: %d×%d	Kết quả: %d×%d
+Cannot open the picture	Không mở được ảnh
+%d×%d	%d×%d
+own picture	ảnh của bạn
+Cannot open: %s	Không mở được: %s
+Choose a picture first	Hãy chọn ảnh trước
+%d×%d → %d×%d	%d×%d → %d×%d
+The gallery is empty	Thư viện trống
+before	trước
+after	sau
+Video · more frames per second (RIFE)	Video · nhiều khung hình mỗi giây hơn (RIFE)
+The NPU draws new frames between every pair: smoother motion. The sound is kept.	NPU vẽ thêm các khung hình mới giữa mỗi cặp: chuyển động mượt hơn. Âm thanh được giữ nguyên.
+No video chosen	Chưa chọn video
+Choose a video…	Chọn video…
+Choose a video from the app gallery	Chọn video từ thư viện của ứng dụng
+Frame rate multiplier	Hệ số khung hình
+Add frames	Thêm khung hình
+Cannot open the video: %s	Không mở được video: %s
+%d×%d: larger than 1920x1088, not supported	%d×%d: lớn hơn 1920x1088, không được hỗ trợ
+%d×%d, %d → %d fps, %d s of video · about %d min	%d×%d, %d → %d fps, %d giây video · khoảng %d phút
+Choose a video first	Hãy chọn video trước
+The video is too large	Video quá lớn
+Something is already running	Đang có tác vụ chạy
+Cannot reach the file list (no network?)	Không truy cập được danh sách tệp (không có mạng?)
+The RIFE v4.6 network for %d×%d (%d MB, MIT) is downloaded once from Hugging Face.	Mạng RIFE v4.6 cho %d×%d (%d MB, MIT) được tải một lần từ Hugging Face.
+Frame %d of ~%d · %d s	Khung hình %d / ~%d · %d giây
+Frame %d · %d s	Khung hình %d · %d giây
+Done: a new video in the gallery	Xong: một video mới trong thư viện
+Danbooru tags separated by commas, English, lowercase, with spaces (long hair). Order: subject count, hair, eyes, clothing, pose, setting, lighting. The app adds the quality tags itself.	Các thẻ Danbooru cách nhau bằng dấu phẩy, tiếng Anh, chữ thường, có dấu cách (long hair). Thứ tự: số nhân vật, tóc, mắt, trang phục, tư thế, bối cảnh, ánh sáng. Ứng dụng tự thêm các thẻ chất lượng.
+One detailed paragraph of plain English sentences (60-90 words): who and how they look, clothing, pose and action, setting, light and colour, mood, style. Put text to render in quotes.	Một đoạn văn chi tiết gồm các câu tiếng Anh thông thường (60–90 từ): ai và trông thế nào, trang phục, tư thế và hành động, bối cảnh, ánh sáng và màu sắc, tâm trạng, phong cách. Đặt chữ cần vẽ trong dấu ngoặc kép.
+Editing: a short English instruction saying what to change and what to keep. Refer to extra pictures as "picture 1", "picture 2".	Chỉnh sửa: một chỉ dẫn ngắn bằng tiếng Anh nói rõ cần đổi gì và giữ gì. Gọi các ảnh bổ sung là "picture 1", "picture 2".
+One paragraph in present tense, 4-8 English sentences: the shot, scene and light, the action (a verb in every sentence), the character, camera movement, audio. Put speech in quotes.	Một đoạn văn ở thì hiện tại, 4–8 câu tiếng Anh: cảnh quay, bối cảnh và ánh sáng, hành động (mỗi câu có một động từ), nhân vật, chuyển động máy quay, âm thanh. Đặt lời thoại trong dấu ngoặc kép.
+Three fields in order, in English: integrated_multimodal_description (shots [Shot 1], [Shot 2] At 00:03.500…, camera, speech as <d>[English] …</d> with a speaker (S1)), overall_soundscape (ambient sounds only), non_diegetic_music.	Ba trường theo thứ tự, bằng tiếng Anh: integrated_multimodal_description (các cảnh [Shot 1], [Shot 2] At 00:03.500…, máy quay, lời thoại dạng <d>[English] …</d> kèm người nói (S1)), overall_soundscape (chỉ âm thanh môi trường), non_diegetic_music.
+With a reference photo: six sections in order (subject_definitions, summary, retention_analysis, detailed_description, overall_soundscape, non_diegetic_music); the photo is <Picture 1>. Without a photo: the three fields of H3 (see example 1).	Có ảnh tham chiếu: sáu phần theo thứ tự (subject_definitions, summary, retention_analysis, detailed_description, overall_soundscape, non_diegetic_music); ảnh là <Picture 1>. Không có ảnh: ba trường của H3 (xem ví dụ 1).
+The picture is too large for SeedVR2: the result is limited to about 4 megapixels (2048×2048)	Ảnh quá lớn cho SeedVR2: kết quả bị giới hạn ở khoảng 4 megapixel (2048×2048)
+Encoding %s/%s	Đang mã hóa %s/%s
+Restoring (DiT)…	Đang khôi phục (DiT)…
+Decoding %s/%s	Đang giải mã %s/%s
+More frames in a video (Upscale → Video)	Thêm khung hình trong video (Phóng to → Video)
+In the menu → Upscale → Video the RIFE v4.6 network (hzwer, MIT) draws new frames between every pair of frames of your clip: x2 or x4, so motion gets smoother (12 → 24 or 48 frames per second). It runs on the NPU, the sound is kept and the result goes to the gallery. Videos up to 1920x1088 work; a small network (12-40 MB) is downloaded for each size. About a minute and a half for 3 seconds of HD video at x4, several times faster for small sizes. Hard cuts are not interpolated. The picture size does not change: only the smoothness improves.	Trong menu → Phóng to → Video, mạng RIFE v4.6 (hzwer, MIT) vẽ thêm khung hình mới giữa mỗi cặp khung hình của clip: x2 hoặc x4, chuyển động mượt hơn (12 → 24 hoặc 48 khung hình mỗi giây). Chạy trên NPU, âm thanh được giữ nguyên và kết quả vào thư viện. Hỗ trợ video đến 1920x1088; mỗi kích thước tải một mạng nhỏ (12–40 MB). Khoảng một phút rưỡi cho 3 giây video HD ở x4, nhanh hơn nhiều với kích thước nhỏ. Cảnh cắt đột ngột không được nội suy. Kích thước ảnh không đổi: chỉ độ mượt được cải thiện.
+Tags from a picture (photo button)	Thẻ từ một ảnh (nút ảnh)
+The picture button above the prompt field picks a photo and finds its Danbooru tags with the WD EVA02 Tagger v3 model (SmilingWolf, Apache-2.0): they replace the prompt or are added to it (for Anima). The model runs on the NPU, about 3 seconds, and is downloaded once (674 MB). Thresholds: normal tags from 0.35, characters from 0.85. Ratings are not included.	Nút ảnh phía trên ô prompt chọn một ảnh và tìm các thẻ Danbooru của nó bằng mô hình WD EVA02 Tagger v3 (SmilingWolf, Apache-2.0): chúng thay thế prompt hoặc được thêm vào (cho Anima). Mô hình chạy trên NPU, khoảng 3 giây, và chỉ tải một lần (674 MB). Ngưỡng: thẻ thường từ 0,35, nhân vật từ 0,85. Không bao gồm xếp hạng độ tuổi.
+The video is larger than 1280x768 (720p): not supported	Video lớn hơn 1280x768 (720p): không được hỗ trợ
+%d×%d: larger than 1280x768 (720p), not supported	%d×%d: lớn hơn 1280x768 (720p), không được hỗ trợ
+In the menu → Upscale → Video the RIFE v4.6 network (hzwer, MIT) draws new frames between every pair of frames of your clip: x2 or x4, so motion gets smoother (12 → 24 or 48 frames per second). It runs on the NPU, the sound is kept and the result goes to the gallery. Videos up to 1280x768 (720p) work; a small network (12-40 MB) is downloaded for each size. About a minute and a half for 3 seconds of HD video at x4, several times faster for small sizes. Hard cuts are not interpolated. The picture size does not change: only the smoothness improves.	Trong menu → Phóng to → Video, mạng RIFE v4.6 (hzwer, MIT) vẽ thêm các khung hình mới giữa mỗi cặp khung hình của clip: x2 hoặc x4, để chuyển động mượt hơn (12 → 24 hoặc 48 khung hình mỗi giây). Nó chạy trên NPU, âm thanh được giữ nguyên và kết quả vào thư viện. Video đến 1280x768 (720p) hoạt động được; với mỗi kích thước sẽ tải một mạng nhỏ (12–40 MB). Khoảng một phút rưỡi cho 3 giây video HD ở x4, nhanh hơn nhiều lần ở kích thước nhỏ. Các đoạn cắt đột ngột không được nội suy. Kích thước ảnh không đổi: chỉ độ mượt được cải thiện.
+SeedVR2 needs a download: the model (about 3.6 GB, Apache 2.0, converted for the NPU) is downloaded once from Hugging Face. Better on Wi-Fi.	SeedVR2 cần tải xuống: mô hình (khoảng 3,6 GB, Apache 2.0, đã chuyển đổi cho NPU) chỉ tải một lần từ Hugging Face. Nên dùng Wi-Fi.
+Not enough free space: about %.1f GB are needed	Không đủ dung lượng trống: cần khoảng %.1f GB
+SeedVR2: %.1f of %.1f GB	SeedVR2: %.1f / %.1f GB
+Install MiniMax-H3-Image first: the video model uses its text encoder.	Hãy cài MiniMax-H3-Image trước: mô hình video dùng bộ mã hóa văn bản của nó.
+The model is distributed under the MiniMax-H3 Community License Agreement (the licence text downloads with the files). It must not be used in the United States, the European Union, the United Kingdom or South Korea, and its outputs must not be used to improve other AI models. Size: %s GB. Download?	Mô hình được phân phối theo MiniMax-H3 Community License Agreement (văn bản giấy phép được tải cùng các tệp). Không được dùng ở Hoa Kỳ, Liên minh châu Âu, Vương quốc Anh hoặc Hàn Quốc, và kết quả không được dùng để cải thiện các mô hình AI khác. Dung lượng: %s GB. Tải xuống?
+MiniMax-H3 Ref2VA (33B) makes a video from a prompt and, optionally, a reference photo: the person, animal or object in the photo appears in the video while the setting and the motion come from the prompt. 22–90 frames, 4 steps (distilled turbo LoRA, no CFG), no sound. It is downloaded from the Models screen after MiniMax-H3-Image: they share the text encoder. MiniMax H3 Community licence: not for the US, EU, UK and Korea.	MiniMax-H3 Ref2VA (33B) tạo video từ một prompt và, tùy chọn, một ảnh tham chiếu: người, con vật hoặc đồ vật trong ảnh xuất hiện trong video, còn bối cảnh và chuyển động lấy từ prompt. 22–90 khung hình, 4 bước (LoRA turbo chưng cất, không CFG), không có âm thanh. Được tải ở màn hình «Mô hình» sau MiniMax-H3-Image: hai mô hình dùng chung bộ mã hóa văn bản. Giấy phép MiniMax H3 Community: không dành cho Hoa Kỳ, EU, Vương quốc Anh và Hàn Quốc.
+A diffusion upscaler: the best quality, slower. Pick it on the Upscale screen. Apache 2.0  ·  ByteDance Seed	Bộ phóng to dùng khuếch tán: chất lượng tốt nhất, chậm hơn. Chọn ở màn hình Phóng to. Apache 2.0  ·  ByteDance Seed
+The model did not load	Không tải được mô hình
+Chip %s. It may not be supported.\n\n%s	Chip %s. Có thể không được hỗ trợ.\n\n%s
+No internet: the saved catalog is shown. Downloads are unavailable, models can be deleted.	Không có internet: đang hiển thị danh mục đã lưu. Không thể tải xuống, nhưng có thể xóa mô hình.
+The size includes the MiniMax-H3 text encoder (%s GB), which is downloaded with the video model: the whole MiniMax-H3-Image is not needed.	Dung lượng đã gồm bộ mã hóa văn bản MiniMax-H3 (%s GB), được tải cùng mô hình video: không cần toàn bộ MiniMax-H3-Image.
+The MiniMax-H3-Image catalog entry is not available	Mục danh mục MiniMax-H3-Image không khả dụng
+Stop the generation? The progress is lost and the model unloads.	Dừng quá trình tạo? Tiến trình sẽ mất và mô hình bị gỡ khỏi bộ nhớ.
+Keep going	Tiếp tục
+Tags from a picture (WD Tagger)	Thẻ từ một ảnh (WD Tagger)
+Finds Danbooru tags for a prompt from a picture on the NPU, about 3 seconds. The button is next to the prompt field. Apache 2.0  ·  SmilingWolf, WD EVA02-Large Tagger v3	Tìm thẻ Danbooru cho prompt từ một ảnh trên NPU, khoảng 3 giây. Nút nằm cạnh ô prompt. Apache 2.0  ·  SmilingWolf, WD EVA02-Large Tagger v3
+Delete “%s”? The files have to be downloaded again.	Xóa “%s”? Các tệp sẽ phải tải lại.
+Import a model from a folder (made by Export)	Nhập mô hình từ thư mục (do Xuất tạo ra)
+Cancelled	Đã hủy
+Export: %s	Xuất: %s
+The model was saved to the chosen folder	Đã lưu mô hình vào thư mục đã chọn
+Importing a model	Đang nhập mô hình
+Imported: %s	Đã nhập: %s
+Export	Xuất
+The model has no files	Mô hình không có tệp
+Could not create the folder	Không thể tạo thư mục
+Could not create the file 	Không thể tạo tệp 
+Could not write the model description	Không thể ghi mô tả mô hình
+Could not create the folder 	Không thể tạo thư mục 
+This folder has no hexanima-model.json: pick the folder an export made	Thư mục này không có hexanima-model.json: hãy chọn thư mục do Xuất tạo ra
+Unknown export format	Định dạng xuất không rõ
+The folder has no file 	Thư mục không có tệp 
+The file is damaged: 	Tệp bị hỏng: 
+Smoother video (RIFE ×2 / ×4)	Video mượt hơn (RIFE ×2 / ×4)
+Draws new frames between the frames of your clip on the NPU: motion gets smoother. Menu → Upscale → Video. Every video size has its own small network (12–40 MB); here all of them can be downloaded at once. MIT  ·  hzwer, Practical-RIFE v4.6	Vẽ thêm khung hình mới giữa các khung hình của clip trên NPU: chuyển động mượt hơn. Menu → Phóng to → Video. Mỗi kích thước video có mạng nhỏ riêng (12–40 MB); ở đây có thể tải tất cả cùng lúc. MIT  ·  hzwer, Practical-RIFE v4.6
+Networks: %d of %d	Mạng: %d / %d
+Download all	Tải tất cả
+Phone gallery (Pictures/Anima)	Thư viện ảnh của điện thoại (Pictures/Anima)
+Where to save pictures	Nơi lưu ảnh
+Saved: %s	Đã lưu: %s
+Save right after generating	Lưu ngay sau khi tạo
+Every finished picture and video is copied to the place chosen above by itself, without tapping Download. They stay in the app gallery either way.	Mỗi ảnh và video hoàn thành tự được sao chép vào nơi đã chọn ở trên, không cần bấm «Tải xuống». Chúng vẫn nằm trong thư viện của ứng dụng.
+Applies to the next run: %d	Áp dụng cho lần tạo tiếp theo: %d
+Time calibration	Hiệu chỉnh thời gian
+No suitable sizes for this model	Không có kích thước phù hợp cho mô hình này
+Model “%s”: %d short runs (%s), about %d s. The pictures appear in the history. Afterwards the time on the Generate button is more exact for this phone.	Mô hình “%s”: %d lần tạo ngắn (%s), khoảng %d giây. Ảnh xuất hiện trong lịch sử. Sau đó thời gian trên nút «Tạo» sẽ chính xác hơn cho điện thoại này.
+Start	Bắt đầu
+Calibration done: the time on the button is more exact now	Đã hiệu chỉnh: thời gian trên nút giờ chính xác hơn
+Calibration stopped	Đã dừng hiệu chỉnh
+  (text %.1f · DiT %.1f · decode %.1f s)	  (văn bản %.1f · DiT %.1f · giải mã %.1f giây)

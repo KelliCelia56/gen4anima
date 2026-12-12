@@ -1,0 +1,673 @@
+0	Seç
+1	Geçmiş
+2	Tümünü seç
+3	Bitti
+4	Seçilen: %d
+5	Geri yükle
+6	Kalıcı olarak sil
+7	%d öğe kalıcı olarak silinsin mi?
+8	Galeriye kaydedildi: %d
+9	%d öğe çöp kutusuna taşınsın mı?
+10	Evet
+11	İptal
+12	Tümü
+13	★ Favoriler
+14	Çöp kutusu
+15	30 gün saklanır
+16	Boşalt
+17	Çöp kutusu tamamen boşaltılsın mı?
+18	Henüz bir şey yok.\nGörüntüler burada görünür; telefon galerisine yalnızca «İndir»e dokununca girer.
+19	Favori yok.\nBir görüntüyü yıldızlayarak burada tutun.
+20	Çöp kutusu boş.
+21	  ·  %.1f sn
+22	Kalıcı olarak silinsin mi?
+23	İndir
+24	Galeriye kaydedildi: Pictures/Anima
+25	Paylaş
+26	Favori
+27	Bu ayarları kullan
+28	Çöp kutusuna taşı
+29	Yükle
+30	Kontrol ediliyor…
+31	Görüntünüz burada görünecek
+32	AÇIKLAMA
+33	Temizle
+34	BOYUT
+35	Özel
+36	genişlik
+37	yükseklik
+38	SEED  ·  -1 = rastgele
+39	RAM  toplam %.1f  ·  kullanılan %.1f  ·  boş %.1f GB
+40	Modeller
+41	Bilgi
+42	Dil: %s
+43	Üretimin bitmesini bekleyin
+44	Dil
+45	model yok
+46	Model kataloğu…
+47	Model
+48	Boyut: her kenarda en az 256
+49	Genişlik ve yükseklik 16'nın katı olmalı
+50	Yama sayısı (%d) 32'ye tam bölünmeli, örn. 640×640, 1024×1024, 704×832
+51	Çok büyük: en fazla 6144 yama (örn. 1536×960)
+52	Model edin
+53	Üret  ·  ~%d sn
+54	Model NPU'ya yüklendi, üretim hemen başlar
+55	Model yüklü değil: üretirken kendiliğinden yüklenir (~5 sn)
+56	Boşalt
+57	Üretiliyor…
+58	Kabuk başlatılamıyor: %s
+59	Model değiştiriliyor…
+60	Model yükleniyor…
+61	Model boşaltılıyor…
+62	Bir açıklama girin
+63	Başlatılıyor…
+64	Kaydediliyor…
+65	Çözülüyor…
+66	Adım %d/%d
+67	Metin kodlanıyor…
+68	Üretim başarısız (günlük: files/anima/animad.log)
+69	%.1f sn'de bitti
+70	%s  ·  %.0f sn
+71	Kaynak
+72	Katalog adresi (…/resolve/main/)
+73	Yonga %s · destekleniyor (Hexagon V69)
+74	Yonga %s · yalnızca Snapdragon 8 Gen 1 / 8+ Gen 1 üzerinde test edildi
+75	Boş alan %.1f GB
+76	Katalog yükleniyor…
+77	Katalog kullanılamıyor: %s
+78	512×768'de ~%d sn
+79	%s GB
+80	Yapan: %s
+81	Sil
+82	İndir  %s GB
+83	Katalog boş
+84	İlk model ortak dosyaları da indirir (%s GB): metin kodlayıcı ve VAE, yalnızca bir kez.
+85	Yeterli alan yok: %s GB gerekli
+86	Bağlanılıyor…
+87	%s / %s GB  ·  %s
+88	İptal edildi: dosyalar saklandı, devam edebilirsiniz
+89	Hata: %s
+90	Model indirmeleri
+91	Model dosyaları indiriliyor…
+92	Neden hep 4 adım
+93	Modeller tam olarak 4 adım için damıtıldı (turbo) ve gürültü takvimi motora gömülü. Daha az adım bulanık sonuç verir, daha fazlası iyileştirmez, yalnızca yavaşlatır; bu yüzden adım ayarı yok.
+94	Hangi boyutlar çalışır
+95	Genişlik ve yükseklik 16'nın katı, yama sayısı (genişlik/16 × yükseklik/16) 32'ye tam bölünür ve en çok 6144'tür. Örnekler: 512×768, 640×640, 1024×1024, 960×1536. ⇄ düğmesi dikey ile yatayı değiştirir. Büyük boyutlar daha uzun sürer ve karolar halinde çözülür.
+96	Seed
+97	-1 her seferinde rastgeledir. Bir sayı, aynı açıklama, boyut ve modelle aynı görüntüyü tekrarlar. Kullanılan seed görüntünün altında ve geçmişte görünür.
+98	İlk adımlar neden daha hızlı
+99	İlk iki adım düşük çözünürlükte (genel kompozisyon), son iki adım tam çözünürlükte çalışır; böylece ayrıntılar korunur. Bazı alışılmadık boyutlarda bu otomatik olarak kapanır.
+100	Yükleme ve boşaltma
+101	Yüklü bir model birkaç gigabayt RAM tutar. Telefon yavaşlarsa veya işiniz bittiyse «Boşalt»a dokunun. Üretirken kendiliğinden yüklenir (~5 sn).
+102	Görüntüler nerede saklanır
+103	Yalnızca uygulamanın içinde. Bir görüntü «İndir»den sonra telefon galerisine (Pictures/Anima) gider. Silinen görüntüler çöp kutusuna gider ve orada 30 gün kalır.
+104	Desteklenen telefonlar
+105	Snapdragon 8 Gen 1 / 8+ Gen 1 (Hexagon V69) üzerinde test edildi. Root gerekmez. Diğer yongalar desteklenmez.
+106	Lisanslar
+107	MiaoMiao modelleri (MIAOKA, Civitai) CircleStone Labs'ın Anima'sı ve NVIDIA Cosmos üzerine kuruludur. Yalnızca ticari olmayan kullanım. Model yazarı kataloktan kaldırılmasını isteyebilir.
+108	Hızlı, 3D render tarzı
+109	Hızlı, gerçekçi cilt
+110	Daha yüksek kalite ve ayrıntı
+111	Daha yüksek kalite, gerçekçi cilt
+112	Dikey
+113	Yatay
+114	Kare
+115	Yonga %s: destekleniyor (Hexagon V69)
+116	Yonga %s: desteklenmiyor, Snapdragon 8 Gen 1 / 8+ Gen 1 gerekli
+117	RAM %.1f GB: yeterli
+118	RAM %.1f GB: az, 8 GB veya daha fazlası gerekir
+119	Boş alan %.1f GB: yeterli
+120	Boş alan %.1f GB: az, bir model en çok 5,4 GB gerektirir
+121	Şablonlar
+122	Yonga %s desteklenmiyor
+123	Telefon sıcak: hız düşürüldü
+124	Pil tasarrufu NPU'yu yavaşlatır
+125	Pil düşük (%d%%)
+126	Bu dosyada üretim ayarı yok
+127	Ayarlar dosyadan yüklendi
+128	PNG'den ayarları yükle
+129	Ayarlar
+130	Geçerli açıklamayı kaydet
+131	Kayıtlı
+132	Son kullanılan
+133	Üret ×%d  ·  ~%d sn
+134	Durduruluyor…
+135	Durdur
+136	Telefon çok sıcak: üretim yavaş olacak
+137	Durduruldu
+138	Biten görüntüler
+139	Bitti: %d görüntü
+140	Görüntü hazır
+141	Sistemi izle
+142	Açık
+143	Koyu
+144	Tema
+145	Başlangıçta modeli yükle
+146	İlk görüntü daha hızlı olur ama model RAM tutar
+147	Hiçbir zaman
+148	%d dk
+149	Boştayken boşalt
+150	Bir süredir bir şey üretmediyseniz RAM'i serbest bırakır
+151	Üretirken ekranı açık tut
+152	Açıklamadan önce kalite etiketleri
+153	Varsayılana sıfırla
+154	Hoş geldiniz
+155	Görüntüleri doğrudan telefonunuzda, internetsiz ve root'suz üretin: ağ Snapdragon NPU üzerinde çalışır.
+156	Telefonunuz
+157	Bilmekte fayda var
+158	Sonra
+159	Desteklenmeyen bir yongada indirmek kendi sorumluluğunuzdadır: uygulama büyük olasılıkla çalışmaz.
+160	Yonga %s desteklenmiyor: modeller Snapdragon 8 Gen 1 / 8+ Gen 1 için yapıldı. Yine de indirilsin mi?
+161	Üretim
+162	Görüntü üretiliyor…
+163	Neden negatif prompt yok
+164	Turbo modeller CFG olmadan (scale 1) çalışır, bu yüzden negatif prompt hiçbir şeyi değiştirmez ve alanı yoktur. İstemediklerinizi açıklamaya yazmayın.
+165	Kalite etiketleri ve öneriler
+166	Kalite etiketleri açıklamanızdan önce otomatik eklenir (Ayarlar'dan değiştirilebilir). Yazarken Danbooru etiket önerileri çıkar, Şablonlar düğmesi kayıtlı ve son açıklamaları tutar.
+167	Hız: 512×768 görüntü başına yaklaşık 7 saniye (2B model) ve 12 saniye (2.9B).
+168	Her zaman 4 adım ve negatif prompt yok: turbo modeller böyle çalışır.
+169	Görüntüler yalnızca uygulamanın içinde kalır, «İndir»den sonra galeriye geçer.
+170	Hakkında
+171	Yonga %s · Android %s
+172	Günlüğü gönder
+173	Yapımcılar ve bağlantılar
+174	Bileşen lisansları
+175	, deneysel
+176	Yonga %s: destekleniyor (%s)
+177	Çok büyük: en fazla 6144 yama (ör. 1536×1024)
+178	Uyumlu: rank %d, 42 bloktan %d
+179	Yüksek rank: turbo adaptörle birleştirilirken bazı ince ayrıntılar kaybolabilir
+180	Metin kodlayıcı kısmı uygulanmaz
+181	Bazı ek tensörler atlanır
+182	Bu LoRA başka bir model için (FLUX, SDXL veya benzeri). MOSS-Image'a uymaz.
+183	Bu dosya bir MOSS-Image LoRA'sına benzemiyor: beklenen katmanlar (layers.N.proj.*) yok.
+184	Dosyada yalnızca metin kodlayıcı LoRA ağırlıkları var. Bunlar henüz desteklenmiyor.
+185	Katman boyutları MOSS-Image ile uyuşmuyor (%s). Büyük olasılıkla modelin başka bir sürümü için bir LoRA.
+186	Rank çok büyük (%s). Desteklenen: 1 ile 128 arası.
+187	LoRA'da MOSS-Image'da olmayan bloklar var (%s).
+188	Desteklenmeyen ağırlık biçimi: F32, F16 veya BF16 gerekir.
+189	Dosya okunamıyor (%s). Bir .safetensors dosyası gerekir.
+190	Kontrol başarısız: %s %s
+191	Çok büyük: en fazla 4608 yama (ör. 1152×1024)
+192	LORA  ·  isteğe bağlı
+193	yok
+194	Seç
+195	Güç
+196	FOTOĞRAF DÜZENLE  ·  isteğe bağlı
+197	Fotoğraf %d×%d. Prompt neyin değişeceğini söyler, ör. "gökyüzünü gün batımı yap".
+198	Prompt ile değiştirmek için bir fotoğraf seç. Fotoğraf olmadan model sadece bir resim çizer.
+199	Fotoğraf açılamıyor: %s
+200	MOSS-Image için bir .safetensors dosyası: seçer seçmez kontrol edilir
+201	Dosya kontrol ediliyor…
+202	dosya 1 GB'tan büyük
+203	Dosya okunamıyor: %s
+204	"%s" LoRA'sı uymuyor
+205	Qwen-Image: metin kodlayıcı, DiT ve VAE NPU'da çalışır; ağırlıklar her resim için depolamadan akıtılır
+206	MOSS-Image: metin kodlayıcı, DiT ve VAE NPU'da çalışır; ağırlıklar her resim için depolamadan akıtılır
+207	Tokenleştiriliyor…
+208	LoRA hazırlanıyor… %d/%d
+209	LoRA hazırlanamadı: %s
+210	Metin hazırlanıyor…
+211	Metin NPU'da kodlanıyor…
+212	Üretim başarısız: %s (günlük files/moss/moss.log)
+213	Fotoğraf hazırlanıyor…
+214	Fotoğraf ve sonuç birlikte çok büyük: daha küçük bir boyut seç
+215	Adım 1/4 (fotoğraf okunuyor)
+216	Fotoğraf NPU'da analiz ediliyor…
+217	Üretim başarısız: %s (günlük files/qwen/qwen.log)
+218	Prompt'tan önce kalite etiketleri (Anima modelleri)
+219	Yonga %s · destekleniyor (%s)
+220	Bu telefonda %.1f GB RAM var: bu model için 12 GB önerilir. Yine de indirilsin mi?
+221	QNN bildirimleri (üçüncü taraf bileşenler)
+222	Qwen-Image bildirimleri (yapılan değişiklikler)
+223	MOSS-Image bildirimleri (yapılan değişiklikler)
+224	Kapat
+225	Kalite etiketleri: yalnızca Anima
+226	Ayarlar'daki kalite etiketleri yalnızca Anima modellerinin prompt'larına eklenir. MOSS-Image bunları almaz ve MOSS-Image seçiliyken ayar gizlenir.
+227	MOSS-Image
+228	MOSS-Image 5B (Apache-2.0) ikinci, daha büyük bir modeldir: resimleri etiketlerle değil, düz cümlelerle anlat. Metin kodlayıcı, transformer ve çözücü NPU'da çalışır. Yaklaşık 14 GB depolama gerektirir ve 12 GB RAM'li bir telefonda test edildi. Ağırlıkları her resim için depolamadan akıtılır: 512×768 için yaklaşık 30 sn, 1 Mpx için yaklaşık 80 sn. Önceden yüklenecek bir şey yok.
+229	MOSS-Image boyutları
+230	Her boyut olur: iki kenar da 16'nın katı, en az 256, en fazla 6144 yama (genişlik/16 × yükseklik/16), örneğin 1536×1024. 4 adımlı adaptör yaklaşık 1 Mpx'te eğitildi (1024×1024, 832×1216…), ama daha küçük boyutlar da çalışır. Hazır çözücüsü olmayan boyutlar karolar halinde çözülür, bu yüzden ton hafifçe kayabilir.
+231	MOSS-Image için LoRA
+232	MOSS-Image için hazırlanmış kendi .safetensors dosyanı seç (FLUX, SDXL ve diğer modellerin LoRA'ları uymaz). Seçer seçmez kontrol edilir ve uymuyorsa uygulama nedenini söyler. Güç 1,00 yazarın ayarıdır: düşük daha zayıf, yüksek daha güçlüdür. Yeni bir LoRA veya güçle ilk resim hazırlık için yaklaşık 15 sn harcar (yaklaşık 300 MB geçici dosya). LoRA kullanımı yazarının lisansına tabidir.
+233	Qwen-Image 2.1
+234	Qwen-Image 2.1 Turbo (Qwen ekibi), 4 adımlı Lightning adaptörüyle (LightX2V): resimlerde okunaklı metin çizer ve düz cümlelerle yazılmış uzun prompt'ları izler. Metin kodlayıcı, ViT, transformer ve VAE NPU'da çalışır; yaklaşık 14 GB depolama gerektirir ve 12 GB RAM'li bir telefon önerilir. Yalnızca ticari olmayan kullanım (Qwen Research License).
+235	Fotoğraf düzenleme
+236	Fotoğraf düzenle bloğunda bir fotoğraf seç ve neyin değişeceğini yaz: "gökyüzünü gün batımı yap", "sağdaki kişiyi kaldır". Sonuç fotoğrafından ve prompt'tan üretilir; çıktı boyutu fotoğrafın oranını izler ve fotoğraf yaklaşık 0,4 Mpx'e küçültülür. İlk deneme istediğin gibi değilse başka bir seed dene. Fotoğraf yoksa model sıfırdan çizer. Düzenleme, normal üretimden yaklaşık 1,3 kat uzun sürer.
+237	Qwen-Image boyutları
+238	İki kenar da 16'nın katı, yama sayısı (genişlik/16 × yükseklik/16) 32'ye bölünebilir ve en fazla 4608 olmalı, örneğin 1024×1024 veya 768×1152. Düzenlerken fotoğraf ve sonuç birlikte yaklaşık 6800 yamayı aşmamalı.
+239	MOSS-Image lisansları
+240	MOSS-Image (OpenMOSS), Qwen3.5-9B (Qwen ekibi), rapid-moss adaptörü (darask0, lodestones), FLUX.2 küçük çözücüsü (Black Forest Labs) ve Unsloth nicemlemelerinin hepsi Apache License 2.0 altındadır. Dosyalar NPU için dönüştürülmüş kopyalardır; değişiklikler aşağıdaki bildirimlerde listelenmiştir. Lisans metinleri en altta, Bileşen lisansları bölümündedir.
+241	Düşük bellek modu (daha yavaş)
+242	Modelin ağırlıkları RAM'de kalmak yerine her resim için depolamadan okunur. 8 GB RAM'li telefonlarda gerekir, 12 GB'ta gerekmez.
+243	  ·  uygulama %.1f GB
+244	Çok büyük: en fazla 6144 yama (1536×1024)
+246	Uyumlu: rank %d, %d / %d blok
+247	Bu LoRA başka bir model için (FLUX, SDXL vb.). Anima'ya uymaz.
+248	Bu dosya bir Anima LoRA'sına benzemiyor: beklenen katmanlar (blocks.N.*) eksik.
+249	Katman boyutları Anima ile uyuşmuyor (%s). Muhtemelen modelin başka bir sürümü için bir LoRA.
+250	LoRA'da Anima'nın sahip olmadığı bloklar var (%s).
+251	Tüm modeller
+253	Sıcaklık  pil %.1f °C
+254	  ·  kısıtlamaya kalan pay %d%%
+255	Resim %d  ·  %d×%d
+256	+ Başka bir resim (%d / %d)
+257	Resimler: %d. Prompt'ta onlara şöyle atıf yapın: "resim 1", "resim 2", ör. "resim 1'deki karakter resim 2'deki sahnede duruyor".
+258	Anima için bir .safetensors dosyası: seçer seçmez kontrol edilir
+259	Mage-Flow-Edit: metin kodlayıcı, DiT ve VAE NPU'da çalışır; ağırlıklar her resim için depolamadan okunur
+260	Bellek yetersiz
+261	Telefonun belleği doldu, bu yüzden uygulama kapanmasın diye üretim durduruldu. Diğer uygulamaları kapatın veya daha küçük bir boyut (düzenleme için de daha küçük bir fotoğraf) seçip yeniden deneyin.
+262	⏹ Durdur
+271	Boş bellek az (%d MB): diğer uygulamaları kapatın, yoksa üretim durabilir
+272	Durduruldu: bellek yetersiz
+273	LoRA yükleniyor…
+274	Düzenleme için boyut en fazla 1024×768
+275	Prompt bu boyut için çok uzun: kısaltın veya daha küçük bir boyut seçin
+276	Üretim başarısız: %s (günlük files/mage/mage.log)
+279	Temel model (turbo yok)
+280	Adım başına iki ağ geçişi (CFG): bir resim turbo modellere göre 10–15 kat daha uzun sürer.
+281	Adımlar
+282	Negatif prompt
+283	Mage-Flow bildirimleri (yapılan değişiklikler)
+284	Anima için LoRA
+286	Mage-Flow-Edit
+287	Mage-Flow-Edit-Turbo (Microsoft, 4B, MIT lisansı) 4 adımda bir prompt ile resim çizer ve fotoğraf düzenler, resim başına yaklaşık 12 saniye. Metin kodlayıcı, ViT, transformer ve VAE'nin hepsi NPU'da çalışır; indirme yaklaşık 8,7 GB. Bir fotoğrafı düzenlemek için "Fotoğraf düzenle" bloğunda seçin ve neyin değişeceğini yazın.
+288	Mage-Flow boyutları
+289	İki kenar da 16'nın katıdır ve yama sayısı (genişlik/16 × yükseklik/16) 32'ye bölünür. Resim için: en fazla 6144 yama, örneğin 1536×1024. Düzenleme için: en fazla 3200 yama, örneğin 1024×768, çünkü fotoğraf da hesaba katılır.
+290	Bugün
+291	Dün
+292	Menü
+293	Prompt
+294	Düzenlenecek resimler
+295	Boyut
+296	Değiştir
+297	Rastgele
+298	Seed  (−1 = rastgele)
+299	Çalıştırma başına resim
+300	Turbo LoRA gücü
+301	Resim 1  ·  %d×%d
+302	Fotoğraf  ·  %d×%d
+303	Resim 1
+304	Fotoğraf
+305	Değiştir
+306	Resim %d
+307	Prompt'ta resimlere şöyle atıf yapın: "resim 1", "resim 2", ör. "resim 1'deki karakter resim 2'deki sahnede duruyor".
+308	Prompt neyin değişeceğini söyler, ör. "gökyüzünü gün batımı yap".
+309	dosya 2 GB'tan büyük
+310	Bu LoRA hangi sampler için yapıldı?
+311	4 adım (rapid-moss gibi)
+312	8 adım (DMD gibi, 8 step gerekir)
+313	8 adım için MOSS 8 step eklentisi gerekir
+314	4 adım (Lightning gibi)
+315	8 adım (düz Turbo gibi)
+316	Adımlar (%d–%d, varsayılan %d)
+317	%d ile %d arasında bir sayı girin
+318	Özel değer…
+319	1 ile 20 arasında bir sayı girin
+320	Model kataloğu
+321	Yok
+322	Dosya seç…
+323	Turbo LoRA
+324	~%d sn
+325	4 adım · CFG yok · saniyeler içinde bir resim
+326	20–30 adım · CFG ve negatif prompt
+327	düz cümlelerle tarifler, resimde yazı
+328	fotoğraf düzenleme, en fazla 3 resim
+329	4 adım · fotoğraf düzenleme
+330	Çok büyük: en fazla 65536 yama (ör. 4096×4096)
+331	Token: %d / %d
+332	  ·  negatif: %d
+333	  ·  çok uzun
+334	NPU'ya yüklendi, üretim hemen başlar
+335	Boşaltıldı · üretim yaptığınızda kendiliğinden yüklenir (~5 sn)
+336	Prompt çok uzun: %d token, sınır %d. Kısaltın.
+337	LoRA hazırlanıyor… (bu set için bir kez)
+338	Turbo LoRA hazırlanıyor…
+339	Siyah (AMOLED)
+340	Sistemden vurgu rengi
+341	Duvar kağıdından alınır (Android 12 ve üzeri)
+342	Uyumlu: rank %d, %d / 32 blok, %d ana katman
+343	Bu LoRA başka bir model için. Qwen-Image'a uymaz.
+344	Bu dosya bir Qwen-Image LoRA'sına benzemiyor: beklenen katmanlar (transformer_blocks) eksik.
+345	Katman boyutları Qwen-Image ile uyuşmuyor (%s).
+346	Rank çok büyük (%s). 128'e kadar desteklenir.
+347	gate/proj katmanları 64'e kadar rank alır (%s).
+348	LoRA'da Qwen-Image'ın sahip olmadığı bloklar var (%s).
+349	Ada veya yazara göre ara…
+350	Yüklü
+351	Bu telefona uygun
+352	Telefondaki modeller: %s GB  ·  boş %.1f GB
+353	Eski sürüm
+354	%d / %d yüklü
+355	Hiçbir şey bulunamadı
+356	İlk Anima modeli ortak dosyaları da indirir (%s GB): metin kodlayıcı ve VAE, yalnızca bir kez.
+357	kısmen
+358	GB
+359	Önce MOSS-Image'ı yükleyin
+360	Adımlar ve Turbo LoRA
+361	Yalnızca temel modeller indirilir. Hız, ayrı bir Turbo LoRA'dan gelir: modelin altındaki satırda dosyasını (.safetensors) seçin; o model için yapılmış her LoRA olur, örneğin Qwen için Lightning, MOSS-Image için 8 adımlı DMD, Anima için Turbo v1.1. Adım sayısı "Adımlar" bloğunda elle ayarlanır: LoRA'nın yapıldığı sayıyı kullanın (genelde 4 veya 8). Turbo LoRA olmadan daha çok adım gerekir (Anima'da CFG de kullanılır). LoRA'nın beklediğinden az adım bulanık resim verir, fazlası yalnızca zaman harcar. Turbo LoRA gücünün bir kaydırıcısı vardır.
+362	Negatif prompt alanı, CFG kullanılan, Turbo LoRA'sız Anima temel modellerinde gösterilir. Turbo LoRA ile CFG kapalıdır (ölçek 1), negatif prompt hiçbir şeyi değiştirmez ve alan gizlenir. İstemediğiniz şeyleri prompt'a yazmamanız yeterli.
+363	MOSS-Image 5B (Apache-2.0) ikinci, daha büyük bir modeldir: resimleri etiketlerle değil, düz cümlelerle tarif edin. Metin kodlayıcı, transformer ve çözücünün hepsi NPU'da çalışır. Yaklaşık 14 GB depolama gerekir ve 12 GB RAM'li bir telefonda denenmiştir. Ağırlıklar her resim için depolamadan okunur: 512×768 için yaklaşık 30 sn, 1 Mpx için yaklaşık 80 sn. Önceden yüklenecek bir şey yok. 4 veya 8 adım için bir Turbo LoRA dosyası seçin (rapid-moss: 4 adım, lodestones'un 8 adımlı DMD'si: 8 adım) ve aynı adım sayısını ayarlayın.
+364	Her boyut olur: iki kenar da 16'nın katı, en az 256, en fazla 6144 yama (genişlik/16 × yükseklik/16), örneğin 1536×1024. Turbo adaptörler yaklaşık 1 Mpx'te (1024×1024, 832×1216…) eğitildi, ama daha küçük boyutlar da çalışır. Hazır çözücüsü olmayan boyutlar karolar halinde çözülür, bu yüzden ton hafifçe kayabilir.
+365	Anima için yapılmış kendi .safetensors dosyanızı seçin (kohya, diffusers/PEFT, LoKr ve LoHa biçimleri; 28 veya 40 blok). Seçer seçmez kontrol edilir. 1,00 gücü, yazarın ayarıdır. Bir Turbo LoRA ve sıradan bir LoRA birlikte kullanılabilir: tek geçişte ağırlıklara katılırlar. Katma işlemi yükleme sırasında olur: yeni bir setle (veya yeni bir güçle) ilk resim yaklaşık 12–13 sn bekler, durum "LoRA hazırlanıyor…" olur. Katılmış ağırlıklar yalnızca son set için 8 bitlik bloklar olarak (yaklaşık 2 GB depolama) saklanır: önceki sete dönmek bu saniyelere yeniden mal olur. LoRA'nın metin kodlayıcı kısmı uygulanmaz.
+366	MOSS-Image için yapılmış kendi .safetensors dosyanızı seçin (FLUX, SDXL ve diğer modellerin LoRA'ları uymaz). Seçer seçmez kontrol edilir; uymuyorsa uygulama nedenini söyler. 1,00 gücü yazarın ayarıdır: düşük daha zayıf, yüksek daha güçlüdür. Yeni bir LoRA veya güçle ilk resim, hazırlık için yaklaşık 15 sn harcar (yaklaşık 300 MB geçici dosya). Yuvalar 128'e kadar rank'lı bir LoRA alır; bir LoRA turbo yuvasının yerini alır. LoRA kullanımı yazarının lisansına tabidir.
+367	Qwen-Image-2.1-Turbo
+368	Qwen-Image 2.1 Turbo (Qwen ekibi) resimlerde okunaklı yazı çizer ve düz cümlelerle yazılmış uzun prompt'ları izler. 4 adım için modelin altındaki satırda bir Turbo LoRA dosyası seçin (örneğin LightX2V'nin Lightning'i); hazırlanması saniyeler sürer ve küçük bir önbellekte tutulur (yaklaşık 16 MB). Metin kodlayıcı, ViT, transformer ve VAE'nin hepsi NPU'da çalışır; yaklaşık 14 GB depolama gerekir ve 12 GB RAM'li telefon önerilir. Yalnızca ticari olmayan kullanım (Qwen Research License).
+369	Dosyanın kopyası için yeterli alan yok
+370	Dosya kopyalanıyor…
+371	Dosya uygun değil: %s
+372	Normal (20 adım, CFG ve negatif prompt; Turbo LoRA dosya olarak eklenebilir)
+373	Zaten damıtılmış Turbo (4 adım, CFG yok)
+374	BF16 / FP16 / FP32 dosyası, blok sayısı: %d (%s). %.1f GB boş alan gerekir, yaklaşık bir dakika.
+375	Ne seçmeli.\n• Normal (base): hızlandırma içermeyen, yazarın yayımladığı haliyle checkpoint (Civitai'de: base, v1.x vb.). En iyi kalite için 20–30 adım ve CFG 3–5 ile çalışır; hızlandırmak için görsel ayarlarında bir Turbo LoRA dosyası ekleyin.\n• Turbo: yazarın adında veya açıklamasında turbo, 4 step ya da distilled geçer, yani hızlandırma ağırlıklara zaten gömülüdür. CFG olmadan 4 adımda çalışır ve en hızlısıdır.\nEmin değil misiniz? Normal'i seçin: Turbo checkpoint orada da çalışır, yalnızca fazladan alanlar (CFG, negatif prompt) görürsünüz.
+376	Kendi Anima checkpoint'iniz
+377	Dönüştür
+378	Temel dosyalar gerekli
+379	Her Anima modeli ortak dosyalara ihtiyaç duyar: metin kodlayıcı ve VAE (yaklaşık %.1f GB). Şimdi indirip devam edilsin mi?
+380	Anima temel dosyaları
+381	Bu adda bir model zaten var: silin veya başka bir ad kullanın
+382	Yeterli boş alan yok
+383	Dönüştürülüyor…
+384	Blok %s / %s
+385	Bitti: model eklendi
+386	Başarısız: %s
+387	Sampler
+388	varsayılan
+389	Scheduler
+390	＋ Kendi Anima checkpoint'iniz (BF16/FP16)
+391	Yok · 6 adım
+392	33B · 6 adım · 1 MP'den başlayan görseller, görsel başına dakikalar
+393	Üretim başarısız: %s (günlük files/h3/h3.log)
+394	Kuyrukta: %d
+395	Bir sayı girin
+396	＋ Kendi Anima checkpoint'iniz (.safetensors, BF16/FP16)
+397	Kendi modelleriniz: henüz yok. Yukarıdaki “＋ Kendi Anima checkpoint'iniz” düğmesi bir .safetensors dosyasını doğrudan telefonda dönüştürür.
+398	Kendi modelleriniz (%d)  %s
+399	%s · %d blok · telefonda %s GB\nid: %s
+400	normal
+401	“%s” silinsin mi? Model dosyaları telefondan kaldırılır (özgün checkpoint'e dokunulmaz).
+402	Genişlik ve yükseklik 32'nin katı olmalı
+403	Token sayısı (%d) 32'ye bölünebilmeli, örneğin 512×512, 768×1024, 1024×1024
+404	Çok büyük: en fazla 4096 token (2048×2048)
+245	Prompt iyileştirmek için çok uzun
+252	✨ İyileştir
+263	↶ Geri al
+264	Prompt iyileştirme
+265	Prompt iyileştirmek için Qwen3-4B modeli kurulu değil (klasör files/llm: te/, tok_*.txt).
+266	Prompt iyileştiriliyor…
+267	Prompt iyileştiriliyor… (bir dakikaya kadar)
+268	İyileştirme: %s
+269	Prompt iyileştirilemedi (günlük files/llm/llm.log)
+270	Prompt iyileştirildi
+277	Promptları NPU'da iyileştir (daha yavaş)
+278	Varsayılan olarak Qwen3-4B CPU'da çalışır: saniyede yaklaşık 5 token. NPU'da saniyede yaklaşık 1,3 token olur, ama CPU boş kalır.
+285	Anima için hazırlanmış kendi .safetensors dosyanızı seçin (kohya, diffusers/PEFT, LoKr ve LoHa biçimleri; 28 veya 40 blok). Seçer seçmez denetlenir. 1.00 güç, yazarın ayarıdır. LoRA, model yüklenirken model ağırlıklarına eklenir; bu yüzden yeni bir LoRA (veya yeni güç) ile ilk görsel 10–15 saniye daha uzun sürer; eklenmiş ağırlıklar 8 bitlik bloklar olarak saklanır (son LoRA için yaklaşık 2 GB depolama). LoRA'nın metin kodlayıcı kısmı uygulanmaz.
+405	＋ Ekle
+406	Kaldır
+407	“%s” listeden kaldırılsın mı?
+408	Anima için kendi .safetensors dosyalarınız (kohya, diffusers/PEFT, LoKr, LoHa): ihtiyacınız kadar ekleyin, her birinin kendi anahtarı ve gücü vardır. Model yüklenirken modele eklenirler, bu yüzden yeni bir setle ilk görsel 10–15 saniye daha uzun sürer.
+409	Etkin: %d / %d. Yeni bir set veya güç, ilk görseli 10–15 saniye yavaşlatır.
+410	Yeniden adlandır
+411	LoRA adı
+412	Metaverileri görselde sakla
+413	Prompt, seed ve model, ayarların geri yüklenebilmesi için PNG'nin içine yazılır. Kapalıyken: dosya temiz kalır (paylaşmadan önce işe yarar); ayrıntılar uygulamanın galerisinde saklanmaya devam eder.
+414	  ·  negatif: %d / %d
+415	Hazır ▾
+416	0,5 MP'ye kadar
+417	≈ 1 MP
+418	≈ 2 MP
+419	3+ MP
+420	Her boyut
+421	Bu filtrelere uyan boyut yok
+422	MP
+423	＋ Kendi Anima checkpoint'iniz (BF16/FP16/FP32)
+424	＋ Kendi Anima checkpoint'iniz (.safetensors, BF16/FP16/FP32)
+425	Model adı
+426	Sıfırla
+427	Ortak dosyalar için güncelleme
+428	Katalogdaki metin kodlayıcı ve VAE değişti (%s GB). Güncelleme, örneğin uzun istemle ikinci görüntüde oluşan gürültüyü giderir. Modeller olduğu gibi kalır.
+429	Güncelle  %s GB
+430	İptal edildi: devam edebilirsiniz
+431	Ortak dosyalar güncellendi
+432	Modelin kaç gürültü giderme adımı attığı. Daha fazla adım: daha ince detay ama daha yavaş görüntü, bunun da bir sınırı var. Model için önerilen sayıyı kullanın: Anima temel modelleri genelde 20–30, Turbo ve Lightning modelleri 4–8 ister. Turuncu bir sayı, önerilen değeri değiştirdiğiniz anlamına gelir.
+433	Görüntünün isteme ne kadar sıkı uyduğu. Yüksek: açıklamaya daha yakın ama kontrast sertleşir ve artefaktlar artar; düşük: daha serbest ve yumuşak. Temel modeller yaklaşık 3–5'te iyi çalışır, Turbo modeller 1 kullanır. 1'in üzerindeki değer her adımı yavaşlatır, çünkü model iki kez hesaplar (istemli ve istemsiz), negatif istem de ancak o zaman kullanılır.
+434	Modelin gürültüden görüntüye giderken kullandığı algoritma. Farklı örnekleyiciler biraz farklı görünüm ve hız verir. euler güvenli varsayılandır, euler_a ve dpm++ varyantları daha fazla çeşitlilik katar, lcm çok az adım için yapılmış modellere göredir.
+435	Adımların gürültü seviyelerine nasıl dağıtıldığı. “Varsayılan”, örnekleyicinin normalde kullandığını alır. karras ve exponential ince detaylara daha çok adım harcar, simple ve sgm_uniform eşit dağıtır. Emin değilseniz varsayılanda bırakın.
+436	Görüntünün başladığı rastgele gürültüyü sabitleyen sayı. Aynı seed, aynı istem ve ayarlar aynı görüntüyü verir. −1 her seferinde yeni bir rastgele değer seçer; bir sonucu tekrarlamak veya ince ayar yapmak için sayı girin.
+437	Modelin kaç gürültü giderme adımı attığı. Daha fazla adım: daha ince detay ama daha yavaş görüntü, bunun da bir sınırı var. Model için önerilen sayıyı kullanın: hızlı modeller (Turbo, Lightning) yaklaşık 4–8 adım, normal modeller 20–30 adım ister. Turuncu bir sayı, önerilen değeri değiştirdiğiniz anlamına gelir.
+438	Görüntünün isteme ne kadar sıkı uyduğu. Yüksek: açıklamaya daha yakın ama kontrast sertleşir ve artefaktlar artar; düşük: daha serbest ve yumuşak. Normal modeller yaklaşık 3–5'te iyi çalışır, hızlı (Turbo) modeller 1 kullanır. 1'in üzerindeki değer her adımı yavaşlatır, çünkü model iki kez hesaplar (istemli ve istemsiz), negatif istem de ancak o zaman kullanılır.
+439	LoRA, bir modelin stilini değiştiren veya ona bir karakter, nesne ya da görünüm öğreten küçük bir .safetensors dosyasıdır. Yalnızca aynı model için eğitilmiş dosyalar uyar (başka bir model için yapılmış LoRA çalışmaz). İhtiyacınız kadar ekleyin: her birinin kendi anahtarı ve gücü vardır (1.00 yazarın ayarıdır, düşük daha zayıf, yüksek daha güçlüdür). LoRA model yüklenirken ona katılır, bu yüzden yeni bir set veya güçle ilk görüntü biraz daha uzun sürer. LoRA kullanımı yazarının lisansına tabidir.
+440	İstem şablonları
+441	Negatif istem şablonları
+442	Geçerli negatif istemi kaydet
+443	Tümünü temizle
+444	İstem geçmişi temizlensin mi? Galerideki görüntüler kalır.
+445	Tümünü paketle
+446	Paketlenecek bir şey yok
+447	%d / %d paketleniyor…
+448	Arşiv İndirilenler'e kaydedildi: %d görüntü, %.1f MB
+449	Arşiv adı
+450	Kaydedilecek yer: %s (.zip)
+451	Paketle
+452	Arşiv kaydedildi: %d görüntü, %.1f MB
+453	İndirilenler
+454	Dahili depolama
+455	Arşivlerin kaydedileceği yer
+456	Klasör seç…
+457	Resim açılamadı: %s
+458	Duvar kâğıdı
+459	Kendi
+460	Resim seç…
+461	Duvar kâğıdını kaldır
+462	Blok şeffaflığı
+463	Duvar kâğıdı karartma
+464	Yakınlaştırmak için iki parmak, taşımak için bir parmak
+465	Konum ve ölçek
+466	Yüklü
+467	Yüklü değil
+468	Model, MiniMax-H3-Image Community License Agreement kapsamında dağıtılır (lisans metni dosyalarla birlikte indirilir). ABD, Avrupa Birliği, Birleşik Krallık ve Güney Kore'de kullanılamaz ve çıktıları başka yapay zekâ modellerini geliştirmek için kullanılamaz. Boyut: %s GB. İndirilsin mi?
+469	Kabul et ve indir
+470	Kare başına belirteç sayısı (%d) 32'ye bölünebilmeli, örn. 512×512, 1024×576, 768×768
+471	Video çok büyük: boyutu veya kare sayısını azaltın
+472	Yama sayısı (%d) 32'ye bölünebilmeli, örn. 512×512, 768×1024, 1024×1024
+473	Görsel büyütmek için çok büyük
+474	×4 için çok büyük: ×2 seçin
+475	Belirteç sayısı (%d) 32'ye bölünebilmeli, örn. 512×384, 384×512, 512×512
+476	Video oynatılamıyor
+477	Bir büyütme zaten çalışıyor
+478	×4 · fotoğraf
+479	×4 · anime
+480	×2 · fotoğraf
+481	×2 · anime
+482	Büyüt (Real-ESRGAN, NPU)
+483	İndirme gerekli
+484	Büyütme ağı (%s, %d MB) Hugging Face'ten bir kez indirilir. Real-ESRGAN lisansı: BSD-3.
+485	anime
+486	fotoğraf
+487	İndiriliyor…
+488	İndirme başarısız: %s
+489	Büyütülüyor…
+490	Büyütme başarısız: %s
+491	Tamam: galeride yeni bir görsel
+492	%d fps
+493	%d kare (%d fps'de %.1f sn)
+494	Kare hızı
+495	Kareler
+496	Modelin kaç gürültü giderme adımı attığı. Daha fazla adım: daha ince ayrıntı, ama daha yavaş görsel ve yalnızca belli bir noktaya kadar. Model için önerilen sayıyı kullanın: hızlı modeller (Turbo, Lightning) yaklaşık 4–8 adım, normal olanlar 20–30 adım ister.
+497	Klibin uzunluğu (liste modele bağlıdır: LTX 17–97 kare, Ref2VA 22–90). Daha uzun klipler her adımı yavaşlatır (dikkat kare sayısıyla büyür), çözmeyi uzatır ve belleğe sığan görsel boyutunu sınırlar.
+498	Hazır MP4'ün saniyedeki kare sayısı. Yalnızca oynatma hızını değiştirir: model 24 fps ile eğitildi, bu yüzden 24–25 en doğal görünür, daha düşük değerler ağır çekim verir.
+499	Fotoğraf bir referanstır: üzerindeki kişi, hayvan veya nesne videoda görünür; istemde ne olduğunu ve kameranın nasıl hareket ettiğini yazın. Ortam istemden alınır.
+500	Bir referans fotoğraf seçin (isteğe bağlı): fotoğrafın konusu videoda görünür. Fotoğraf yoksa video yalnızca istemden oluşturulur.
+501	Fotoğraf videonun ilk karesi olur; istemde ne olduğunu ve kameranın nasıl hareket ettiğini yazın.
+502	Canlandırmak için bir fotoğraf seçin (görselden videoya). Fotoğraf yoksa video yalnızca istemden oluşturulur.
+503	33B · 4 adım · istemden ve referans fotoğraftan video, sessiz
+504	22B · 8 adım · 17 karelik video, sessiz
+505	5.6B · 16 adım · fotogerçekçilik, görsellerde yazı
+506	Video oluştur  ·  ~%d sn
+507	Üretim başarısız: %s (günlük files/klein/klein.log)
+508	Video çözülüyor…
+509	Görsel kodlayıcı dosyası (files/ltx/vae/etile.bin) eksik: görselden videoya kullanılamıyor
+510	Video kaydediliyor…
+511	Üretim başarısız: %s (günlük files/ltx/ltx.log)
+512	Video çözülüyor %d/%d…
+513	Görsel kodlayıcı dosyası (files/r2v/enc/henc.bin) eksik: referans fotoğraf kullanılamıyor
+514	Üretim başarısız: %s (günlük files/r2v/r2v.log)
+515	Büyütücü
+516	Bitmiş bir görseli NPU'da büyütür. Düğme görsel görüntüleyicisindedir. BSD-3  ·  Xintao Wang ve ark.
+517	Anime
+518	%s / %s GB
+519	Model, FLUX Kommunity License altında dağıtılır (Black Forest Labs; lisans metni dosyalarla birlikte indirilir). Kullanım ticari değildir (ticari kullanım yalnızca lisansın koşullarıyla) ve çıktıları başka yapay zekâ modellerini eğitmek veya geliştirmek için kullanılamaz. Boyut: %s GB. İndirilsin mi?
+520	Model, LTX-2 Community License Agreement altında dağıtılır (Lightricks; lisans metni dosyalarla birlikte indirilir): yıllık geliri 10 milyon ABD dolarının altındaki kuruluşlar için ücretsizdir ve lisansın kullanım kısıtlamaları geçerlidir. Gemma metin kodlayıcısı (Google) Gemma koşulları altında kullanılır. Boyut: %s GB. İndirilsin mi?
+521	FLUX.3 Klein bildirimleri (yapılan değişiklikler)
+522	LTX-2.5 bildirimleri (yapılan değişiklikler)
+523	LTX-2.5 Video
+525	MiniMax H3 Ref2VA Video
+526	MiniMax-H3 Ref2VA (33B), bir istemden ve isteğe bağlı olarak bir referans fotoğraftan video üretir: fotoğraftaki kişi, hayvan veya nesne videoda görünür, ortam ve hareket ise istemden gelir. 22–90 kare, 4 adım (damıtılmış turbo LoRA, CFG yok), sessiz. Dosyalar (files/r2v) elle konur, metin kodlayıcısı MiniMax-H3-Image ile ortaktır (files/h3/te). MiniMax H3 Community lisansı: ABD, AB, Birleşik Krallık ve Kore için değil.
+527	Ref2VA boyutları
+528	İki kenar da 32'nin katı, en az 256; kare başına belirteç (genişlik/32 × yükseklik/32) 32'ye bölünebilmeli, örn. 512×512, 768×512, 1024×576, 768×768, 1024×1024. Toplamda en fazla 16000 belirteç (gizil kareler × kare başına belirteç): 1024×576 yaklaşık 20 dakikada 56 kare, 512×512 yaklaşık 5 dakikada 22 kare verir. Klibin uzunluğu ve boyutu süreyi neredeyse ikinci dereceden değiştirir.
+529	LTX boyutları
+530	İki kenar da 32'nin katı, en az 256; belirteç sayısı 3 × (genişlik/32) × (yükseklik/32) 32'ye bölünebilmeli, örneğin 512×384, 384×512, 512×512, 768×512, 768×768. İstemi ayrıntılı ve İngilizce yazın: kim, ne yapıyor, ışık, kamera.
+531	FLUX.3 Image Klein
+533	Klein boyutları
+534	İki kenar da 16'nın katı, yama sayısı (genişlik/16 × yükseklik/16) 32'ye bölünebilir ve en fazla 6144 (örneğin 1536×1024), kenar başına en az 256. İstemi ayrıntılı, tek ve bağlantılı bir paragraf olarak yazın.
+535	LTX-2.5 (Lightricks, 22B, damıtılmış) bir istemden kısa bir video üretir: 17–97 kare (varsayılan 17), MP4 için istediğiniz kare hızı, sessiz. Gemma metin kodlayıcısı, 48 DiT bloğu (8 adım, CFG yok) ve VAE NPU'da çalışır; tam bir klip yaklaşık bir buçuk dakika sürer. Model indirme kataloğunda (yaklaşık 31 GB; LTX-2 Community License). Sonuç, geçmişte bir önizleme karesinin yanındaki bir MP4'tür (▶ düğmesi).
+536	FLUX.3 Image Klein (Black Forest Labs, 5.6B), düz cümlelerle yazılmış uzun istemleri izleyen ve yazı çizen fotogerçekçi bir modeldir. 16 adım, CFG yok: 512×512 için yaklaşık bir dakika, 1024×1024 için 3–4 dakika. Metin kodlayıcısı, transformer ve çözücü NPU'da çalışır. Model indirme kataloğunda (yaklaşık 9 GB). FLUX Kommunity lisansı: yalnızca ticari olmayan kullanım.
+537	Çok büyük: resimlerle birlikte en fazla %d yama
+538	Mage-Flow-Edit-Turbo (Microsoft, 4B, MIT lisansı) 4 adımda bir prompt ile resim çizer ve fotoğraf düzenler, resim başına yaklaşık 12 saniye. Metin kodlayıcı, ViT, transformer ve VAE'nin hepsi NPU'da çalışır; indirme yaklaşık 8,7 GB. Bir fotoğrafı düzenlemek için "Fotoğraf düzenle" bloğunda seçin ve neyin değişeceğini yazın; en fazla iki referans resim daha ekleyip isteminizde onlara değinebilirsiniz ("resim 1", "resim 2").
+539	İki kenar da 16'nın katı olmalı ve yama sayısı (genişlik/16 × yükseklik/16) 32'ye bölünebilmeli. Model pencereler halinde çalışır, bu yüzden boyutta kesin bir sınır yoktur: bir resim ya da resimleriyle birlikte bir düzenleme (her resim sonuçla aynı sayıda yama kullanır) toplamda en fazla 24576 yama olabilir, örneğin 2048×2048 (yaklaşık 3,5 dakika) veya üç resimli 1024×768. Boyut büyüdükçe süre uzar: süre yaklaşık olarak yama sayısının karesiyle artar.
+524	LTX-2.5 (Lightricks, 22B, damıtılmış) bir istemden kısa bir video üretir: 17–97 kare (varsayılan 17), MP4 için istediğiniz kare hızı, sessiz. Gemma metin kodlayıcı, 48 DiT bloğu (8 adım, CFG yok) ve VAE NPU üzerinde çalışır; bütün bir klip yaklaşık bir buçuk dakika sürer. Model dosyaları (yaklaşık 27 GB) files/ltx içine elle konur; model indirme kataloğunda yoktur (LTX-2 Community License). Sonuç, geçmişte bir önizleme karesinin yanında bir MP4'tür (▶ düğmesi).
+532	FLUX.3 Image Klein (Black Forest Labs, 5,6B), düz cümlelerle yazılmış uzun istemleri izleyen ve yazı çizen fotogerçekçi bir modeldir. 16 adım, CFG yok: 512×512 için yaklaşık bir dakika, 1024×1024 için 3–4 dakika. Metin kodlayıcı, transformer ve çözücü NPU üzerinde çalışır. FLUX Kommunity lisansı (yalnızca ticari olmayan kullanım), bu yüzden model şimdilik elle kurulur ve katalogda yoktur.
+541	Galeriye kaydet
+542	Favorilerden çıkar
+543	Favorilere ekle
+544	Yeniden kullan (istem ve tohum)
+545	Büyüt…
+546	×2 · SeedVR2 (difüzyon, en iyi kalite)
+547	Büyüt (NPU)
+548	SeedVR2 modeli (yaklaşık 3,6 GB) henüz kurulu değil: dosyalar files/seedvr2 içinde olmalı (pack/, vae/). Katalogdan indirme daha sonra gelecek.
+549	Hazırlanıyor…
+550	Tekrar (yeni tohum)
+551	Bir resimden etiketler
+552	Büyüt
+553	Bu model için biçim
+554	Şablon
+555	Örnek 
+556	WD EVA02 Tagger v3 modeli (SmilingWolf, Apache-2.0, %d MB, NPU için dönüştürüldü) bir kez indirilir. Bir resmin Danbooru etiketlerini bulur: bunları Anima için istemde kullanın. Yaklaşık 3 saniye sürer.
+557	Etiketler aranıyor…
+558	Yaklaşık 5 saniye
+559	etiket bulunamadı
+560	Resmin etiketleri
+561	Kullan
+562	Ekle
+563	Turbo için negatif istem (NAG, deney)
+564	CFG olmadan Turbo'da çalışır: metin dikkati negatif istem için bir kez daha çalıştırılır (alanı isteminin altında görünür), modelin ikinci bir geçişi olmaz. Güç: negatiften ne kadar uzaklaşılacağı. Sınır (tau): aşırı yanmayı sınırlar. Karışım (alpha): NAG sonucunun payı. Şimdilik düz Turbo'dan yaklaşık iki kat yavaş. Anima 2B için 3 / 1,75 / 0,2 çalışır.
+565	Sınır tau
+566	Karışım alpha
+567	Resim
+568	Video
+569	Resim
+570	Seçilmedi
+571	Telefondan seç…
+572	Uygulama galerisinden seç
+573	Yöntem
+574	fotoğraf (hızlı)
+575	anime (hızlı)
+576	difüzyon, en iyi kalite
+577	Ölçek
+578	Sonuç: %d×%d
+579	Resim açılamıyor
+580	%d×%d
+581	kendi resmim
+582	Açılamıyor: %s
+583	Önce bir resim seçin
+584	%d×%d → %d×%d
+585	Galeri boş
+586	önce
+587	sonra
+588	Video · saniyedeki kare sayısını artır (RIFE)
+589	NPU her iki kare arasına yeni kareler çizer: daha akıcı hareket. Ses korunur.
+590	Video seçilmedi
+591	Video seç…
+592	Uygulama galerisinden video seç
+593	Kare sayısı çarpanı
+594	Kare ekle
+595	Video açılamıyor: %s
+597	%d×%d, %d → %d fps, %d sn video · yaklaşık %d dk
+598	Önce bir video seçin
+599	Video çok büyük
+600	Zaten bir şey çalışıyor
+601	Dosya listesine ulaşılamıyor (ağ yok mu?)
+602	%d×%d için RIFE v4.6 ağı (%d MB, MIT) Hugging Face'ten bir kez indirilir.
+603	Kare %d / ~%d · %d sn
+604	Kare %d · %d sn
+605	Bitti: galeride yeni bir video
+606	Virgülle ayrılmış Danbooru etiketleri, İngilizce, küçük harf, boşluklu (long hair). Sıra: kişi sayısı, saç, gözler, kıyafet, poz, ortam, ışık. Kalite etiketlerini uygulama kendisi ekler.
+607	Düz İngilizce cümlelerden oluşan ayrıntılı bir paragraf (60–90 kelime): kim ve nasıl göründüğü, kıyafet, poz ve eylem, ortam, ışık ve renk, ruh hali, stil. Çizilecek yazıyı tırnak içine alın.
+608	Düzenleme: neyin değişeceğini ve neyin korunacağını söyleyen kısa bir İngilizce talimat. Ek resimlere "picture 1", "picture 2" deyin.
+609	Şimdiki zamanda bir paragraf, 4–8 İngilizce cümle: çekim, sahne ve ışık, eylem (her cümlede bir fiil), karakter, kamera hareketi, ses. Konuşmaları tırnak içine alın.
+610	Sırayla üç alan, İngilizce: integrated_multimodal_description (çekimler [Shot 1], [Shot 2] At 00:03.500…, kamera, konuşma <d>[English] …</d> biçiminde ve bir konuşmacıyla (S1)), overall_soundscape (yalnızca ortam sesleri), non_diegetic_music.
+611	Referans fotoğrafla: sırayla altı bölüm (subject_definitions, summary, retention_analysis, detailed_description, overall_soundscape, non_diegetic_music); fotoğraf <Picture 1>'dir. Fotoğrafsız: H3'ün üç alanı (bkz. örnek 1).
+612	Resim SeedVR2 için çok büyük: sonuç yaklaşık 4 megapiksel (2048×2048) ile sınırlıdır
+613	Kodlanıyor %s/%s
+614	Onarılıyor (DiT)…
+615	Çözülüyor %s/%s
+616	Videoda daha fazla kare (Büyüt → Video)
+618	Bir resimden etiketler (fotoğraf düğmesi)
+619	İstem alanının üstündeki resim düğmesi bir fotoğraf seçer ve WD EVA02 Tagger v3 modeliyle (SmilingWolf, Apache-2.0) Danbooru etiketlerini bulur: istemin yerine geçer ya da ona eklenir (Anima için). Model NPU üzerinde çalışır, yaklaşık 3 saniye sürer ve bir kez indirilir (674 MB). Eşikler: normal etiketler 0,35'ten, karakterler 0,85'ten. Yaş derecelendirmeleri dahil değildir.
+620	Video 1280x768'den (720p) büyük: desteklenmiyor
+621	%d×%d: 1280x768'den (720p) büyük, desteklenmiyor
+622	Menüde → Büyüt → Video'da RIFE v4.6 ağı (hzwer, MIT) klibinizin her iki karesi arasına yeni kareler çizer: x2 veya x4, böylece hareket daha akıcı olur (saniyede 12 → 24 veya 48 kare). NPU üzerinde çalışır, ses korunur ve sonuç galeriye gider. 1280x768'e (720p) kadar videolar çalışır; her boyut için küçük bir ağ (12–40 MB) indirilir. x4'te 3 saniyelik HD video için yaklaşık bir buçuk dakika, küçük boyutlarda birkaç kat daha hızlı. Sert kesmeler ara kare almaz. Resim boyutu değişmez: yalnızca akıcılık artar.
+623	SeedVR2 için indirme gerekiyor: model (yaklaşık 3,6 GB, Apache 2.0, NPU için dönüştürüldü) Hugging Face'ten bir kez indirilir. Wi-Fi ile daha iyi.
+624	Yeterli boş alan yok: yaklaşık %.1f GB gerekli
+625	SeedVR2: %.1f / %.1f GB
+626	Önce MiniMax-H3-Image'ı kurun: video modeli onun metin kodlayıcısını kullanır.
+627	Model, MiniMax-H3 Community License Agreement kapsamında dağıtılır (lisans metni dosyalarla birlikte indirilir). ABD, Avrupa Birliği, Birleşik Krallık ve Güney Kore'de kullanılamaz ve çıktıları diğer yapay zekâ modellerini geliştirmek için kullanılamaz. Boyut: %s GB. İndirilsin mi?
+628	MiniMax-H3 Ref2VA (33B), bir istemden ve isteğe bağlı olarak bir referans fotoğraftan video üretir: fotoğraftaki kişi, hayvan veya nesne videoda görünür, ortam ve hareket ise istemden gelir. 22–90 kare, 4 adım (damıtılmış turbo LoRA, CFG yok), sessiz. MiniMax-H3-Image'dan sonra Modeller ekranından indirilir: metin kodlayıcıyı paylaşırlar. MiniMax H3 Community lisansı: ABD, AB, Birleşik Krallık ve Kore için değil.
+629	Bir difüzyon büyütücü: en iyi kalite, daha yavaş. Büyüt ekranında seçin. Apache 2.0  ·  ByteDance Seed
+540	Video 1920x1088'den büyük: desteklenmiyor
+596	%d×%d: 1920x1088'den büyük, desteklenmiyor
+617	Menü → Büyüt → Video bölümünde RIFE v4.6 ağı (hzwer, MIT) klibinizdeki her kare çiftinin arasına yeni kareler çizer: x2 veya x4, hareket daha akıcı olur (saniyede 12 → 24 veya 48 kare). NPU üzerinde çalışır, ses korunur ve sonuç galeriye gider. 1920x1088'e kadar videolar çalışır; her boyut için küçük bir ağ (12–40 MB) indirilir. x4'te 3 saniyelik HD video için yaklaşık bir buçuk dakika, küçük boyutlarda çok daha hızlı. Sert kesmeler ara kare almaz. Görüntü boyutu değişmez: yalnızca akıcılık artar.
+630	Model yüklenmedi
+631	Çip %s. Desteklenmiyor olabilir.\n\n%s
+632	İnternet bağlantısı yok: kayıtlı katalog gösteriliyor. İndirme yapılamaz, modeller silinebilir.
+633	Boyuta MiniMax-H3 metin kodlayıcısı (%s GB) dahildir ve video modeliyle birlikte indirilir: MiniMax-H3-Image'in tamamı gerekmez.
+634	MiniMax-H3-Image katalog girdisi kullanılamıyor
+635	Üretim durdurulsun mu? İlerleme kaybolur, model boşaltılır.
+636	Devam et
+637	Resimden etiketler (WD Tagger)
+638	NPU üzerinde bir resimden istem için Danbooru etiketlerini bulur, yaklaşık 3 saniye. Düğme istem alanının yanındadır. Apache 2.0  ·  SmilingWolf, WD EVA02-Large Tagger v3
+639	“%s” silinsin mi? Dosyaların yeniden indirilmesi gerekir.
+640	Klasörden model içe aktar (Dışa aktarmanın oluşturduğu)
+641	İptal edildi
+642	Dışa aktar: %s
+643	Model seçilen klasöre kaydedildi
+644	Model içe aktarılıyor
+645	İçe aktarıldı: %s
+646	Dışa aktar
+647	Modelin dosyası yok
+648	Klasör oluşturulamadı
+649	Dosya oluşturulamadı: 
+650	Model açıklaması yazılamadı
+651	Klasör oluşturulamadı: 
+652	Bu klasörde hexanima-model.json yok: dışa aktarmanın oluşturduğu klasörü seçin
+653	Bilinmeyen dışa aktarma biçimi
+654	Klasörde dosya yok: 
+655	Dosya bozuk: 
+656	Daha akıcı video (RIFE ×2 / ×4)
+657	Klibinizin kareleri arasına NPU üzerinde yeni kareler çizer: hareket akıcılaşır. Menü → Büyüt → Video. Her video boyutunun kendi küçük ağı vardır (12–40 MB); buradan hepsi birden indirilebilir. MIT  ·  hzwer, Practical-RIFE v4.6
+658	Ağlar: %d / %d
+659	Hepsini indir
+660	Telefon galerisi (Pictures/Anima)
+661	Resimler nereye kaydedilsin
+662	Kaydedildi: %s
+663	Üretimden hemen sonra kaydet
+664	Biten her resim ve video, «İndir»e dokunmadan yukarıda seçilen yere kendiliğinden kopyalanır. Uygulama galerisinde her durumda kalırlar.
+665	Sonraki üretimde geçerli olur: %d
+666	Süre kalibrasyonu
+667	Bu model için uygun boyut yok
+668	Model “%s”: %d kısa üretim (%s), yaklaşık %d sn. Resimler geçmişte görünür. Sonrasında «Üret» düğmesindeki süre bu telefon için daha doğru olur.
+669	Başlat
+670	Kalibrasyon tamam: düğmedeki süre artık daha doğru
+671	Kalibrasyon durduruldu
+672	  (metin %.1f · DiT %.1f · kod çöz. %.1f sn)

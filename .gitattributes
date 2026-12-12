@@ -1,0 +1,8 @@
+# Files passed directly to bash in WSL or /system/bin/sh on Android.
+hexagon/mega/build_hyb.sh text eol=lf
+phone/anima.sh text eol=lf
+phone/anima_v73.sh text eol=lf
+phone/anima_gpu.sh text eol=lf
+tools/stage_jnilibs.sh text eol=lf
+android/build_sd.sh text eol=lf
+tools/sm8735/*.sh text eol=lf
