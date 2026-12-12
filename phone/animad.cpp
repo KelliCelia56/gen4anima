@@ -18,6 +18,7 @@
 #include <unistd.h>
 
 #include <algorithm>
+#include <atomic>
 #include <chrono>
 #include <fcntl.h>
 #include <sys/mman.h>
@@ -94,11 +95,70 @@ static void par(int n, const std::function<void(int, int)>& fn) {
 #include "lora_fold.h"   // safetensors reader + LoRA formats (hexagon/mega)
 #include "lora_side.h"   // LoRA for the LLM adapter and the text encoder
 
+// Only enabled inside long, external-TE adapters. Repack one output
+// panel at a time and dynamically distribute work across unlike cores.
+static bool fast_adapter=false;
+static void adapter_mm(const float* a,int m,int k,const Tn& weight,const Tn* bias,float* out) {
+    const int n=weight.d[0];
+    std::atomic<int> next{0};
+    par(n/8,[&](int,int) {
+        std::vector<float> panel(k*8),zeros(k,0.f);
+        for(int col=next.fetch_add(8);col<n;col=next.fetch_add(8)) {
+            for(int i=0;i<8;i++) {
+                auto row=(const __fp16*)weight.p+(size_t)(col+i)*k;
+                for(int t=0;t<k;t++) panel[t*8+i]=(float)row[t];
+            }
+            for(int base=0;base<m;base+=8) {
+                const float* x[8];
+                float32x4_t sum[8][2]={};
+                for(int i=0;i<8;i++) x[i]=base+i<m?a+(size_t)(base+i)*k:zeros.data();
+                for(int t=0;t<k;t++) {
+                    auto lo=vld1q_f32(&panel[t*8]),hi=vld1q_f32(&panel[t*8+4]);
+                    #pragma clang loop unroll(full)
+                    for(int i=0;i<8;i++) {
+                        sum[i][0]=vfmaq_n_f32(sum[i][0],lo,x[i][t]);
+                        sum[i][1]=vfmaq_n_f32(sum[i][1],hi,x[i][t]);
+                    }
+                }
+                for(int i=0;i<8 && base+i<m;i++) for(int h=0;h<2;h++) {
+                    auto val=sum[i][h];
+                    if(bias) val=vaddq_f32(val,vcvt_f32_f16(vld1_f16((const __fp16*)bias->p+col+h*4)));
+                    vst1q_f32(out+(size_t)(base+i)*n+col+h*4,val);
+                }
+            }
+        }
+    });
+}
+
 // C[M,N] = A[M,K] * W[N,K]^T (+ bias[N]); W fp16
 static void linear(const f32* A, int M, int K, const Tn& Wt, const Tn* bias, f32* C) {
     int N = (int)Wt.d[0];
     if ((int)Wt.d[1] != K) die("linear K mismatch");
+    if(fast_adapter && M>=128 && N%8==0) return adapter_mm(A,M,K,Wt,bias,C);
     std::vector<f32> zero(K, 0.f);
+    // A 4x4 register tile reuses both panels for long adapters. Keep the
+    // original k-order and FP32 pairwise reduction for bitwise regression.
+    if (M>=32 && K%4==0 && N%4==0 && !getenv("ANIMAD_LINEAR_LEGACY")) {
+        par(N/4,[&](int begin,int end) {
+            for(int n=begin*4;n<end*4;n+=4) for(int m=0;m<M;m+=4) {
+                const float *x[4];
+                for(int i=0;i<4;i++) x[i]=m+i<M?A+(size_t)(m+i)*K:zero.data();
+                float32x4_t a[4][4]={};
+                for(int k=0;k<K;k+=4) {
+                    float32x4_t v[4];
+                    for(int j=0;j<4;j++) v[j]=vcvt_f32_f16(vld1_f16((const __fp16*)Wt.p+(size_t)(n+j)*K+k));
+                    #pragma clang loop unroll(full)
+                    for(int i=0;i<4;i++) {
+                        auto z=vld1q_f32(x[i]+k);
+                        for(int j=0;j<4;j++) a[i][j]=vfmaq_f32(a[i][j],z,v[j]);
+                    }
+                }
+                for(int i=0;i<4 && m+i<M;i++) for(int j=0;j<4;j++)
+                    C[(size_t)(m+i)*N+n+j]=vaddvq_f32(a[i][j])+(bias?(float)((const __fp16*)bias->p)[n+j]:0.f);
+            }
+        });
+        return;
+    }
     par(N, [&](int n0, int n1) {
         for (int n = n0; n < n1; n++) {
             const __fp16* wr = (const __fp16*)Wt.p + (size_t)n * K;
@@ -219,7 +279,10 @@ static std::vector<f32> adapter(const f32* hidden, int S, const int32_t* ids, co
         rms_into(x.data(), h.data(), L, 1024, w(p + ".norm_mlp.weight"));
         std::vector<f32> m1((size_t)L * 4096), m2((size_t)L * 1024);
         linear(h.data(), L, 1024, w(p + ".mlp.0.weight"), &w(p + ".mlp.0.bias"), m1.data());
-        for (auto& e : m1) e = 0.5f * e * (1.f + erff(e * 0.70710678f));
+        auto gelu=[&](int a,int b){ for(int i=a;i<b;i++) {
+            float& e=m1[i]; e=0.5f*e*(1.f+erff(e*0.70710678f));
+        }};
+        if(fast_adapter) par(m1.size(),gelu); else gelu(0,m1.size());
         linear(m1.data(), L, 4096, w(p + ".mlp.2.weight"), &w(p + ".mlp.2.bias"), m2.data());
         for (size_t i = 0; i < m2.size(); i++) x[i] += m2[i];
     }
@@ -326,7 +389,8 @@ static Chain spawn_te(const std::string& ph) {
         close(pin[1]); close(pout[0]);
         if (chdir(ph.c_str())) _exit(127);
         if (!getenv("ANIMAD_BIN")) { setenv("LD_LIBRARY_PATH", ".", 1); setenv("ADSP_LIBRARY_PATH", ".", 1); }   /* app: inherited, they point at the native lib dir */
-        execl(binpath("terun").c_str(), "terun", "libQnnHtp.so", "libQnnSystem.so", "te0.bin", "te1.bin", "te2.bin", "te3.bin", (char*)nullptr);
+        if (getenv("ANIMAD_TE_Q8")) execl(binpath("terun").c_str(),"terun","--q8","qwen3-encoder-q8_0.gguf",(char*)nullptr);
+        else execl(binpath("terun").c_str(), "terun", "libQnnHtp.so", "libQnnSystem.so", "te0.bin", "te1.bin", "te2.bin", "te3.bin", (char*)nullptr);
         _exit(127);
     }
     close(pin[0]); close(pout[1]);
@@ -365,6 +429,8 @@ int main(int argc, char** argv) {
     if (serve) { dir = argc > 3 ? argv[3] : "/data/local/tmp/anima/req"; steps = 4; }
     if (test && argc > 4) steps = atoi(argv[4]);
     std::vector<Chain> ch, vae, te;
+    const std::string teDir=getenv("ANIMAD_TE_DIR")?getenv("ANIMAD_TE_DIR"):ph;
+    const bool q8=getenv("ANIMAD_TE_Q8")!=nullptr;
     bool hmx = false;
     ChainTransport* shared = nullptr;
     const __fp16* embed = nullptr;  // Qwen3 embedding table fp16 [151936][1024] (mmap) for the NPU text encoder
@@ -407,14 +473,18 @@ int main(int argc, char** argv) {
         // a LoRA with text-encoder weights: sd.cpp encodes the prompts on the CPU with the merged copy (anima.sh passes $A/te_llm as --llm), no NPU text encoder
         const std::string te_llm = serve ? te_merge() : "";
         if (serve) { if (te_llm.empty()) unlink((ph + "/te_llm").c_str()); else writefile(ph + "/te_llm", te_llm.data(), te_llm.size()); }
-        if (serve && !getenv("ANIMA_CPU_LLM") && te_llm.empty() && !access((ph + "/te3.bin").c_str(), F_OK) && !access((ph + "/te_embed.f16").c_str(), F_OK)) {
-            int fd = open((ph + "/te_embed.f16").c_str(), O_RDONLY);
+        if (serve && !getenv("ANIMA_CPU_LLM") && te_llm.empty() &&
+                !access((teDir+(q8?"/qwen3-encoder-q8_0.gguf":"/te3.bin")).c_str(),F_OK)) {
+            int fd = open((teDir + "/te_embed.f16").c_str(), O_RDONLY);
+            struct stat table;
+            if(fd<0 || fstat(fd,&table) || table.st_size!=151936LL*1024*2) die("bad embedding");
             embed = (const __fp16*)mmap(nullptr, (size_t)151936 * 1024 * 2, PROT_READ, MAP_SHARED, fd, 0);
+            close(fd);
             if (embed == MAP_FAILED) embed = nullptr;
-            if (embed) { te.push_back(spawn_te(ph)); waitline(te[0], "ready", nullptr); }
+            if (embed) { te.push_back(spawn_te(teDir)); waitline(te[0], "ready", nullptr); }
         }
         fprintf(stderr, "animad: chain ready %.1fs TE=%s DiT=%s workers=%zu VAE=%s\n", now() - t0,
-                te.empty() ? "CPU" : "QNN", hmx ? "megarun" : "chainrun", ch.size(), vae.empty() ? "CPU" : "QNN");
+                te.empty() ? "CPU" : q8?"CPU-Q8":"QNN", hmx ? "megarun" : "chainrun", ch.size(), vae.empty() ? "CPU" : "QNN");
     }
     auto handle = [&](const std::string& dir, int steps, const std::string& vd, int cm, const std::string& nagp) {   // cm = DiT calls per step: 2 with CFG (the positive, then the negative prompt)
     if (shared) {
@@ -423,28 +493,34 @@ int main(int argc, char** argv) {
     }
     std::vector<f32> ctx512, ctxt[2];  // adapter output [512,1024]; ctxt[k] = transposed copy of prompt k for the chain (st_ctx.raw)
     if (te.empty() && serve) writefile(dir + "/qh.cpu", "", 0);  // no NPU text encoder: sd.cpp computes it
-    if (!te.empty()) for (int kp = 0; kp < cm; kp++) {  // sd.cpp (SD_TE_MODE=extern) writes qids.bin/qids.shape (Qwen token ids) and waits for qh.bin(.done) or qh.cpu (= compute it yourself); once per prompt (CFG: the negative one too)
+    bool cached=!access((dir+"/qh.bin.done").c_str(),F_OK);
+    bool cpuOnly=!access((dir+"/cpu-te").c_str(),F_OK);
+    if(cpuOnly) writefile(dir+"/qh.cpu","",0);
+    if (!te.empty() && !cached && !cpuOnly) for (int kp = 0; kp < cm; kp++) {
         while (access((dir + "/qids.shape").c_str(), F_OK) && access((dir + "/ready_0").c_str(), F_OK)) usleep(2000);
         if (!access((dir + "/qids.shape").c_str(), F_OK)) {
             double tt = now();
             auto ib = readfile(dir + "/qids.bin"); unlink((dir + "/qids.shape").c_str());
             int S = (int)(ib.size() / 4); const int SM = getenv("ANIMAD_TE_SM") ? atoi(getenv("ANIMAD_TE_SM")) : te_sm(ph);   // the graphs are static: 512 tokens (new packs) or 128 (old ones, by the size of te0.bin); ANIMAD_TE_SM=0 tests the CPU text encoder
-            if (S > SM) { writefile(dir + "/qh.cpu", "", 0); fprintf(stderr, "animad: text S=%d > %d, CPU fallback\n", S, SM); }
+            if (!S || S > SM) { writefile(dir + "/qh.cpu", "", 0); fprintf(stderr, "animad: text S=%d > %d, CPU fallback\n", S, SM); break; }
             else {
-                std::vector<f32> in((size_t)SM * 1024);
-                for (int i = 0; i < SM; i++) {
+                int count=q8?S:SM;
+                std::vector<f32> in((size_t)count * 1024);
+                for (int i = 0; i < count; i++) {
                     int id = i < S ? ((const int32_t*)ib.data())[i] : 151643;
+                    if(id<0 || id>=151936) die("bad token");
                     const __fp16* r = embed + (size_t)id * 1024;
                     for (int c = 0; c < 1024; c++) in[(size_t)i * 1024 + c] = (f32)r[c];
                 }
-                writefile(ph + "/te_in.raw", in.data(), in.size() * 4);
-                fprintf(te[0].in, "run %s/te_in.raw %s/te_out.raw\n", ph.c_str(), ph.c_str()); fflush(te[0].in);
+                writefile(dir + "/te_in.raw", in.data(), in.size() * 4);
+                fprintf(te[0].in, "run %s/te_in.raw %s/te_out.raw\n", dir.c_str(), dir.c_str()); fflush(te[0].in);
                 std::string r = waitline(te[0], "done", "error");
                 if (r[0] != 'd') die("terun error", r);
-                auto ob = readfile(ph + "/te_out.raw");
+                auto ob = readfile(dir + "/te_out.raw");
+                if(ob.size()!=in.size()*4) die("short TE output");
                 writefile(dir + "/qh.bin", ob.data(), (size_t)S * 1024 * 4);
                 writefile(dir + "/qh.bin.done", "", 0);
-                fprintf(stderr, "animad: text encoder S=%d %.3fs (npu %s)\n", S, now() - tt, r.c_str() + 5);
+                fprintf(stderr, "animad: text encoder S=%d %.3fs (%s %s)\n", S, now() - tt, q8?"cpu":"npu", r.c_str() + 5);
             }
         }
     }
@@ -479,8 +555,13 @@ int main(int argc, char** argv) {
             // the LLM adapter takes ~3 s on the CPU: keep the last results by a hash of its inputs (same prompt again = another sampler / seed)
             static std::vector<std::pair<uint64_t, std::vector<f32>>> adc;
             uint64_t hk = 1469598103934665603ull; for (auto* bv : {&hb, &idb, &wb}) { for (unsigned char ch : *bv) hk = (hk ^ ch) * 1099511628211ull; hk = (hk ^ 0xff) * 1099511628211ull; }
-            bool adhit = false; for (auto& e : adc) if (e.first == hk) { ctx512 = e.second; adhit = true; break; }
-            if (!adhit) { ctx512 = adapter((const f32*)hb.data(), S, (const int32_t*)idb.data(), (const f32*)wb.data(), L); if (adc.size() >= 6) adc.erase(adc.begin()); adc.emplace_back(hk, ctx512); }
+            fast_adapter=!cpuOnly && L>=128 && getenv("ANIMAD_FAST_ADAPTER");
+            if(fast_adapter) hk^=0x8000000000000000ull;
+            bool adhit = false; for (auto it=adc.begin();it!=adc.end();++it) if(it->first==hk) {ctx512=it->second;adc.erase(it);adhit=true;break;}
+            if (!adhit) ctx512 = adapter((const f32*)hb.data(), S, (const int32_t*)idb.data(), (const f32*)wb.data(), L);
+            fast_adapter=false;
+            if(adc.size()>=16) adc.erase(adc.begin());
+            adc.emplace_back(hk,ctx512);
             fprintf(stderr, "animad: adapter S=%d L=%d %.2fs\n", S, L, now() - ta);
             if (test) { writefile(dir + "/ctx_adapter.bin", ctx512.data(), ctx512.size() * 4); return; }
             ctxt[kp].assign((size_t)1024 * 512, 0.f);
@@ -688,6 +769,12 @@ int main(int argc, char** argv) {
     if (!te.empty()) { fprintf(te[0].in, "quit\n"); fflush(te[0].in); }
     for (auto& c : ch) { fprintf(c.in, "quit\n"); fflush(c.in); }
     int failed = 0;
+    if (!te.empty()) {
+        int status=0;
+        int rc=waitpid(te[0].pid,&status,0)<0?-1:WIFEXITED(status)?WEXITSTATUS(status):128+WTERMSIG(status);
+        fprintf(stderr,"animad: terun pid=%d exit rc=%d\n",te[0].pid,rc);
+        if(rc) failed=1;
+    }
     if (!vae.empty()) {
         int status = 0;
         const int rc = waitpid(vae[0].pid, &status, 0) < 0 ? -1 :

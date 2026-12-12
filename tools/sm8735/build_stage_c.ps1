@@ -4,7 +4,7 @@ param(
     [string]$Android = "$env:LOCALAPPDATA\Android\Sdk",
     [string]$Platform = 'android-36',
     [string]$BuildTools = '36.0.0',
-    [ValidateSet('c','d2','d3','e','f')][string]$Stage='c'
+    [ValidateSet('c','d2','d3','e','f','g')][string]$Stage='c'
 )
 $ErrorActionPreference='Stop'
 $PSNativeCommandUseErrorActionPreference=$true
@@ -13,7 +13,7 @@ $env:PATH="$Jdk\bin;$env:PATH"
 $root=(Resolve-Path "$PSScriptRoot\..\..").Path
 $work="$root\work\sm8735"
 $c="$work\stage-c"
-if ($Stage -in 'e','f') { $c="$work\stage-$Stage" }
+if ($Stage -in 'e','f','g') { $c="$work\stage-$Stage" }
 elseif ($Stage -ne 'c') { $c="$work\stage-d\$Stage" }
 $bt="$Android\build-tools\$BuildTools"
 $jar="$Android\platforms\$Platform\android.jar"
@@ -25,8 +25,8 @@ $libs=@('libanimad.so','libchainrun.so','libsdcli.so','libc++_shared.so','libQnn
         'libQnnSystem.so','libQnnHtpV73Stub.so','libQnnHtpV73Skel.so')
 if ($Stage -ne 'c') { $libs+='libvaerun.so' }
 $assets=@('anima.sh','anima_v73.sh')
-if ($Stage -in 'e','f') { $libs+='libsdcli_gpu.so'; $assets+='anima_gpu.sh' }
-if ($Stage -eq 'f') {
+if ($Stage -in 'e','f','g') { $libs+='libsdcli_gpu.so'; $assets+='anima_gpu.sh' }
+if ($Stage -in 'f','g') {
     $baseline="$work\stage-e\HexAnima-SM8735.apk"
     if ((Get-FileHash $baseline).Hash -ne 'a8e9793dd62b72509009c9811d6ab0561d7963073b368a87d48fece73b10ba8f') {
         throw 'Expected the validated Stage E APK'
@@ -34,13 +34,22 @@ if ($Stage -eq 'f') {
     if (!(Test-Path -LiteralPath $key)) { throw 'Stage E signing key required' }
     $jni="$work\stage-e\jnilibs\lib\arm64-v8a"
 }
+$added=@()
+if ($Stage -eq 'g') {
+    $libs+=@('libterun.so','libkup.so')
+    $added=@('libterun.so','libanimad.so','libkup.so')
+}
+$paths=@{}
+foreach ($lib in $libs) {
+    $paths[$lib]=if ($lib -in $added) {"$c\native\$lib"} else {"$jni\$lib"}
+}
 $classes="$out\classes"
 $src="$root\app\src\com\hexanima\npu"
 $null=New-Item -ItemType Directory -Path $classes
-foreach ($lib in $libs) { if (!(Test-Path -LiteralPath "$jni\$lib")) { throw "Missing $lib" } }
+foreach ($lib in $libs) { if (!(Test-Path -LiteralPath $paths[$lib])) { throw "Missing $lib" } }
 $manifest="$PSScriptRoot\app\LegacyManifest.xml"
 $sources=@("$src\L.java","$src\Compat.java","$PSScriptRoot\app\StageCActivity.java")
-if ($Stage -eq 'f') {
+if ($Stage -in 'f','g') {
     $manifest="$PSScriptRoot\app\AndroidManifest.xml"
     $sources=(Get-ChildItem "$PSScriptRoot\app\StageF*.java").FullName
 } else {
@@ -59,7 +68,7 @@ try {
         $null=[IO.Compression.ZipFileExtensions]::CreateEntryFromFile($zip,"$root\phone\$s","assets/$s")
     }
     foreach ($lib in $libs) {
-        $null=[IO.Compression.ZipFileExtensions]::CreateEntryFromFile($zip,"$jni\$lib","lib/arm64-v8a/$lib")
+        $null=[IO.Compression.ZipFileExtensions]::CreateEntryFromFile($zip,$paths[$lib],"lib/arm64-v8a/$lib")
     }
 } finally { $zip.Dispose() }
 if (!(Test-Path -LiteralPath $key)) {
@@ -68,11 +77,11 @@ if (!(Test-Path -LiteralPath $key)) {
 & "$bt\zipalign.exe" -f -P 16 4 "$out\unsigned.apk" "$out\aligned.apk"
 & "$bt\apksigner.bat" sign --ks $key --ks-pass env:HEXANIMA_SIGN_PASS --out $apk "$out\aligned.apk"
 & "$bt\apksigner.bat" verify --verbose $apk
-if ($Stage -eq 'f') {
+if ($Stage -in 'f','g') {
     $certs=foreach ($path in @($baseline,$apk)) {
         & "$bt\apksigner.bat" verify --print-certs $path | Select-String 'certificate SHA-256 digest:' | ForEach-Object { $_.Line }
     }
-    if ($certs.Count -ne 2 -or $certs[0] -cne $certs[1]) { throw 'Stage E/F signer mismatch' }
+    if ($certs.Count -ne 2 -or $certs[0] -cne $certs[1]) { throw 'Stage E signer mismatch' }
     "Same signer as E. $($certs[1])"
     $ref=[IO.Compression.ZipFile]::OpenRead($baseline)
 }
@@ -86,6 +95,7 @@ try {
     foreach ($s in $assets) {
         if ($names -cnotcontains "assets/$s") { throw "Missing script $s" }
     }
+    if ($names -match '\.(bin|gguf|safetensors|onnx|dlc|f16|keystore|jks|pem|zip)$') {throw 'Forbidden APK entry'}
     $native=@($names | Where-Object { $_ -like '*.so' })
     if (($names -match '\\') -or ($native -cnotmatch '^lib/arm64-v8a/[^/]+\.so$') -or $native.Count -ne $libs.Count) {
         throw 'Invalid APK library layout'
@@ -96,13 +106,13 @@ try {
         $stream=$zip.GetEntry($entry).Open()
         try { $sha=(Get-FileHash -Algorithm SHA256 -InputStream $stream).Hash }
         finally { $stream.Dispose() }
-        if ($sha -ne (Get-FileHash -LiteralPath "$jni\$lib").Hash) { throw "Bad hash $entry" }
-        if ($Stage -eq 'f') {
+        if ($sha -ne (Get-FileHash -LiteralPath $paths[$lib]).Hash) { throw "Bad hash $entry" }
+        if ($Stage -in 'f','g' -and $lib -notin $added) {
             $original=$ref.GetEntry($entry).Open()
             try { if ($sha -ne (Get-FileHash -Algorithm SHA256 -InputStream $original).Hash) { throw "Stage E mismatch $entry" } }
             finally { $original.Dispose() }
         }
         "$entry $sha"
     }
-} finally { $zip.Dispose(); if ($Stage -eq 'f') { $ref.Dispose() } }
+} finally { $zip.Dispose(); if ($Stage -in 'f','g') { $ref.Dispose() } }
 Get-FileHash -Algorithm SHA256 -LiteralPath $apk | Format-List

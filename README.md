@@ -8,6 +8,7 @@
 | SM8735 QNN HTP W8A16，512×768 | [B 单块](docs/SM8735_STAGE_B.md) · [C 全链路](docs/SM8735_STAGE_C.md) · [D 四步 Turbo 与 NPU VAE](docs/SM8735_STAGE_D.md) |
 | Adreno OpenCL 动态分辨率和运行时 LoRA | [E 双后端](docs/SM8735_STAGE_E.md) |
 | 常驻推理、A1111 API、SillyTavern 与 st-chatu8 | [F 接入和实测](docs/SM8735_STAGE_F.md) |
+| 常驻 CPU 文本编码、NPU 超分和 HyperOS 后台测试 | [G 实测、限制和复现](docs/SM8735_STAGE_G.md) |
 
 默认本机地址为 `http://localhost:7860`。测试程序位于 `tools/sm8735/`。仓库不分发模型、SDK、调试签名或上游预览权重。模型需按各自许可单独取得。
 

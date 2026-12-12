@@ -20,6 +20,11 @@
 #include "HTP/QnnHtpPerfInfrastructure.h"
 #include "QnnInterface.h"
 #include "System/QnnSystemInterface.h"
+#if __has_include("../../chainrun/u16_io.h")
+#include "../../chainrun/u16_io.h"
+#else
+#include "u16_io.h"
+#endif
 
 static QNN_INTERFACE_VER_TYPE qi;
 static QNN_SYSTEM_INTERFACE_VER_TYPE qsi;
@@ -95,7 +100,8 @@ int main(int argc, char** argv) {
       rc.option = QNN_HTP_PERF_INFRASTRUCTURE_POWER_CONFIGOPTION_RPC_CONTROL_LATENCY;
       rc.rpcControlLatencyConfig = 100;
       const QnnHtpPerfInfrastructure_PowerConfig_t* cfgs[] = {&dc, &rc, nullptr};
-      hi->perfInfra.setPowerConfig(pid, cfgs);
+      if(!check(hi->perfInfra.setPowerConfig(pid, cfgs),"setPowerConfig")) return 1;
+      fprintf(stderr,"kup DCVS_V3 MAX rc=0x0\n");
     }
   }
 
@@ -121,9 +127,20 @@ int main(int argc, char** argv) {
   Qnn_Tensor_t tin = gin[0], tout = gout[0];
   uint32_t ni = tElems(tin), no = tElems(tout);
   bool in16 = tType(tin) == QNN_DATATYPE_FLOAT_16, out16 = tType(tout) == QNN_DATATYPE_FLOAT_16;
-  std::vector<uint8_t> ibuf(ni * (in16 ? 2 : 4)), obuf(no * (out16 ? 2 : 4));
+  const bool u16=tType(tin)==QNN_DATATYPE_UFIXED_POINT_16;
+  U16IO input,output;
+  if(u16 && (tType(tout)!=QNN_DATATYPE_UFIXED_POINT_16 || !input.bind(tin) || !output.bind(tout))) return 1;
+  if(!u16 && ((!in16 && tType(tin)!=QNN_DATATYPE_FLOAT_32) || (!out16 && tType(tout)!=QNN_DATATYPE_FLOAT_32))) return 1;
+  auto hwc=[](const Qnn_Tensor_t& t){
+    uint32_t rank=t.version==QNN_TENSOR_VERSION_1?t.v1.rank:t.v2.rank;
+    const uint32_t* shape=t.version==QNN_TENSOR_VERSION_1?t.v1.dimensions:t.v2.dimensions;
+    return rank>0 && shape[rank-1]==3;
+  };
+  const bool interIn=hwc(tin),interOut=hwc(tout);
+  if(u16 && (ni!=128*128*3 || no!=512*512*3)) return 1;
+  std::vector<uint8_t> ibuf(ni * (in16||u16 ? 2 : 4)), obuf(no * (out16||u16 ? 2 : 4));
   setBuf(tin, ibuf.data(), ibuf.size()); setBuf(tout, obuf.data(), obuf.size());
-  fprintf(stderr, "vaerun: in %u elems (%s), out %u elems (%s)\n", ni, in16 ? "fp16" : "fp32", no, out16 ? "fp16" : "fp32");
+  fprintf(stderr,"kup native=%s NHWC=%d/%d in=%g,%d out=%g,%d\n",u16?"U16":"float",interIn,interOut,input.scale,input.offset,output.scale,output.offset);
   const int T = (int)lround(sqrt(ni / 3.0)); const int S = 4; const int TP = T * S; const int OV = std::max(1, T / 8);   // input tile T px -> output tile 4T px; the tiles overlap by OV input px
   fprintf(stderr, "kup: input tile %d px, output tile %d px, overlap %d px\n", T, TP, OV);
   printf("ready\n"); fflush(stdout);
@@ -142,10 +159,12 @@ int main(int argc, char** argv) {
     auto s0 = std::chrono::steady_clock::now(); bool ok = true;
     for (int y : ys) for (int x : xs) {
       for (int c = 0; c < 3; c++) for (int i = 0; i < T; i++) for (int j = 0; j < T; j++) {   // replicate-pad when the image is smaller than a tile
-        const int yy = std::min(y + i, H - 1), xx = std::min(x + j, W - 1); tile[((size_t)c * T + i) * T + j] = im[((size_t)yy * W + xx) * 3 + c] * (1.f / 255.f); }
-      if (in16) { __fp16* d = (__fp16*)ibuf.data(); for (uint32_t i = 0; i < ni; i++) d[i] = (__fp16)tile[i]; } else memcpy(ibuf.data(), tile.data(), (size_t)ni * 4);
+        const int yy = std::min(y + i, H - 1), xx = std::min(x + j, W - 1); tile[interIn?(i*T+j)*3+c:(c*T+i)*T+j] = im[((size_t)yy * W + xx) * 3 + c] * (1.f / 255.f); }
+      if(u16) input.encode(tile.data(),ibuf.data(),ni);
+      else if (in16) { __fp16* d = (__fp16*)ibuf.data(); for (uint32_t i = 0; i < ni; i++) d[i] = (__fp16)tile[i]; } else memcpy(ibuf.data(), tile.data(), (size_t)ni * 4);
       { Qnn_ErrorHandle_t er = qi.graphExecute(graph, &tin, 1, &tout, 1, nullptr, nullptr); if (er != QNN_SUCCESS) { fprintf(stderr, "execute error 0x%lx at tile %d,%d\n", (unsigned long)er, y, x); ok = false; break; } }
-      if (out16) { const __fp16* sp = (const __fp16*)obuf.data(); for (uint32_t i = 0; i < no; i++) o[i] = (float)sp[i]; } else memcpy(o.data(), obuf.data(), (size_t)no * 4);
+      if(u16) output.decode(obuf.data(),o.data(),no);
+      else if (out16) { const __fp16* sp = (const __fp16*)obuf.data(); for (uint32_t i = 0; i < no; i++) o[i] = (float)sp[i]; } else memcpy(o.data(), obuf.data(), (size_t)no * 4);
       for (uint32_t i = 0; i < no; i++) o[i] = std::min(1.f, std::max(0.f, o[i]));
       const int px = x * S, py = y * S; const int r = OV * S; const int M = std::min(24, r / 2);   // the outermost output pixels of a tile (zero padding of the convolutions) get no weight where a neighbour tile covers them
       const bool l = x > 0, rr = x + T < W, u = y > 0, d = y + T < H;
@@ -154,7 +173,7 @@ int main(int argc, char** argv) {
         for (int j = 0; j < TP && px + j < OW; j++) {
           float wx = 1.f; if (l && j < r) wx = j < M ? 0.f : (j - M + 1.f) / (r - M + 1.f); if (rr && j >= TP - r) wx = std::min(wx, TP - j <= M ? 0.f : (TP - j - M) / (r - M + 1.f));
           const float w = wy * wx; const size_t at = (size_t)(py + i) * OW + px + j;
-          for (int c = 0; c < 3; c++) acc[(size_t)c * OH * OW + at] += o[((size_t)c * TP + i) * TP + j] * w; wsum[at] += w; } }
+          for (int c = 0; c < 3; c++) acc[(size_t)c * OH * OW + at] += o[interOut?(i*TP+j)*3+c:(c*TP+i)*TP+j] * w; wsum[at] += w; } }
     }
     double ms = std::chrono::duration<double, std::milli>(std::chrono::steady_clock::now() - s0).count();
     if (!ok) { fprintf(stderr, "execute failed\n"); printf("error\n"); fflush(stdout); continue; }
@@ -162,7 +181,8 @@ int main(int argc, char** argv) {
     { const int D2 = half ? 2 : 1, QW = OW / D2, QH = OH / D2; std::vector<uint8_t> ob((size_t)QW * QH * 3);   // x4 result, or its 2x2 average
       for (int y = 0; y < QH; y++) for (int x = 0; x < QW; x++) for (int c = 0; c < 3; c++) { float a = 0; for (int dy = 0; dy < D2; dy++) for (int dx = 0; dx < D2; dx++) a += acc[(size_t)c * OH * OW + (size_t)(y * D2 + dy) * OW + x * D2 + dx]; a /= D2 * D2;
         ob[((size_t)y * QW + x) * 3 + c] = (uint8_t)std::min(255.f, std::max(0.f, a * 255.f + 0.5f)); }
-      FILE* f = fopen(fo.c_str(), "wb"); fwrite(ob.data(), 1, ob.size(), f); fclose(f); }
+      FILE* f = fopen(fo.c_str(), "wb"); if(!f || fwrite(ob.data(),1,ob.size(),f)!=ob.size() || fclose(f)) return 1; }
+    fprintf(stderr,"kup graphExecute_ok=%zu rc=0x0 half=%d ms=%.2f\n",ys.size()*xs.size(),half,ms);
     printf("done %.0f\n", ms); fflush(stdout);
   }
   return 0;

@@ -1,4 +1,4 @@
-// terun: persistent runner for a CHAIN of single-input/single-output fp16 QNN HTP context binaries (Qwen3 text encoder slices). Files are fp32;
+// terun: persistent runner for FP16 or native W8A16 Qwen3 contexts. Files are FP32.
 // "run IN OUT" feeds IN to the first context, each output is the next input (no copies) -> prints "done <ms>"; "quit".
 // usage: terun BACKEND.so SYSTEM.so CTX0.bin CTX1.bin ...
 #include <dlfcn.h>
@@ -15,6 +15,10 @@
 #include "HTP/QnnHtpPerfInfrastructure.h"
 #include "QnnInterface.h"
 #include "System/QnnSystemInterface.h"
+#include "u16_io.h"
+#if defined(__ARM_FEATURE_MATMUL_INT8)
+#include "q8_encoder.h"
+#endif
 
 static QNN_INTERFACE_VER_TYPE qi;
 static QNN_SYSTEM_INTERFACE_VER_TYPE qsi;
@@ -55,6 +59,9 @@ static uint32_t tElems(const Qnn_Tensor_t& t) {
 static uint32_t tType(const Qnn_Tensor_t& t) { return t.version == QNN_TENSOR_VERSION_1 ? t.v1.dataType : t.v2.dataType; }
 
 int main(int argc, char** argv) {
+#if defined(__ARM_FEATURE_MATMUL_INT8)
+  if (argc==3 && !strcmp(argv[1],"--q8")) return q8te::run(argv[2]);
+#endif
   if (argc < 4) { fprintf(stderr, "usage: terun BACKEND SYSTEM CTX.bin...\n"); return 2; }
   void* hb = dlopen(argv[1], RTLD_NOW | RTLD_LOCAL);
   void* hs = dlopen(argv[2], RTLD_NOW | RTLD_LOCAL);
@@ -89,19 +96,23 @@ int main(int argc, char** argv) {
       rc.option = QNN_HTP_PERF_INFRASTRUCTURE_POWER_CONFIGOPTION_RPC_CONTROL_LATENCY;
       rc.rpcControlLatencyConfig = 100;
       const QnnHtpPerfInfrastructure_PowerConfig_t* cfgs[] = {&dc, &rc, nullptr};
-      hi->perfInfra.setPowerConfig(pid, cfgs);
+      if (!check(hi->perfInfra.setPowerConfig(pid, cfgs), "setPowerConfig")) return 1;
+      fprintf(stderr,"terun DCVS_V3 MAX latency=100 rc=0x0\n");
     }
   }
 
 
 
   int N = argc - 3;
+  std::vector<U16IO> inputs(N),outputs(N);
+  bool native=false;
   std::vector<std::vector<uint8_t>> bufs;  // bufs[i] = input of context i, bufs[N] = final output (fp16)
   std::vector<Qnn_GraphHandle_t> graphs(N);
   std::vector<Qnn_Tensor_t> tins(N), touts(N);
-  QnnSystemContext_Handle_t sh = nullptr;
-  if (!check(qsi.systemContextCreate(&sh), "systemContextCreate")) return 1;
   for (int c = 0; c < N; c++) {
+    // Keep a metadata owner for every context until worker exit.
+    QnnSystemContext_Handle_t sh = nullptr;
+    if (!check(qsi.systemContextCreate(&sh), "systemContextCreate")) return 1;
     std::vector<uint8_t>* bin = new std::vector<uint8_t>(readFile(argv[3 + c]));
     if (bin->empty()) { fprintf(stderr, "cannot read %s\n", argv[3 + c]); return 1; }
     const QnnSystemContext_BinaryInfo_t* bi = nullptr; Qnn_ContextBinarySize_t bis = 0;
@@ -120,7 +131,15 @@ int main(int argc, char** argv) {
     delete bin;  // the HTP backend copied it; keeping 220 MB per slice resident pushed the phone into swap
     if (nin != 1 || nout != 1) { fprintf(stderr, "expected 1 input and 1 output\n"); return 1; }
     tins[c] = gin[0]; touts[c] = gout[0];
-    if (tType(tins[c]) != QNN_DATATYPE_FLOAT_16 || tType(touts[c]) != QNN_DATATYPE_FLOAT_16) { fprintf(stderr, "terun needs fp16 I/O\n"); return 1; }
+    if (c==0) native=tType(tins[c])==QNN_DATATYPE_UFIXED_POINT_16;
+    const auto type=native?QNN_DATATYPE_UFIXED_POINT_16:QNN_DATATYPE_FLOAT_16;
+    if (tType(tins[c])!=type || tType(touts[c])!=type ||
+        (native && (!inputs[c].bind(tins[c]) || !outputs[c].bind(touts[c]))) ||
+        (c>0 && tElems(touts[c-1])!=tElems(tins[c]))) {
+        fprintf(stderr,"terun incompatible context %d\n",c); return 1;
+    }
+    fprintf(stderr,"terun context=%d rc=0x0 native=%s in=%g,%d out=%g,%d\n",c,native?"U16":"F16",
+            inputs[c].scale,inputs[c].offset,outputs[c].scale,outputs[c].offset);
     if (c == 0) bufs.emplace_back(tElems(tins[0]) * 2);
     bufs.emplace_back(tElems(touts[c]) * 2);
   }
@@ -135,15 +154,25 @@ int main(int argc, char** argv) {
     if (cmd != "run") continue;
     auto b = readFile(fi);
     if (b.size() != ni * 4) { fprintf(stderr, "bad input size %s\n", fi.c_str()); printf("error\n"); fflush(stdout); continue; }
-    { const float* s = (const float*)b.data(); __fp16* d = (__fp16*)bufs[0].data(); for (uint32_t i = 0; i < ni; i++) d[i] = (__fp16)s[i]; }
+    if (native) inputs[0].encode((const float*)b.data(),bufs[0].data(),ni);
+    else { const float* s = (const float*)b.data(); __fp16* d = (__fp16*)bufs[0].data(); for (uint32_t i = 0; i < ni; i++) d[i] = (__fp16)s[i]; }
     auto s0 = std::chrono::steady_clock::now();
     bool ok = true;
-    for (int c = 0; c < N && ok; c++) ok = qi.graphExecute(graphs[c], &tins[c], 1, &touts[c], 1, nullptr, nullptr) == QNN_SUCCESS;
+    for (int c = 0; c < N && ok; c++) {
+      auto begin=std::chrono::steady_clock::now();
+      auto rc=qi.graphExecute(graphs[c], &tins[c], 1, &touts[c], 1, nullptr, nullptr);
+      fprintf(stderr,"terun graphExecute slice=%d rc=0x%lx ms=%.3f\n",c,(unsigned long)rc,
+              std::chrono::duration<double,std::milli>(std::chrono::steady_clock::now()-begin).count());
+      ok=rc==QNN_SUCCESS;
+      if (ok && native && c+1<N) outputs[c].next(bufs[c+1].data(),bufs[c+1].data(),bufs[c+1].size()/2,inputs[c+1]);
+    }
     double ms = std::chrono::duration<double, std::milli>(std::chrono::steady_clock::now() - s0).count();
     if (!ok) { fprintf(stderr, "execute failed\n"); printf("error\n"); fflush(stdout); continue; }
     std::vector<float> o(no);
-    { const __fp16* s = (const __fp16*)bufs[N].data(); for (uint32_t i = 0; i < no; i++) o[i] = (float)s[i]; }
-    FILE* f = fopen(fo.c_str(), "wb"); fwrite(o.data(), 4, no, f); fclose(f);
+    if (native) outputs[N-1].decode(bufs[N].data(),o.data(),no);
+    else { const __fp16* s = (const __fp16*)bufs[N].data(); for (uint32_t i = 0; i < no; i++) o[i] = (float)s[i]; }
+    FILE* f = fopen(fo.c_str(), "wb");
+    if (!f || fwrite(o.data(),4,no,f)!=no || fclose(f)) return 1;
     printf("done %.0f\n", ms); fflush(stdout);
   }
   return 0;

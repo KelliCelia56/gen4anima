@@ -11,7 +11,8 @@ import org.json.*;
 import static com.hexanima.npu.StageFModels.*;
 
 final class StageFHttp {
-    private static final int MAX=512*1024;
+    private static final int MAX=7*1024*1024;
+    private final Semaphore uploads=new Semaphore(1);
     private static final List<String> BASE_HEADER_LIST=Arrays.asList(
         "Content-Type","Authorization","Cache-Control","Pragma","Accept","Accept-Language","X-Requested-With");
     private static final String BASE_ALLOW_HEADERS=String.join(", ",BASE_HEADER_LIST);
@@ -86,7 +87,7 @@ final class StageFHttp {
         } catch (NumberFormatException ignored) {}
         throw new Failure(413,"Invalid request size");
     }
-    private static JSONObject body(InputStream in,Map<String,String> headers) throws Exception {
+    private static JSONObject body(InputStream in,Map<String,String> headers,int limit) throws Exception {
         boolean chunks="chunked".equalsIgnoreCase(headers.get("transfer-encoding"));
         check(!headers.containsKey("transfer-encoding") || (chunks && !headers.containsKey("content-length")),
             "Invalid transfer encoding");
@@ -94,7 +95,7 @@ final class StageFHttp {
         int pieces=0;
         do {
             int count=chunks?length(line(in).split(";",2)[0],16):length(headers.getOrDefault("content-length","0"),10);
-            if (out.size()+count>MAX || ++pieces>2048) throw new Failure(413,"Body too large");
+            if (out.size()+count>limit || ++pieces>2048) throw new Failure(413,"Body too large");
             if (count==0) break;
             byte[] bytes=new byte[count];
             new DataInputStream(in).readFully(bytes);
@@ -153,7 +154,7 @@ final class StageFHttp {
                 else if (path.startsWith(PREFIX)) {
                     String name=path.substring(PREFIX.length()).replaceFirst("/$","");
                     if (Arrays.asList("sd-models","samplers","schedulers","sd-vae","sd-modules","upscalers",
-                            "latent-upscale-modes","loras","options","progress","interrupt","txt2img").contains(name)) route=name;
+                            "latent-upscale-modes","loras","options","progress","interrupt","txt2img","extra-single-image").contains(name)) route=name;
                 }
                 Map<String,String> headers=new HashMap<>();
                 int size=0;
@@ -170,7 +171,10 @@ final class StageFHttp {
                     result=""; code=204;
                 } else {
                     if (!authorized(headers.get("authorization"))) throw new Failure(401,"Credentials required");
-                    result=method.equals("GET")?get(route):post(route,body(in,headers));
+                    boolean upload=method.equals("POST") && route.equals("extra-single-image");
+                    if (upload && !uploads.tryAcquire()) throw new Failure(503,"Upload in progress");
+                    try { result=method.equals("GET")?get(route):post(route,body(in,headers,upload?MAX:512*1024)); }
+                    finally { if (upload) uploads.release(); }
                 }
             } catch (Failure e) { code=e.status; result="{\"detail\":"+JSONObject.quote(e.getMessage())+"}"; }
             catch (JSONException e) { code=400; result="{\"detail\":\"Invalid JSON\"}"; }
@@ -195,7 +199,7 @@ final class StageFHttp {
             case "schedulers":return "[{\"name\":\"Automatic\",\"label\":\"Automatic\"},{\"name\":\"Discrete\",\"label\":\"Discrete\"}]";
             case "sd-vae":case "sd-modules":
                 return "[{\"model_name\":\"Automatic\",\"filename\":\"\"},{\"model_name\":\"taew2_1-npu-w8a16\",\"filename\":\"vae.bin\"},{\"model_name\":\"taew2_1-cpu\",\"filename\":\"taew2_1.safetensors\"}]";
-            case "upscalers":return "[{\"name\":\"None\",\"model_name\":null,\"model_path\":null,\"model_url\":null,\"scale\":1}]";
+            case "upscalers":return StageFUpscale.names().toString();
             case "latent-upscale-modes":return "[]";
             default:throw new Failure(404,"Unknown endpoint");
         }
@@ -204,6 +208,10 @@ final class StageFHttp {
         switch (name) {
             case "options":owner.select(body);return "{}";
             case "interrupt":owner.interruptAndWait();return "{}";
+            case "extra-single-image":
+                StageFNative.Output enlarged=owner.submit(body,true,false);
+                return "{\"image\":\""+Base64.encodeToString(enlarged.png,Base64.NO_WRAP)+"\",\"html_info\":"+
+                        JSONObject.quote(enlarged.info.toString())+"}";
             case "txt2img":
                 StageFNative.Output out=owner.generate(body);
                 String png=Base64.encodeToString(out.png,Base64.NO_WRAP);

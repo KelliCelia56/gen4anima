@@ -1,11 +1,12 @@
 <?xml version="1.0" encoding="utf-8"?>
 <manifest xmlns:android="http://schemas.android.com/apk/res/android"
-    package="com.hexanima.npu.sm8735" android:versionCode="2" android:versionName="1.0-f">
+    package="com.hexanima.npu.sm8735" android:versionCode="3" android:versionName="1.0-g">
     <uses-sdk android:minSdkVersion="31" android:targetSdkVersion="34"/>
     <uses-permission android:name="android.permission.INTERNET"/>
     <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE"/>
     <uses-permission android:name="android.permission.FOREGROUND_SERVICE"/>
-    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_DATA_SYNC"/>
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_SPECIAL_USE"/>
+    <uses-permission android:name="android.permission.REQUEST_IGNORE_BATTERY_OPTIMIZATIONS"/>
     <uses-permission android:name="android.permission.POST_NOTIFICATIONS"/>
     <uses-permission android:name="android.permission.WAKE_LOCK"/>
     <application android:label="HexAnima · SM8735" android:allowBackup="false"
@@ -14,7 +15,10 @@
         <uses-native-library android:name="libcdsprpc.so" android:required="false"/>
         <uses-native-library android:name="libOpenCL.so" android:required="false"/>
         <service android:name="com.hexanima.npu.StageFService" android:exported="false"
-            android:foregroundServiceType="dataSync"/>
+            android:foregroundServiceType="specialUse">
+            <property android:name="android.app.PROPERTY_SPECIAL_USE_FGS_SUBTYPE"
+                android:value="Local on-device NPU/GPU HTTP API server for user-initiated image generation"/>
+        </service>
         <activity android:name="com.hexanima.npu.StageFActivity" android:exported="true"
             android:screenOrientation="portrait" android:launchMode="singleTop">
             <intent-filter>

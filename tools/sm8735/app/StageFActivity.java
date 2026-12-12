@@ -22,9 +22,11 @@ public final class StageFActivity extends Activity {
     LinearLayout root,card;
     EditText port,idle,credentials,prompt,neg,seed;
     TextView status,battery,log,endpoint;
-    Switch lan,lock,fallback;
+    Switch lan,lock,fallback,serviceWake,autoHr,localHr;
+    SharedPreferences prefs;
+    boolean syncing;
     Spinner mode;
-    Button api,local;
+    Button api,local,enlarge;
     ImageView image;
     long displayed;
     String ip;
@@ -79,6 +81,7 @@ public final class StageFActivity extends Activity {
     String url() { return "http://"+(lan.isChecked() && ip!=null?ip:"127.0.0.1")+":"+port.getText(); }
     protected void onCreate(Bundle state) {
         super.onCreate(state);
+        prefs=getSharedPreferences(StageFService.PREFS,MODE_PRIVATE);
         getWindow().setStatusBarColor(DARK);getWindow().setNavigationBarColor(DARK);
         ScrollView scroll=new ScrollView(this);scroll.setBackgroundColor(DARK);
         root=new LinearLayout(this);root.setOrientation(LinearLayout.VERTICAL);
@@ -100,25 +103,42 @@ public final class StageFActivity extends Activity {
         label(names,"端口",13,MUTED,false);label(names,"空闲卸载 · 秒",13,MUTED,false);
         LinearLayout fields=row();
         port=input(fields,"7860","7860",2); idle=input(fields,"300","300",2);
-        lan=toggle("允许局域网访问   0.0.0.0",false);
+        port.setText(""+prefs.getInt("port",7860)); idle.setText(""+prefs.getInt("idle",300));
+        lan=toggle("允许局域网访问   0.0.0.0",prefs.getBoolean("lan",false));
+        if (lan.isChecked()) ip=lanIp();
         lan.setOnCheckedChangeListener((v,on)->{
             if (on) { ip=lanIp();toast("局域网使用明文 HTTP，请仅在可信网络使用并设置认证"); }
         });
         credentials=input(card,"可选认证   user:pass","",InputType.TYPE_CLASS_TEXT|InputType.TYPE_TEXT_VARIATION_PASSWORD);
         credentials.setSaveEnabled(false);credentials.setImportantForAutofill(View.IMPORTANT_FOR_AUTOFILL_NO);
-        lock=toggle("锁定 Turbo · 4 步 / CFG 1 / Shift 3",true);
-        fallback=toggle("非 512×768 自动切换 GPU",true);
+        lock=toggle("锁定 Turbo · 4 步 / CFG 1 / Shift 3",prefs.getBoolean("lock",true));
+        fallback=toggle("非 512×768 自动切换 GPU",prefs.getBoolean("fallback",true));
+        autoHr=toggle("默认开启 NPU ×2 超分",prefs.getBoolean(StageFService.HR,false));
+        autoHr.setOnCheckedChangeListener((v,on)->option(StageFService.HR,on));
         label(card,"默认仅本机 IPv4 / IPv6。停服后可修改设置，密码只在本次服务生效。",13,MUTED,false);
-        battery=label(card,"",13,MUTED,false);
+        panel("后台运行");
+        serviceWake=toggle("服务常驻唤醒锁",prefs.getBoolean(StageFService.WAKE,true));
+        serviceWake.setOnCheckedChangeListener((v,on)->option(StageFService.WAKE,on));
+        battery=label(card,"",13,ACCENT,false);
+        label(card,"持锁会增加耗电。HyperOS 建议设为无限制 + 开启自启动 + 多任务下拉加锁。",13,MUTED,false);
         LinearLayout system=row();
         button(system,"电池设置",false,v->{
-            try { startActivity(new Intent(Settings.ACTION_IGNORE_BATTERY_OPTIMIZATION_SETTINGS)); }
-            catch (ActivityNotFoundException ex) { toast("请在系统设置中查看电池优化"); }
+            try {
+                if (!ignored() && checkSelfPermission(android.Manifest.permission.REQUEST_IGNORE_BATTERY_OPTIMIZATIONS)
+                        ==android.content.pm.PackageManager.PERMISSION_GRANTED)
+                    startActivity(new Intent(Settings.ACTION_REQUEST_IGNORE_BATTERY_OPTIMIZATIONS,packageUri()));
+                else startActivity(new Intent(Settings.ACTION_IGNORE_BATTERY_OPTIMIZATION_SETTINGS));
+            } catch (RuntimeException ex) { details(); }
         });
         button(system,"通知权限",false,v->{
             if (Build.VERSION.SDK_INT>=33 && !getSystemService(NotificationManager.class).areNotificationsEnabled())
                 requestPermissions(new String[]{android.Manifest.permission.POST_NOTIFICATIONS},100);
             else toast("通知已开启");
+        });
+        button(card,"自启动 / 应用详情",false,v->{
+            try { startActivity(new Intent().setClassName("com.miui.securitycenter",
+                    "com.miui.permcenter.autostart.AutoStartManagementActivity")); }
+            catch (RuntimeException unavailable) { details(); }
         });
         panel("本机生图");
         mode=add(card,new Spinner(this),48);
@@ -130,10 +150,18 @@ public final class StageFActivity extends Activity {
         neg=input(card,"负向提示词",NEG,1|InputType.TYPE_TEXT_FLAG_MULTI_LINE);
         label(card,"种子 · -1 随机",13,MUTED,false);
         seed=input(card,"12345","12345",2|InputType.TYPE_NUMBER_FLAG_SIGNED);
+        localHr=toggle("×2 超分",false);
         LinearLayout generate=row();
         local=button(generate,"生成图片",true,v->launch(true));
         button(generate,"中断当前任务",false,v->{if(StageFService.live!=null) command(StageFService.CANCEL);});
         image=add(card,new ImageView(this),-2); image.setAdjustViewBounds(true);
+        enlarge=button(card,"当前预览图 ×2 超分",false,v->{
+            try {
+                JSONObject o=new JSONObject().put("preview",true).put("upscaler_1",StageFUpscale.X2).put("upscaling_resize",2);
+                startForegroundService(new Intent(this,StageFService.class).setAction(StageFService.LOCAL).putExtra("job",o.toString()));
+            } catch (Exception ex) { toast("无法超分"); }
+        });
+        if (new File(getFilesDir(),"local-f.png").isFile()) displayed=-1;
         panel("请求记录");
         log=label(card,"",12,MUTED,false);log.setTypeface(Typeface.MONOSPACE);log.setTextIsSelectable(true);
         StageFService running=StageFService.live;
@@ -156,6 +184,18 @@ public final class StageFActivity extends Activity {
         main.postDelayed(()->moveTaskToBack(true),1600);
     }
     protected void onNewIntent(Intent intent) { super.onNewIntent(intent); consumePrivateTest(); }
+    boolean ignored() { return getSystemService(PowerManager.class).isIgnoringBatteryOptimizations(getPackageName()); }
+    android.net.Uri packageUri() { return android.net.Uri.parse("package:"+getPackageName()); }
+    void details() {
+        try { startActivity(new Intent(Settings.ACTION_APPLICATION_DETAILS_SETTINGS,packageUri())); }
+        catch (RuntimeException e) { toast("请在系统设置中查看应用详情"); }
+    }
+    void option(String key,boolean on) {
+        if (syncing) return;
+        StageFService s=StageFService.live;
+        if (s!=null && s.online) startService(new Intent(this,StageFService.class).setAction(key).putExtra(key,on));
+        else prefs.edit().putBoolean(key,on).apply();
+    }
     void command(String action) { startService(new Intent(this,StageFService.class).setAction(action)); }
     void launch(boolean direct) {
         try {
@@ -164,15 +204,25 @@ public final class StageFActivity extends Activity {
                 toast("端口 1024–65535，避开 8000。卸载时间 5–86400 秒"); return;
             }
             Intent i=new Intent(this,StageFService.class).putExtra("port",p).putExtra("idle",t)
+                    .putExtra(StageFService.WAKE,serviceWake.isChecked()).putExtra(StageFService.HR,autoHr.isChecked())
                     .putExtra("lan",lan.isChecked()).putExtra("lock",lock.isChecked()).putExtra("fallback",fallback.isChecked());
             if (direct) {
                 int index=mode.getSelectedItemPosition();
                 JSONObject options=new JSONObject().put("sd_model_checkpoint",index==0?TURBO:index==1?BASE:GPU).put("sd_vae",AUTO);
                 JSONObject body=new JSONObject().put("override_settings",options).put("prompt",prompt.getText().toString())
                         .put("negative_prompt",neg.getText().toString()).put("seed",Long.parseLong(seed.getText().toString()))
+                        .put("enable_hr",localHr.isChecked()).put("hr_scale",2)
                         .put("width",index==3?768:512).put("height",index==3?1024:768);
                 i.setAction(StageFService.LOCAL).putExtra("job",body.toString());
             } else {
+                if (prefs.getBoolean("auth",false) && credentials.length()==0) {
+                    new AlertDialog.Builder(this).setMessage("之前启用过认证。确定要关闭认证并启动服务吗？")
+                        .setNegativeButton("取消",null).setPositiveButton("关闭认证并启动",(dialog,which)->{
+                            prefs.edit().putBoolean("auth",false).apply();
+                            launch(false);
+                        }).show();
+                    return;
+                }
                 i.putExtra("credentials",credentials.getText().toString()); credentials.setText("");
             }
             startForegroundService(i);
@@ -186,19 +236,23 @@ public final class StageFActivity extends Activity {
             for (View v:new View[]{port,idle,lan,credentials,lock,fallback}) v.setEnabled(s==null);
             api.setText(s==null?"启动服务":"停止服务");
             local.setEnabled(s==null || s.online && !s.stopping && s.current==null);
+            if (s!=null && s.online) {
+                syncing=true; autoHr.setChecked(s.autoHr); serviceWake.setChecked(s.wantsWake); syncing=false;
+            }
+            battery.setText("通知"+(getSystemService(NotificationManager.class).areNotificationsEnabled()?"已开启":"未授权")
+                    +" · 电池优化"+(ignored()?"已忽略":"生效中")+" · "+(s!=null && s.awake()?"已持锁":"未持锁"));
+            enlarge.setEnabled(local.isEnabled() && image.getDrawable()!=null);
             log.setText(StageFService.recent());
             if (displayed!=StageFService.preview) {
                 displayed=StageFService.preview;
                 image.setImageBitmap(BitmapFactory.decodeFile(getFilesDir()+"/local-f.png"));
-                toast(StageFService.message);
+                if (displayed>0) toast(StageFService.message);
             }
             main.postDelayed(this,650);
         }
     };
     protected void onResume() {
         super.onResume();
-        boolean ignored=getSystemService(PowerManager.class).isIgnoringBatteryOptimizations(getPackageName());
-        battery.setText("电池优化"+(ignored?"已忽略":"生效中")+"  ·  通知"+(getSystemService(NotificationManager.class).areNotificationsEnabled()?"已开启":"未授权"));
         main.post(display);
     }
     protected void onPause() { main.removeCallbacks(display);super.onPause(); }

@@ -50,13 +50,28 @@ final class StageFNative {
         volatile int loads,graphs,vaes,exits;
         volatile long loadMs;
         volatile boolean serving;
-        String lastPrompt;
-        byte[] hidden;
+        boolean fast;
+        volatile long teMs,adapterMs;
+        volatile String te;
+        static final Pattern WORKER=Pattern.compile("terun backend=(cpu_[a-z0-9_]+) S=([0-9]+) ms=([0-9.]+) rc=0");
+        static final Pattern ADAPTER=Pattern.compile("animad: adapter S=[0-9]+ L=[0-9]+ ([0-9.]+)s");
+        final Map<String,byte[]> hidden=new LinkedHashMap<String,byte[]>(16,.75f,true) {
+            protected boolean removeEldestEntry(Map.Entry<String,byte[]> e) {return size()>16;}
+        };
         Daemon(Job j) { title=j.title; cpu=j.cpu; }
         boolean matches(String model,boolean cpu) {
             return title.equals(model) && this.cpu==cpu && process!=null && process.isAlive();
         }
         void accept(String s) {
+            if (s.contains("terun backend=")) {
+                Matcher m=WORKER.matcher(s);
+                if (m.find()) { te=m.group(1); teMs=Math.round(Double.parseDouble(m.group(3))); log(m.group()); }
+            } else if (s.matches("animad: worker=[0-9]+ terun Q8_0 i8mm CPU threads=[0-9]+ loaded_ms=[0-9.]+")) {
+                log(s);
+            } else if (s.startsWith("animad: adapter ")) {
+                Matcher m=ADAPTER.matcher(s);
+                if (m.matches()) { adapterMs+=Math.round(1000*Double.parseDouble(m.group(1))); log(s); }
+            }
             if (s.contains("chainrun graph=blk") && s.contains("contextCreateFromBinary rc=0x0 graphRetrieve rc=0x0")) loads++;
             if (s.contains("chainrun graphExecute block=") && s.contains(" rc=0x0 ")) graphs++;
             if (s.contains("vaerun graphExecute rc=0x0 ")) vaes++;
@@ -65,13 +80,14 @@ final class StageFNative {
                 serving=true;
                 log("READY pid="+pid+" contextCreateFromBinary_ok="+loads+" load_ms="+loadMs+" vae="+(cpu?"CPU":"QNN"));
             }
-            if (s.matches("animad: (worker=|vaerun pid=)\\d+ exit rc=\\d+")) {
+            if (s.matches("animad: (worker=|vaerun pid=|terun pid=)\\d+ exit rc=\\d+")) {
                 exits++; log(s);
             }
         }
     }
     static final class Trace {
         final Job j;
+        long conditionMs;
         int gpuCalls,split,tiles,phase,finalLayer;
         boolean coverage,bad;
         final String shape;
@@ -80,7 +96,7 @@ final class StageFNative {
         void accept(String line) {
             Matcher m=timing.matcher(line);
             if (m.find()) {
-                if (m.group(1).equals("get_learned_condition")) phase=1;
+                if (m.group(1).equals("get_learned_condition")) { phase=1; conditionMs=Math.round(Double.parseDouble(m.group(2))*1000); }
                 if (m.group(1).equals("sampling")) phase=2;
                 log("id="+j.id+" "+m.group(1)+"_s="+m.group(2));
             }
@@ -139,11 +155,18 @@ final class StageFNative {
         for (String k:new String[]{"ANIMAD_NOHMX","ANIMAD_NOGROUPS","ANIMAD_NOMLOCK","ANIMA_NOPREVIEW",
                                     "CHAINRUN_TRACE","CHAINRUN_REQUIRE_BURST"}) e.put(k,"1");
         e.put("ANIMA_BACKEND","qnn_w8a16"); e.put("ANIMA_TRANSPORT","shared");
-        e.put("ANIMA_CPU_LLM",models.common+"/qwen_3_06b_base.safetensors");
+        File te=new File(models.files,"te_v73");
+        boolean fast=new File(te,".ready").isFile() && new File(te,"te_embed.f16").length()==311164928
+                && new File(te,"bf16.offsets").isFile() && new File(te,"qwen3-encoder-q8_0.gguf").length()==468207776;
+        if (fast) {
+            e.put("ANIMAD_TE_DIR",te.getPath()); e.put("ANIMAD_TE_Q8","1"); e.put("ANIMAD_TE_SM","512");
+            e.put("ANIMAD_TE_BF16",models.common+"/qwen_3_06b_base.safetensors");
+            e.put("ANIMAD_FAST_ADAPTER","1");
+        } else e.put("ANIMA_CPU_LLM",models.common+"/qwen_3_06b_base.safetensors");
         e.put("ANIMAD_HOME",home.getPath()); e.put("ANIMAD_BIN",bin.getPath());
         e.put("ANIMAD_CHAIN_DIR",pack.getPath());
         if (j.cpu) e.put("ANIMAD_CPU_VAE","1"); else e.put("ANIMAD_VAE_BIN",models.decoder.getPath());
-        Daemon d=new Daemon(j);
+        Daemon d=new Daemon(j); d.fast=fast;
         d.process=b.start(); daemon=d;
         d.process.getOutputStream().close();
         BufferedReader in=pipe(d.process);
@@ -202,7 +225,7 @@ final class StageFNative {
                 .put("graphs",d==null?0:d.graphs).put("idle_ms",d==null || busy?0:Math.max(0,now()-lastUse));
     }
 
-    ProcessBuilder client(Job j,File dir,boolean hit) throws Exception {
+    ProcessBuilder client(Job j,File dir,boolean external,byte[] hidden) throws Exception {
         File g=models.gpu, s=models.common;
         String prompt=j.prompt+(j.opencl && j.turbo?"<lora:"+V5+":1.0>":"");
         List<String> args=new ArrayList<>(Arrays.asList(bin+(j.opencl?"/libsdcli_gpu.so":"/libsdcli.so"),
@@ -213,7 +236,7 @@ final class StageFNative {
                 "--auto-fit","off","--flash-attn",j.w*j.h>512*768?"on,diffusion=off":"auto",
                 "--vae-tiling","--vae-tile-size","256x384","--lora-model-dir",g.getPath(),
                 "--lora-apply-mode","at_runtime","--verbose");
-        Collections.addAll(args,"-t","4","-W",""+j.w,"-H",""+j.h,"--sampling-method","euler",
+        Collections.addAll(args,"-t",external?"6":"4","-W",""+j.w,"-H",""+j.h,"--sampling-method","euler",
                 "--cfg-scale",""+j.cfg,"--steps",""+j.steps,"--scheduler","discrete","--flow-shift",""+j.shift,
                 "-p",prompt,"-n",j.negative,"-s",""+j.seed,"-o",dir+"/result.png");
         ProcessBuilder b=builder(dir,args);
@@ -223,11 +246,11 @@ final class StageFNative {
             e.put("XDG_CACHE_HOME",cache.getParent()); e.put("GGML_OPENCL_KERNEL_CACHE_DIR",cache.getPath());
         } else {
             e.put("SD_NPU_MODE","extern"); e.put("SD_NPU_DIR",dir.getPath());
-            // Cache only one unweighted conditional Qwen result, never CFG pairs,
-            // latent noise, DiT outputs or images. sd-te-hook checks .done first.
-            e.put("SD_TE_DIR",dir.getPath()); e.put("SD_TE_MODE",hit?"extern":"dump");
-            if (hit) {
-                Files.write(new File(dir,"qh.bin").toPath(),daemon.hidden);
+            // Never reuse a conditional-only .done for the unconditional half of CFG.
+            e.put("SD_TE_DIR",dir.getPath()); e.put("SD_TE_MODE",hidden!=null||external?"extern":"dump");
+            if (!external) new File(dir,"cpu-te").createNewFile();
+            if (hidden!=null) {
+                Files.write(new File(dir,"qh.bin").toPath(),hidden);
                 new File(dir,"qh.bin.done").createNewFile();
             }
             if (!j.cpu) {
@@ -264,10 +287,14 @@ final class StageFNative {
             if (!j.opencl && !warm) launch(j);
             Daemon d=daemon;
             int startGraphs=warm?d.graphs:0, startVae=warm?d.vaes:0;
-            boolean hit=warm && j.calls==1 && d.hidden!=null && j.prompt.equals(d.lastPrompt);
+            boolean external=d!=null && d.fast && !j.cpuTe && j.calls==1;
+            String key=(external?"mixed:":"legacy:")+j.prompt;
+            byte[] hidden=warm && j.calls==1?d.hidden.get(key):null;
+            boolean hit=hidden!=null;
+            if (d!=null) { d.teMs=0; d.adapterMs=0; d.te=null; }
             dir=new File(j.opencl?home:root,"r"+j.id);
             mkdir(dir);
-            ProcessBuilder b=client(j,dir,hit);
+            ProcessBuilder b=client(j,dir,external,hidden);
             guard(j);
             if (!j.opencl) {
                 File tmp=new File(dir,"job");
@@ -301,11 +328,10 @@ final class StageFNative {
                         || graphs!=j.steps*j.calls*28 || vaes!=(j.cpu?0:1))
                     throw new Failure(500,"Incomplete HTP execution data");
                 if (!hit && j.calls==1) {
-                    File hidden=new File(dir,"qh_ref.bin");
-                    long len=hidden.length();
-                    if (len>0 && len<=8388608 && len==new File(dir,"qids.bin").length()*1024) {
-                        d.hidden=Files.readAllBytes(hidden.toPath()); d.lastPrompt=j.prompt;
-                    }
+                    File state=new File(dir,external?"qh.bin":"qh_ref.bin");
+                    long len=state.length();
+                    if (len>0 && len<=512*4096 && len==new File(dir,"qids.bin").length()*1024)
+                        d.hidden.put(key,Files.readAllBytes(state.toPath()));
                 }
             }
             guard(j);
@@ -320,7 +346,11 @@ final class StageFNative {
                     .put("request_id",j.id).put("warm",warm).put("qwen_cache_hit",hit).put("turbo_locked",j.locked)
                     .put("animad_pid",d==null?0:d.pid).put("context_loads",loads).put("load_ms",loads==0?0:d.loadMs)
                     .put("graph_execute_ok",graphs).put("vae_execute_ok",vaes).put("opencl_dit",trace.gpuCalls)
-                    .put("opencl_tiles",trace.tiles).put("sha256",hash);
+                    .put("opencl_tiles",trace.tiles).put("sha256",hash)
+                    .put("te_backend",hit?"lru":d!=null && d.te!=null?d.te:"cpu_sd")
+                    .put("tokens",new File(dir,"qids.bin").length()/4)
+                    .put("te_ms",hit?0:d!=null && d.te!=null?d.teMs:trace.conditionMs)
+                    .put("condition_ms",trace.conditionMs).put("adapter_ms",d==null?0:d.adapterMs);
             log("DONE id="+j.id+" rc=0 ms="+elapsed+" contexts="+loads+" graphExecute_ok="+graphs+
                 " vae="+vae+" png="+hash);
             success=true;

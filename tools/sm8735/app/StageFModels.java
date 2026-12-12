@@ -95,7 +95,7 @@ final class StageFModels {
     }
     static final class Job {
         String title,vae,backend,prompt,negative;
-        boolean opencl,turbo,cpu,locked;
+        boolean opencl,turbo,cpu,locked,cpuTe;
         int w,h,steps,calls;
         long seed;
         float cfg,shift;
@@ -145,6 +145,7 @@ final class StageFModels {
         }
         j.backend=j.opencl?"gpu_opencl":"qnn_w8a16";
         j.cpu=CPU.equals(j.vae);
+        j.cpuTe=body.optBoolean("cpu_te",false);
         j.seed=integer(body,"seed",-1);
         if (j.seed<0) j.seed=1L+RANDOM.nextInt(Integer.MAX_VALUE);
         String sampler=optText(body,"sampler_name","Euler"), schedule=optText(body,"scheduler",AUTO);

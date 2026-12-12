@@ -2,6 +2,7 @@ package com.hexanima.npu;
 
 import android.app.*;
 import android.content.Intent;
+import android.content.SharedPreferences;
 import android.os.*;
 import android.util.Log;
 import java.io.File;
@@ -13,7 +14,8 @@ import static com.hexanima.npu.StageFModels.*;
 import static com.hexanima.npu.StageFNative.now;
 
 public final class StageFService extends Service {
-    static final String STOP="stop",LOCAL="local",CANCEL="cancel";
+    static final String STOP="stop",LOCAL="local",CANCEL="cancel",WAKE="wake",HR="hr";
+    static final String PREFS="api-preferences";
     static final String CHANNEL="anima-f";
     static volatile StageFService live;
     static volatile String message="未启动";
@@ -43,7 +45,30 @@ public final class StageFService extends Service {
     boolean lock,fallback,lan;
     int port,idle;
     long sequence;
-    PowerManager.WakeLock wake;
+    PowerManager.WakeLock wake,serviceWakeLock;
+    SharedPreferences prefs;
+    volatile boolean autoHr;
+    boolean wantsWake;
+    boolean awake() { return serviceWakeLock!=null && serviceWakeLock.isHeld(); }
+    void updateWake() {
+        if (online && !stopping && wantsWake) {
+            if (!awake()) serviceWakeLock.acquire();
+        } else if (awake()) serviceWakeLock.release();
+        record("SERVICE_WAKE held="+awake());
+    }
+    void saveOptions(boolean auth) {
+        prefs.edit().putBoolean("running",true).putBoolean("auth",auth)
+                .putInt("port",port).putInt("idle",idle).putBoolean("lock",lock)
+                .putBoolean("fallback",fallback).putBoolean("lan",lan)
+                .putBoolean(WAKE,wantsWake).putBoolean(HR,autoHr).apply();
+    }
+    Intent restore() {
+        if (!prefs.getBoolean("running",false) || prefs.getBoolean("auth",false)) return null;
+        return new Intent(this,StageFService.class).putExtra("port",prefs.getInt("port",7860))
+                .putExtra("idle",prefs.getInt("idle",300)).putExtra("lock",prefs.getBoolean("lock",true))
+                .putExtra("lan",prefs.getBoolean("lan",false)).putExtra("fallback",prefs.getBoolean("fallback",true))
+                .putExtra(WAKE,prefs.getBoolean(WAKE,true)).putExtra(HR,prefs.getBoolean(HR,false));
+    }
     String lastNotice="";
     public IBinder onBind(Intent i) { return null; }
     public void onCreate() {
@@ -52,6 +77,9 @@ public final class StageFService extends Service {
                 new NotificationChannel(CHANNEL,"Anima 推理服务",NotificationManager.IMPORTANCE_LOW));
         wake=getSystemService(PowerManager.class).newWakeLock(PowerManager.PARTIAL_WAKE_LOCK,"HexAnima:generate");
         wake.setReferenceCounted(false);
+        prefs=getSharedPreferences(PREFS,MODE_PRIVATE);
+        serviceWakeLock=getSystemService(PowerManager.class).newWakeLock(PowerManager.PARTIAL_WAKE_LOCK,"HexAnima:api");
+        serviceWakeLock.setReferenceCounted(false);
         models=new StageFModels(getFilesDir());
         runner=new StageFNative(this,models);
     }
@@ -59,11 +87,13 @@ public final class StageFService extends Service {
         int flags=PendingIntent.FLAG_IMMUTABLE | PendingIntent.FLAG_UPDATE_CURRENT;
         PendingIntent ui=PendingIntent.getActivity(this,1,new Intent(this,StageFActivity.class),flags);
         PendingIntent stop=PendingIntent.getService(this,2,new Intent(this,StageFService.class).setAction(STOP),flags);
-        return new Notification.Builder(this,CHANNEL).setSmallIcon(android.R.drawable.ic_menu_gallery)
+        PendingIntent toggle=PendingIntent.getService(this,3,new Intent(this,StageFService.class).setAction(WAKE),flags);
+        Notification.Builder n=new Notification.Builder(this,CHANNEL).setSmallIcon(android.R.drawable.ic_menu_gallery)
                 .setOngoing(true).setOnlyAlertOnce(true).setContentIntent(ui)
                 .setContentTitle("HexAnima  ·  "+address()).setContentText(detail)
-                .setStyle(new Notification.BigTextStyle().bigText(detail))
-                .addAction(new Notification.Action.Builder(null,"停止服务",stop).build()).build();
+                .setStyle(new Notification.BigTextStyle().bigText(detail));
+        if (online) n.addAction(new Notification.Action.Builder(null,awake()?"释放唤醒锁":"获取唤醒锁",toggle).build());
+        return n.addAction(new Notification.Action.Builder(null,"停止服务",stop).build()).build();
     }
     String address() { return online?String.join("  ",http.bound):"本机生成"; }
     String detail() {
@@ -71,7 +101,7 @@ public final class StageFService extends Service {
         StageFNative.Daemon d=runner.daemon;
         String status=j!=null?"生图中  "+j.step+"/"+j.steps+"  "+j.backend:
                 stopping?"正在关闭":"空闲";
-        return status+" · "+(j!=null?j.title:d==null?models.model+" · 未加载":d.title+(d.serving?" · 常驻":" · 加载中"));
+        return status+(online?(awake()?" · 已持锁":" · 未持锁"):"")+" · "+(j!=null?j.title:d==null?models.model+" · 未加载":d.title+(d.serving?" · 常驻":" · 加载中"));
     }
     void refresh() {
         if (stopping || live!=this) return;
@@ -82,9 +112,27 @@ public final class StageFService extends Service {
         }
     }
     public int onStartCommand(Intent intent,int flags,int id) {
-        String action=intent==null?STOP:intent.getAction();
+        if (intent==null) {
+            if (online) return START_STICKY;
+            intent=restore();
+            if (intent==null) { message="请重新输入认证后启动"; stopSelf(); return START_NOT_STICKY; }
+        }
+        String action=intent.getAction();
         if (STOP.equals(action)) { shutdown(); return START_NOT_STICKY; }
-        if (CANCEL.equals(action)) { cancel(); if (live==null) stopSelf(); return START_NOT_STICKY; }
+        if (CANCEL.equals(action)) { cancel(); if (live==null) stopSelf(); return online?START_STICKY:START_NOT_STICKY; }
+        if (WAKE.equals(action) || HR.equals(action)) {
+            if (online && !stopping) {
+                if (WAKE.equals(action)) {
+                    wantsWake=intent.getBooleanExtra(WAKE,!wantsWake);
+                    updateWake();
+                } else autoHr=intent.getBooleanExtra(HR,autoHr);
+                prefs.edit().putBoolean(WAKE,wantsWake).putBoolean(HR,autoHr).apply();
+                refresh();
+                return START_STICKY;
+            }
+            if (live==null) stopSelf();
+            return START_NOT_STICKY;
+        }
         if (stopping) return START_NOT_STICKY;
         boolean local=LOCAL.equals(action);
         if (live==null) {
@@ -94,14 +142,19 @@ public final class StageFService extends Service {
             lock=intent.getBooleanExtra("lock",true);
             fallback=intent.getBooleanExtra("fallback",true);
             lan=intent.getBooleanExtra("lan",false);
+            wantsWake=intent.getBooleanExtra(WAKE,true);
+            autoHr=intent.getBooleanExtra(HR,false);
             startForeground(7860,notice("正在启动"));
             if (!local) {
                 try {
                     if (port<1024 || port>65535 || port==8000 || idle<5 || idle>86400)
                         throw new IllegalArgumentException();
-                    http=new StageFHttp(this,intent.getStringExtra("credentials"));
+                    String credentials=intent.getStringExtra("credentials");
+                    http=new StageFHttp(this,credentials);
                     http.listen();
                     online=true;
+                    updateWake();
+                    saveOptions(credentials!=null && !credentials.isEmpty());
                     message="API 已开启";
                     record("LISTEN "+address()+" idle_s="+idle+" lock="+lock+" fallback="+fallback+
                             " uid="+android.os.Process.myUid());
@@ -129,7 +182,7 @@ public final class StageFService extends Service {
             new Thread(()->{
                 try {
                     JSONObject body=new JSONObject(input);
-                    StageFNative.Output out=generate(body);
+                    StageFNative.Output out=submit(body,body.optBoolean("preview",false),true);
                     File file=new File(getFilesDir(),"local-f.png");
                     Files.write(file.toPath(),out.png);
                     preview=now(); message="已生成 · "+out.info.getLong("elapsed_ms")+" ms";
@@ -139,7 +192,7 @@ public final class StageFService extends Service {
             },"anima-local").start();
         }
         refresh();
-        return START_NOT_STICKY;
+        return online?START_STICKY:START_NOT_STICKY;
     }
     <T> T serial(Callable<T> task) throws Exception {
         if (stopping) throw new Failure(503,"Service stopping");
@@ -155,15 +208,26 @@ public final class StageFService extends Service {
         }
     }
     StageFNative.Output generate(JSONObject body) throws Exception {
+        return submit(body,false,false);
+    }
+    StageFNative.Output submit(JSONObject body,boolean extra,boolean local) throws Exception {
         return serial(()->{
-            Job j=models.parse(body,lock,fallback);
+            double scale=StageFUpscale.scale(body,extra,!local && autoHr);
+            Job j=extra?new Job():models.parse(body,lock,fallback);
+            if (extra) { j.title="Real-ESRGAN"; j.backend="qnn_w8a16_sr"; j.steps=1; }
             synchronized (jobs) {
                 if (stopping) throw new Failure(503,"Service stopping");
                 j.id=++sequence; j.start=now(); current=j;
             }
             try {
                 wake.acquire(1805000);
-                return runner.generate(j);
+                StageFNative.Output result;
+                if (extra) {
+                    byte[] png=local?Files.readAllBytes(new File(getFilesDir(),"local-f.png").toPath())
+                            :StageFUpscale.decode(body.optString("image",""));
+                    result=new StageFNative.Output(png,new JSONObject());
+                } else result=runner.generate(j);
+                return scale>1?StageFUpscale.run(runner,j,result,scale):result;
             } catch (Exception e) {
                 record("FAILED id="+j.id+" "+(e instanceof Failure?e.getMessage():e.getClass().getSimpleName()));
                 throw e;
@@ -216,11 +280,14 @@ public final class StageFService extends Service {
                 .put("addresses",new JSONArray(http.bound)).put("queue",work.getQueue().size())
                 .put("backend",j!=null?j.backend:models.model.equals(GPU)?"gpu_opencl":"qnn_w8a16")
                 .put("current_id",j==null?0:j.id).put("turbo_lock",lock).put("gpu_fallback",fallback)
+                .put("service_wake",awake()).put("default_hr",autoHr)
                 .put("idle_seconds",idle).put("resident",runner.resident(j!=null));
     }
     void shutdown() {
         if (stopping) return;
         stopping=true;
+        updateWake();
+        if (online) prefs.edit().putBoolean("running",false).apply();
         if (http!=null) http.close();
         timer.shutdownNow();
         cancel();
